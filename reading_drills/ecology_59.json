@@ -1,0 +1,85 @@
+{
+  "id": "ecology_59",
+  "topic": "Mycorrhizal Networks: The Underground Economy of Forests",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "For much of the twentieth century, foresters viewed woodlands primarily as arenas of relentless competition, where individual trees battled one another for sunlight, water, and soil nutrients. Beneath the forest floor, however, lies a microscopic web that challenges this strictly competitive model. Vast networks of thread-like fungi, known as mycorrhizae, attach themselves to the roots of nearly ninety percent of land plants. In this mutually beneficial exchange, trees supply the fungi with carbon-rich sugars produced through photosynthesis, while the fungi harvest scarce minerals like phosphorus and nitrogen from soil crevices too narrow for tree roots to reach."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Because a single fungal web can connect the root systems of dozens of separate trees, ecologists began investigating whether plants were actually transferring resources to one another through these underground links. In a series of influential field experiments conducted in the forests of British Columbia during the 1990s, researchers tracked the movement of carbon isotopes between paper birch and Douglas fir trees. Demonstrating that shaded saplings received measurable quantities of carbon from neighboring trees standing in full sunlight, this underground sharing system was famously popularized as the 'Wood Wide Web' by forest ecologist Suzanne Simard."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Subsequent studies suggested that fungal networks might transmit more than just nutrients. When a tree is attacked by leaf-eating insects or fungal pathogens, it releases defensive chemical compounds into its surrounding tissues. Laboratory experiments on broad bean plants revealed that chemical warning signals can travel through shared fungal threads to neighboring, undamaged plants. Upon receiving these biochemical alerts, the neighboring plants begin producing insect-repelling enzymes before the pests even arrive, effectively preparing their defenses in advance."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "In recent years, however, the popular portrayal of forests as altruistic, cooperative communities has drawn sharp scrutiny from several plant biologists. Conducting a comprehensive review of existing field studies in 2023, evolutionary biologist Justine Karst and her colleagues argued that positive claims about underground resource sharing have been disproportionately cited, while neutral or negative results were often overlooked. According to these critics, most evidence for large-scale tree-to-tree nutrient transfer comes from artificial greenhouse settings rather than mature, natural forests."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Even among skeptical researchers, few dispute that mycorrhizal fungi are vital to forest health; the debate centers instead on who truly controls the trade. Rather than trees generously 'helping' their struggling neighbors, many ecologists now suspect that the fungi themselves act as self-interested brokers. By hoarding minerals and directing nutrients toward whichever host trees offer the most carbon in return, these underground organisms may be managing a complex biological marketplace driven by fungal survival rather than botanical generosity."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "A mutually beneficial underground trade that complicates traditional views of forest competition", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Field experiments revealing the movement of carbon between different tree species", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Evidence that fungal links can carry early chemical warnings about insect attacks", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Recent scientific criticism questioning the strength of real-world evidence", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "An alternative theory viewing fungi as self-interested managers of soil nutrients", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How commercial logging companies are using fungi to speed up timber harvesting", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why photosynthesis stops completely in shaded conifer forests", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, organism, or concept to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who popularized the concept of an underground forest sharing network after tracking carbon movement in British Columbia?",
+        "options": ["Justine Karst", "Suzanne Simard", "Douglas fir", "Mycorrhizae"],
+        "correct": "Suzanne Simard",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who co-authored a 2023 review arguing that claims of tree-to-tree cooperation had been overstated in academic citations?",
+        "options": ["Suzanne Simard", "Broad bean plants", "Justine Karst", "Twentieth-century foresters"],
+        "correct": "Justine Karst",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which plants were used in laboratory tests to show that undamaged hosts can prepare chemical defenses after receiving fungal signals?",
+        "options": ["Paper birch", "Douglas fir", "Broad bean plants", "Mature forest saplings"],
+        "correct": "Broad bean plants",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Skeptical biologists in 2023 concluded that mycorrhizal fungi play almost no meaningful role in maintaining forest health.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly states that 'even among skeptical researchers, few dispute that mycorrhizal fungi are vital to forest health.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Some ecologists believe fungi distribute minerals strategically to maximize their own access to carbon from host trees.",
+        "type": "True",
+        "explanation": "Paragraph E explains that fungi may 'act as self-interested brokers... directing nutrients toward whichever host trees offer the most carbon in return.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "The 2023 review led by Justine Karst was funded by timber corporations seeking to weaken forest conservation laws.",
+        "type": "Not Given",
+        "explanation": "Paragraph D discusses Karst's 2023 review and its scientific criticisms, but never mentions who funded the research or anything about timber corporations.",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "linguistics_70",
+  "topic": "Linguistic Relativity: Does Language Shape How We Think?",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Every human language organizes the world in slightly different ways. Some languages require speakers to specify the exact source of their knowledge in every sentence, while others assign grammatical genders to inanimate objects like bridges and keys. For nearly a century, psychologists and anthropologists have debated a provocative question: is language merely a neutral tool for expressing preexisting thoughts, or do the words and grammar we speak actively shape how we perceive reality?"
+    },
+    {
+      "paragraph_id": "B",
+      "content": "The boldest version of this idea emerged in the 1930s through the work of American linguist Edward Sapir and his student Benjamin Lee Whorf. Studying the Hopi language of the American Southwest, Whorf argued that because Hopi grammatical structures treated time differently from European languages, Hopi speakers must experience time in a fundamentally different way. Known as 'linguistic determinism,' this strong claim—that language strictly traps or limits what a person is capable of thinking—was largely rejected by cognitive scientists in the late twentieth century, who pointed out that people can easily learn new concepts even without existing words for them."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "In recent decades, however, controlled laboratory experiments have revived a softer, more nuanced version of the theory called 'linguistic relativity.' Rather than dictating what humans *can* think, modern research suggests that language quietly guides what speakers *habitually pay attention to*. A striking illustration comes from color perception: Russian, unlike English, has no single word for 'blue,' instead requiring speakers to distinguish between lighter *goluboy* and darker *siniy*. In timed visual tests, Russian speakers were measurably faster than English speakers at spotting subtle shade differences that crossed that linguistic boundary."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Spatial orientation provides another compelling example of how vocabulary influences daily cognition. Speakers of English typically rely on body-centered terms like 'left' and 'right' to describe locations. In contrast, the Guugu Yimithirr language of northern Australia uses absolute cardinal directions—north, south, east, and west—for everything, even saying 'there is an ant on your southwest leg.' Conducting field studies on how such linguistic habits reshape mental navigation, cognitive scientist Lera Boroditsky found that speakers of cardinal-direction languages maintain an astonishingly accurate internal compass even inside windowless rooms."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Even grammatical gender can leave subtle fingerprints on how people describe everyday objects. In one well-known study, German and Spanish speakers were asked to list adjectives for a 'key'—a word that is masculine in German and feminine in Spanish. German speakers tended to describe keys as 'hard,' 'heavy,' and 'jagged,' whereas Spanish speakers more often chose 'golden,' 'intricate,' and 'lovely.' While such findings do not mean speakers of different languages live in separate mental worlds, they demonstrate that the languages we speak act as quiet spotlights, continuously highlighting certain details of experience while leaving others in the background."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The central debate over whether language merely expresses or actively shapes thought", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "An early, strict version of the theory and why scientists later rejected it", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Modern color-testing evidence supporting a softer influence on attention", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "How using compass-based vocabulary strengthens spatial awareness", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Subtle effects of grammatical gender on how speakers describe objects", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why bilingual children score higher on standardized mathematics exams", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Efforts to replace European time expressions with Hopi grammar", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, language, or concept to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who conducted field research showing that speakers of cardinal-direction languages keep an accurate sense of direction indoors?",
+        "options": ["Benjamin Lee Whorf", "Edward Sapir", "Lera Boroditsky", "German speakers"],
+        "correct": "Lera Boroditsky",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which language requires speakers to use compass points rather than words like 'left' and 'right' to describe everyday positions?",
+        "options": ["Hopi", "Russian", "Guugu Yimithirr", "Spanish"],
+        "correct": "Guugu Yimithirr",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What term refers to the discredited claim that language strictly limits what ideas a human mind is capable of understanding?",
+        "options": ["Linguistic relativity", "Linguistic determinism", "Grammatical gender", "Color perception"],
+        "correct": "Linguistic determinism",
+        "found_in_paragraph": "B"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Modern cognitive scientists generally agree with Benjamin Lee Whorf that people cannot understand a concept unless their language already has a word for it.",
+        "type": "False",
+        "explanation": "Paragraph B states that this strong claim 'was largely rejected by cognitive scientists in the late twentieth century, who pointed out that people can easily learn new concepts even without existing words for them.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "In visual experiments, Russian speakers identified certain shades of blue more quickly than English speakers because Russian uses two separate basic terms for them.",
+        "type": "True",
+        "explanation": "Paragraph C confirms that because Russian distinguishes between lighter *goluboy* and darker *siniy*, 'Russian speakers were measurably faster than English speakers at spotting subtle shade differences that crossed that linguistic boundary.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "People who learn a second language as adults immediately lose the spatial navigation habits of their native tongue.",
+        "type": "Not Given",
+        "explanation": "The passage discusses native speakers of different languages, but never mentions what happens to spatial navigation habits when adults learn a second language.",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

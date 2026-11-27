@@ -1,0 +1,85 @@
+{
+  "id": "conservation_69",
+  "topic": "The Svalbard Global Seed Vault: Safeguarding Crop Diversity",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Over the past century, industrial agriculture has dramatically increased global food output, yet it has done so at a steep ecological cost: the rapid disappearance of crop diversity. Farmers worldwide have abandoned thousands of traditional, locally adapted varieties of wheat, rice, and maize in favor of a few uniform, high-yielding strains. While this standardization boosts short-term harvests, it leaves the global food supply dangerously exposed to emerging plant diseases, shifting rainfall patterns, and extreme heatwaves."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "To preserve agricultural genetics for future plant breeders, more than a thousand national and regional seed banks operate around the world. However, these local collections are surprisingly vulnerable to everyday disasters, including power outages, funding cuts, natural catastrophes, and armed conflict. Recognizing the urgent need for an indestructible backup facility, a global 'doomsday' vault was opened in 2008 deep inside a frozen sandstone mountain on the remote Norwegian archipelago of Svalbard—an ambitious project championed by conservationist Cary Fowler."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Svalbard's extreme geography was selected for practical rather than dramatic reasons. Located roughly one thousand kilometers from the North Pole, the site sits high above projected sea-level rise and far from active tectonic fault lines. Inside the mountain, three cavernous storage halls are chilled mechanically to minus eighteen degrees Celsius, the optimal temperature for keeping seeds dormant for centuries. Crucially, even if the electrical refrigeration system were to fail completely, the surrounding permafrost would keep the chambers frozen for weeks or months."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "The vault operates much like a safe-deposit box at a bank. Depositing countries and research institutes retain full legal ownership of their sealed silver foil packets, meaning no other nation can access them without permission. In 2015, this backup system faced its first real-world test when civil war in Syria forced researchers from the International Center for Agricultural Research in the Dry Areas (ICARDA) to abandon their main gene bank in Aleppo. By withdrawing duplicate samples stored at Svalbard, scientists successfully regrew drought-tolerant wheat and barley varieties in Lebanon and Morocco, and later returned fresh seeds to the Arctic vault."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Despite its fortress-like design, Svalbard has not been entirely immune to climate change. In 2016, unusually warm Arctic temperatures and heavy autumn rain caused permafrost around the facility's entrance tunnel to thaw, sending meltwater flowing partway into the access corridor. Although the water froze before reaching the precious seed chambers, Norwegian authorities subsequently invested millions of dollars in waterproofing the tunnel and relocating heat-generating electrical equipment outside—a stark reminder that even the planet's safest backup requires active maintenance."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Why modern uniform farming threatens the resilience of global food supplies", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Vulnerabilities in local seed banks and the creation of an Arctic backup", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Geographical and temperature advantages of the Norwegian mountain site", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Ownership rules and the first emergency withdrawal following a regional conflict", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "An unexpected weather incident that required costly structural upgrades", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How Svalbard scientists genetically engineer new varieties of Arctic wheat", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Disagreements between Norway and Syria over seed ownership rights", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, organization, or feature to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who was a key advocate behind the 2008 opening of an indestructible global backup facility inside an Arctic mountain?",
+        "options": ["Cary Fowler", "ICARDA", "Norwegian authorities", "Plant breeders"],
+        "correct": "Cary Fowler",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Which research organization made the first emergency withdrawal from Svalbard after war disrupted its main collection in Aleppo?",
+        "options": ["Cary Fowler", "ICARDA", "Norwegian authorities", "Regional seed banks"],
+        "correct": "ICARDA",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What natural feature surrounding the chambers would keep the seeds frozen even if mechanical cooling stopped working?",
+        "options": ["Sandstone walls", "Silver foil packets", "Permafrost", "Tectonic fault lines"],
+        "correct": "Permafrost",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Any country experiencing a famine is legally permitted to withdraw seeds deposited at Svalbard by another nation.",
+        "type": "False",
+        "explanation": "Paragraph D explicitly states that depositing countries 'retain full legal ownership of their sealed silver foil packets, meaning no other nation can access them without permission.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "During the 2016 thaw, meltwater flooded the main storage halls and destroyed thousands of irreplaceable seed packets.",
+        "type": "False",
+        "explanation": "Paragraph E clarifies that meltwater flowed partway into the access corridor, but 'the water froze before reaching the precious seed chambers.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "After regrowing their lost crops in Lebanon and Morocco, ICARDA researchers sent new backup samples back to Svalbard.",
+        "type": "True",
+        "explanation": "Paragraph D confirms that scientists regrew the varieties in Lebanon and Morocco 'and later returned fresh seeds to the Arctic vault.'",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

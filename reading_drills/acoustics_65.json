@@ -1,0 +1,85 @@
+{
+  "id": "acoustics_65",
+  "topic": "The Acoustic Secrets of the Ancient Theater of Epidaurus",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Built into a wooded hillside in southern Greece during the fourth century BCE, the open-air theater of Epidaurus is celebrated as one of the finest architectural achievements of antiquity. Designed to seat roughly fourteen thousand spectators in fifty-five semicircular tiers of limestone benches, the venue has amazed visitors for generations with its remarkable sound clarity. Tour guides routinely demonstrate the effect by dropping a coin or tearing a sheet of paper in the center of the circular stage, claiming that the faintest sound carries crisply all the way to the highest row sixty meters away."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "For decades, engineers and historians proposed a variety of explanations for this acoustic marvel. Some credited prevailing hillside winds that blew sound waves upward toward the audience, while others argued that actors wore specially shaped tragic masks that functioned like handheld megaphones. Another popular theory suggested that builders had concealed hollow bronze vessels beneath the stone seats to amplify voices. Yet when modern physicists tested these ideas—measuring sound in calm weather and without masks—the theater's clarity persisted, proving that the secret lay in the stone structure itself."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "A compelling physical explanation finally emerged in 2007 from a study conducted by acoustic researchers Nico Declercq and Cindy Dekeyser at the Georgia Institute of Technology. Using computer models and on-site measurements, they discovered that the stepped, corrugated rows of limestone seats act as a natural acoustic filter. Specifically, the regular spacing of the stone benches traps and suppresses low-frequency sound waves below five hundred hertz—the exact range of distracting background noise such as rustling wind and the low murmur of a crowd. Meanwhile, higher-frequency sounds, including the crisp consonants of human speech, reflect cleanly toward the audience."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "More recently, however, a 2017 acoustic survey led by Dutch researchers Constant Hak and Remy Wenmaekers added an important caveat to the theater's legendary reputation. Deploying dozens of sensitive microphones across the seating bowl, their team confirmed that a trained actor projecting their voice can indeed be understood clearly from the back rows. At the same time, they found that the famous tourist demonstrations—such as hearing a whispered word or a dropped coin from sixty meters away—are largely exaggerated; those faint sounds are only audible when the theater is completely empty and dead silent."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Even with these realistic limits acknowledged, Epidaurus remains a masterclass in passive acoustic engineering. Modern open-air amphitheaters and sports stadiums often suffer from muddy echoes that force designers to install expensive electronic speaker arrays. By studying how ancient Greek builders combined steep seating angles with corrugated stone geometry, contemporary architects are exploring ways to shape public spaces that naturally suppress ambient noise and carry human voices clearly without electricity."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The scale of an ancient Greek venue and its famous sound demonstrations", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Earlier theories about wind, masks, and hidden vessels that failed testing", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How the stepped limestone seating filters out low-frequency background noise", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Recent measurements showing the real-world limits of popular acoustic claims", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Lessons from ancient stone geometry for modern public venue design", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why limestone benches at Epidaurus had to be replaced with marble", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "The role of electronic speakers in preserving ancient Greek drama", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific researchers or feature to their corresponding finding or role.",
+    "questions": [
+      {
+        "prompt": "Which pair of researchers showed that the spaced stone benches suppress low-frequency background noise while reflecting speech?",
+        "options": ["Constant Hak and Remy Wenmaekers", "Nico Declercq and Cindy Dekeyser", "Ancient Greek actors", "Tour guides"],
+        "correct": "Nico Declercq and Cindy Dekeyser",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which team used sensitive microphones in 2017 to demonstrate that claims about hearing whispers from the back row are overstated?",
+        "options": ["Nico Declercq and Cindy Dekeyser", "Modern stadium builders", "Constant Hak and Remy Wenmaekers", "Fourth-century builders"],
+        "correct": "Constant Hak and Remy Wenmaekers",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What physical part of the theater was eventually proven to be responsible for its acoustic clarity?",
+        "options": ["Prevailing hillside winds", "Hollow bronze vessels", "Tragic actor masks", "The stepped limestone seating"],
+        "correct": "The stepped limestone seating",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Modern physicists confirmed that the theater's sound clarity disappears completely when there is no wind blowing up the hillside.",
+        "type": "False",
+        "explanation": "Paragraph B states that when physicists measured sound 'in calm weather and without masks—the theater's clarity persisted.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The stepped benches at Epidaurus reduce sounds below five hundred hertz, which helps quiet wind and audience murmurs.",
+        "type": "True",
+        "explanation": "Paragraph C explains that the stone benches trap and suppress 'low-frequency sound waves below five hundred hertz—the exact range of distracting background noise such as rustling wind and the low murmur of a crowd.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "According to the 2017 study, a trained performer speaking loudly can still be heard clearly from the highest rows of the theater.",
+        "type": "True",
+        "explanation": "Paragraph D confirms that 'a trained actor projecting their voice can indeed be understood clearly from the back rows.'",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

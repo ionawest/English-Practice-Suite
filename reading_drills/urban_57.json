@@ -1,0 +1,85 @@
+{
+  "id": "urban_57",
+  "topic": "Sponge Cities: Redesigning Urban Landscapes for Extreme Rainfall",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "For most of the twentieth century, urban water management relied on a single, rigid philosophy: keep water out and push it away as quickly as possible. Cities across the globe covered natural soil with asphalt and concrete, funneling rainwater into vast networks of underground pipes and concrete canals. While this 'gray infrastructure' functioned adequately during moderate storms, climate-driven cloudbursts now routinely overwhelm these sealed drainage systems, triggering destructive flash floods in major metropolitan centers."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Seeking a more adaptable alternative, urban planners have increasingly turned toward 'sponge cities'—municipalities designed to absorb, filter, and store rainwater where it falls rather than rushing it into drains. Rather than fighting water with higher concrete walls, this concept treats heavy rainfall as a valuable resource to be captured. Championed over the past two decades and adopted as a national policy framework in China in 2014, the sponge city model was largely pioneered by landscape architect Kongjian Yu."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "In practice, transforming a conventional city into a sponge requires replacing impermeable surfaces with natural absorption zones. Traditional asphalt sidewalks are swapped for porous pavements that allow rainwater to trickle directly into the earth below. Meanwhile, sunken parks, roadside rain gardens, and restored urban wetlands act as temporary reservoirs during severe storms. As water slowly filters through layers of gravel, sand, and plant roots, pollutants such as motor oil and heavy metals are naturally stripped away before the water replenishes underground aquifers."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Early pilot projects have demonstrated encouraging results in cities previously plagued by annual flooding. In Wuhan, a metropolis historically known for its numerous lakes that had been filled in during rapid real estate expansion, municipal authorities invested billions of dollars to reconnect waterways and construct hundreds of green drainage corridors. Following these upgrades, local officials reported that neighborhoods equipped with sponge infrastructure experienced significantly less standing water during heavy monsoon downpours than adjacent districts relying solely on conventional sewers."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Despite these successes, urban hydrologists caution that green infrastructure is not a complete cure-all. Sponge features work effectively during moderate to heavy storms, yet they have a finite absorption capacity; once the soil is fully saturated during an extreme, multi-day typhoon, excess water will still pool on the surface. Furthermore, retrofitting dense, historic city centers where land is scarce and expensive remains a formidable financial challenge. Consequently, most experts now advocate a hybrid approach that pairs natural sponge landscapes with upgraded underground drainage."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Why traditional concrete drainage systems are failing under modern weather", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "The core philosophy and origins of water-absorbing urban design", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Physical features used to capture and purify urban rainwater", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Evidence of reduced flooding from a major Chinese pilot project", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Physical limits and financial barriers requiring a combined strategy", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How underground pipes can be repurposed to generate electricity", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Public opposition to replacing city parking lots with wetlands", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, city, or term to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who was largely responsible for developing the water-absorbing city model that became national policy in 2014?",
+        "options": ["Kongjian Yu", "Urban hydrologists", "Wuhan officials", "Twentieth-century planners"],
+        "correct": "Kongjian Yu",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Which city spent billions reconnecting waterways after real estate growth had filled in many of its natural lakes?",
+        "options": ["Wuhan", "Gray infrastructure", "Historic city centers", "Underground aquifers"],
+        "correct": "Wuhan",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What term is used to describe conventional networks of sealed concrete canals and underground drainage pipes?",
+        "options": ["Porous pavements", "Rain gardens", "Gray infrastructure", "Sponge cities"],
+        "correct": "Gray infrastructure",
+        "found_in_paragraph": "A"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Rainwater that passes through sponge city landscapes is naturally cleaned of certain pollutants before reaching underground water reserves.",
+        "type": "True",
+        "explanation": "Paragraph C confirms that as water filters through gravel, sand, and plant roots, 'pollutants such as motor oil and heavy metals are naturally stripped away before the water replenishes underground aquifers.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Sponge city features can completely prevent surface flooding even during prolonged, extreme typhoons.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly contradicts this, stating that sponge features 'have a finite absorption capacity; once the soil is fully saturated during an extreme, multi-day typhoon, excess water will still pool on the surface.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "European capitals have been slower than Chinese cities to adopt sponge city designs because of stricter heritage laws.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that retrofitting dense, historic city centers is financially challenging, but it never compares European capitals to Chinese cities or mentions heritage laws.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

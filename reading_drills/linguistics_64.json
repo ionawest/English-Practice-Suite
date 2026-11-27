@@ -1,0 +1,85 @@
+{
+  "id": "linguistics_64",
+  "topic": "Cracking Linear B: The Decipherment of Europe's Oldest Script",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "In 1900, British archaeologist Arthur Evans began excavating the Bronze Age palace of Knossos on the Mediterranean island of Crete. Beneath the ruins, his team unearthed thousands of sun-dried clay tablets covered in neat rows of unfamiliar symbols. Evans identified two distinct writing systems, which he labeled Linear A and Linear B, and spent the rest of his life convinced that both recorded the lost language of the Minoans—a civilization he believed was entirely separate from mainland Greece. Because he restricted other scholars' access to the tablets for decades, progress toward reading them stalled."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "A crucial methodological breakthrough arrived in the 1940s, not from an archaeologist, but from a classics professor in New York who treated the script like a mathematical puzzle. Working with only a handful of published inscriptions, Alice Kober noticed that certain groups of symbols appeared repeatedly with slightly different endings. By cataloging these recurring patterns into systematic grids, she proved that Linear B was an inflected language—meaning words changed their endings to indicate grammar, much like Latin or Russian—even though she still had no idea how a single symbol sounded."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Building directly on Kober's analytical grids, an amateur linguist and professional architect from Britain took the final leap. Fascinated by the script since hearing Evans lecture as a schoolboy, Michael Ventris painstakingly mapped out the relationships between vowels and consonants without assuming any particular language. In 1952, he tested a bold hunch: that several recurring symbol groups represented Cretan town names like Knossos and Amnisos. When he plugged those phonetic values into the rest of the tablets, recognizable words suddenly emerged—revealing, to everyone's astonishment, that Linear B was actually an archaic form of Greek."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Once the code was broken, historians eagerly hoped the tablets would reveal epic poems, royal decrees, or religious myths from the age of the Trojan War. Instead, the translations delivered a far more mundane surprise: virtually every surviving tablet turned out to be an administrative receipt or warehouse inventory. Palace scribes had meticulously recorded counts of bronze chariot wheels, jars of olive oil, flocks of sheep, and rations of grain. Ironically, these temporary clay accounts—meant to be soaked and reused each year—survived only because catastrophic palace fires accidentally baked them into permanent ceramic."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "The decipherment of Linear B pushed the written history of the Greek language back by nearly five centuries, proving that Greek-speaking Mycenaeans had gained control of Crete far earlier than Evans ever accepted. Yet its older cousin, Linear A, remains completely undeciphered to this day. Because scholars still have no bilingual text—such as a Rosetta Stone—and do not know which language family Linear A belongs to, mathematical pattern-matching alone has reached its limit."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The discovery of Cretan clay tablets and an early assumption that slowed research", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Using systematic grids to uncover grammatical patterns without knowing the sounds", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How testing local place names led an architect to identify the hidden language", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "The unexpectedly ordinary contents of the tablets and how they survived", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Historical revisions from the breakthrough and why an older script remains unsolved", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How Bronze Age scribes manufactured durable ceramic tablets for export", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "New evidence linking Linear A to ancient Egyptian hieroglyphs", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual or script to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who demonstrated that Linear B used changing word endings for grammar by organizing recurring symbols into grids?",
+        "options": ["Arthur Evans", "Alice Kober", "Michael Ventris", "Mycenaean scribes"],
+        "correct": "Alice Kober",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who was a trained architect who proved in 1952 that the Cretan tablets were written in an early form of Greek?",
+        "options": ["Alice Kober", "Arthur Evans", "Michael Ventris", "Minoan rulers"],
+        "correct": "Michael Ventris",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which writing system has still not been translated because researchers cannot identify its underlying language family?",
+        "options": ["Linear B", "Linear A", "Archaic Greek", "Latin"],
+        "correct": "Linear A",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "The Linear B clay tablets were originally intended to be temporary records rather than permanent historical archives.",
+        "type": "True",
+        "explanation": "Paragraph D notes that they were 'temporary clay accounts—meant to be soaked and reused each year' and survived only because palace fires accidentally baked them hard.",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Arthur Evans immediately shared photographs of all the Knossos tablets with international linguists to speed up translation.",
+        "type": "False",
+        "explanation": "Paragraph A states the opposite: 'he restricted other scholars' access to the tablets for decades, [so] progress toward reading them stalled.'",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Translations of Linear B provided historians with the oldest known written poems about the Trojan War.",
+        "type": "False",
+        "explanation": "Paragraph D explicitly contradicts this: while historians hoped for epic poems, 'virtually every surviving tablet turned out to be an administrative receipt or warehouse inventory.'",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

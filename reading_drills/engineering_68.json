@@ -1,0 +1,85 @@
+{
+  "id": "engineering_68",
+  "topic": "The Construction of the London Underground",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "By the mid-nineteenth century, London was the largest city in the world, yet its streets were virtually paralyzed by traffic. Hundreds of thousands of commuters poured into the financial center every morning by horse-drawn omnibus, private carriage, and foot, creating gridlock so severe that walking was often faster than riding. Although mainline railways had already connected London to the rest of Britain, Parliament forbade steam locomotives from entering the crowded central districts, leaving passengers stranded at peripheral stations."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "A radical solution—running steam trains directly beneath the city streets—was tirelessly championed for over a decade by a London lawyer named Charles Pearson. Initially mocked by skeptics who predicted that subterranean tunnels would collapse under the weight of buildings or suffocate passengers in coal smoke, the proposal eventually won parliamentary backing. Opening in January 1863, the Metropolitan Railway became the world's first underground passenger rail line, carrying nearly thirty-eight thousand curious travelers on its very first day."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Building this pioneering line required a disruptive technique known as 'cut-and-cover.' Workers tore up major roads, dug massive open trenches roughly ten meters deep, lined the walls with brick arches, and then rebuilt the street surface directly on top. Because the steam engines still produced heavy smoke, engineers had to install clever condensing tanks on the locomotives to trap steam and leave open-air vents along the route—some of which were cleverly disguised behind the false facades of empty residential townhouses."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "While cut-and-cover worked along wide thoroughfares, it proved far too destructive and expensive for London's densely packed historic core. A major engineering leap arrived in the 1890s with the adoption of the Greathead tunneling shield—a cylindrical iron cutting frame that could bore deep through the city's thick layer of clay without disturbing the streets above. Combined with the newly developed electric locomotive, which eliminated the need for ventilation shafts altogether, deep-level 'tube' lines could finally be built beneath the Thames and across the entire metropolis."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "The expansion of the Underground fundamentally reshaped the social geography of modern London. By cutting travel times from the outskirts to the city center, the network encouraged the rapid growth of residential suburbs, allowing working- and middle-class families to escape overcrowded inner-city slums. Beyond transport, the system also pioneered modern information design: in 1931, an electrical draftsman named Harry Beck created a simplified, color-coded schematic map modeled on circuit diagrams—a visual standard now copied by metro systems worldwide."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Severe street congestion and restrictions on mainline trains in Victorian London", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Overcoming public doubt to open the world's first underground railway", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Early trench-digging methods and ways of managing locomotive smoke", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Deep-boring machinery and electric power enable tunnels beneath dense areas", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Suburban growth and a lasting breakthrough in transit map design", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why horse-drawn carriages remained more popular than electric trains", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How World War II air raids permanently closed the Metropolitan Railway", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, line, or device to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who spent more than ten years advocating for an underground railway despite widespread mockery from skeptics?",
+        "options": ["Harry Beck", "Charles Pearson", "Greathead", "Victorian commuters"],
+        "correct": "Charles Pearson",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "What piece of equipment allowed engineers to dig deep tunnels through clay without tearing up the roads overhead?",
+        "options": ["The cut-and-cover trench", "Condensing tanks", "The Greathead tunneling shield", "Electric locomotives"],
+        "correct": "The Greathead tunneling shield",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Who designed a simplified transit diagram in 1931 inspired by electrical circuit layouts?",
+        "options": ["Charles Pearson", "Harry Beck", "Metropolitan Railway engineers", "Parliamentary planners"],
+        "correct": "Harry Beck",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "In the mid-nineteenth century, British lawmakers banned mainline steam trains from operating inside central London.",
+        "type": "True",
+        "explanation": "Paragraph A states that 'Parliament forbade steam locomotives from entering the crowded central districts, leaving passengers stranded at peripheral stations.'",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "The Metropolitan Railway struggled to attract passengers during its opening week because people were terrified of suffocating.",
+        "type": "False",
+        "explanation": "Paragraph B states that despite earlier skepticism, the line carried 'nearly thirty-eight thousand curious travelers on its very first day.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Harry Beck was paid a substantial lifetime royalty by the London Underground for his 1931 map design.",
+        "type": "Not Given",
+        "explanation": "Paragraph E credits Harry Beck with creating the color-coded schematic map in 1931, but it never mentions how much he was paid or whether he received royalties.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

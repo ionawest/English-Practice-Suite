@@ -10,6 +10,7 @@
             --primary-dark: #1f618d;
             --accent: #8e44ad;
             --success: #27ae60;
+            --success-bg: #eafaf1;
             --error: #c0392b;
             --warning: #d35400;
             --bg: #f4f7f6;
@@ -28,17 +29,46 @@
         .screen.active { display: flex; flex-direction: column; }
 
         /* Setup Screen */
-        .setup-screen { max-width: 650px; margin: auto; text-align: center; gap: 20px; }
+        .setup-screen { max-width: 720px; width: 100%; margin: auto; text-align: center; gap: 18px; }
         .setup-screen h1 { font-size: 28px; color: var(--primary); }
         .setup-screen p { color: var(--text-light); line-height: 1.6; }
-        .setup-controls { display: flex; flex-direction: column; gap: 15px; margin-top: 15px; text-align: left; }
-        .input-group label { display: block; font-weight: bold; margin-bottom: 6px; font-size: 14px; }
-        select, input[type="text"] { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 15px; background: #fff; }
+        .setup-controls { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; text-align: left; }
+
+        /* Passage Picker Header & Filters */
+        .picker-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        .picker-stats { font-size: 13px; font-weight: bold; color: var(--text-light); }
+        .sync-badge { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 12px; background: #ecf0f1; color: var(--text-light); }
+        .sync-badge.synced { background: var(--success-bg); color: var(--success); }
+
+        .filter-tabs { display: flex; gap: 8px; }
+        .filter-tab { padding: 6px 12px; border: 1px solid var(--border); background: #fff; border-radius: 20px; font-size: 12px; font-weight: 600; color: var(--text-light); cursor: pointer; transition: all 0.15s; }
+        .filter-tab:hover { border-color: var(--primary); color: var(--primary); }
+        .filter-tab.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+        /* Scrollable Passage List */
+        .passage-list { max-height: 360px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; background: #fafbfc; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+        .passage-item { background: #fff; border: 2px solid var(--border); border-radius: 8px; padding: 12px 14px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; transition: all 0.15s; }
+        .passage-item:hover { border-color: var(--primary); background: #f4f9fd; }
+        .passage-item.completed { background: var(--success-bg); border-color: #a9dfbf; border-left: 5px solid var(--success); }
+        .passage-item.completed:hover { background: #dff5e8; border-color: var(--success); }
+        .passage-item.selected { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.22); }
+        .passage-item.completed.selected { border-color: var(--primary); border-left: 5px solid var(--success); }
+
+        .passage-info { display: flex; flex-direction: column; gap: 3px; }
+        .passage-title { font-size: 15px; font-weight: 700; color: var(--text); }
+        .passage-meta { font-size: 12px; color: var(--text-light); }
+
+        .status-pill { flex-shrink: 0; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 14px; }
+        .status-pill.todo { background: #f0f3f4; color: var(--text-light); }
+        .status-pill.done { background: var(--success); color: #fff; }
+
+        .empty-list-msg { text-align: center; padding: 25px 10px; color: var(--text-light); font-size: 14px; }
 
         /* Buttons */
         .btn { background-color: var(--primary); color: white; border: none; padding: 12px 20px; font-size: 15px; border-radius: 8px; cursor: pointer; font-weight: bold; transition: background 0.2s, transform 0.1s; text-align: center; }
         .btn:hover { background-color: var(--primary-dark); }
         .btn:active { transform: scale(0.98); }
+        .btn:disabled { background-color: #bdc3c7; cursor: not-allowed; }
         .btn-secondary { background-color: #95a5a6; }
         .btn-secondary:hover { background-color: #7f8c8d; }
         .btn-accent { background-color: var(--accent); }
@@ -96,6 +126,7 @@
         /* Responsive Mobile Split */
         @media (max-width: 850px) {
             body { padding: 10px; }
+            .screen { padding: 18px; }
             .workspace { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; height: auto; min-height: calc(100vh - 40px); }
             .text-panel { height: 45vh; }
             .control-panel { min-height: 400px; }
@@ -112,14 +143,23 @@
         <p>Master multi-gear academic reading: structural paragraph mapping, high-speed entity scanning, and deterministic logic traps.</p>
         
         <div class="setup-controls">
-            <div class="input-group">
-                <label for="drillSelect">Select Academic Reading Text:</label>
-                <select id="drillSelect">
-                    <option value="">Loading drills...</option>
-                </select>
+            <div class="picker-header">
+                <div>
+                    <span class="picker-stats" id="completionStats">Loading passages...</span>
+                    <span class="sync-badge" id="syncBadge">Syncing...</span>
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all" onclick="setFilter('all', this)">All</button>
+                    <button class="filter-tab" data-filter="todo" onclick="setFilter('todo', this)">To Do</button>
+                    <button class="filter-tab" data-filter="done" onclick="setFilter('done', this)">Completed</button>
+                </div>
+            </div>
+
+            <div class="passage-list" id="passageList">
+                <div class="empty-list-msg">Loading academic reading texts...</div>
             </div>
             
-            <button class="btn btn-accent" style="margin-top: 10px;" onclick="loadDrill()">Launch Progression Drill</button>
+            <button id="launchBtn" class="btn btn-accent" style="margin-top: 6px;" onclick="loadDrill()" disabled>Launch Progression Drill</button>
             <button class="btn btn-secondary" onclick="window.location.href='index.html'">Back to Menu</button>
         </div>
     </div>
@@ -180,6 +220,14 @@
 </div>
 
 <script>
+    const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwAUYzRONdG5foqJ395nLu_0jAhNz1DgREUyTttFw5fBmGvzcpgHyJxtruXyIJiM7w76w/exec";
+
+    let allDrills = [];
+    let selectedDrillPath = "";
+    let currentFilter = "all";
+    // Maps topic -> { bestScore: number, attempts: number }
+    let completedMap = {};
+
     let currentDrill = null;
     let currentStage = 1; 
 
@@ -197,33 +245,187 @@
         stage3: []
     };
 
-    // --- AUTO-LOAD THE DROPDOWN LIST ---
-    window.onload = async function() {
+    function getStudentName() {
+        return localStorage.getItem("ielts_student_name") || "Student";
+    }
+
+    function getLocalStorageKey() {
+        return `ielts_reading_completed_${getStudentName()}`;
+    }
+
+    function loadLocalCompletions() {
+        try {
+            const raw = localStorage.getItem(getLocalStorageKey());
+            return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function saveLocalCompletion(topic, percentage) {
+        const current = completedMap[topic];
+        completedMap[topic] = {
+            bestScore: current ? Math.max(current.bestScore, percentage) : percentage,
+            attempts: current ? current.attempts + 1 : 1
+        };
+        try {
+            localStorage.setItem(getLocalStorageKey(), JSON.stringify(completedMap));
+        } catch (e) {
+            console.log("Local storage save failed:", e);
+        }
+    }
+
+    // --- AUTO-LOAD PASSAGES + CLOUD COMPLETION SYNC ---
+    async function initSetupScreen() {
+        completedMap = loadLocalCompletions();
+
         try {
             const response = await fetch('reading_drills/index.json');
             if (!response.ok) throw new Error("Index not found.");
-            const drills = await response.json();
-            
-            const selectEl = document.getElementById('drillSelect');
-            selectEl.innerHTML = ''; 
-            
-            drills.forEach(drill => {
-                let option = document.createElement('option');
-                option.value = drill.file;
-                option.innerText = `${drill.topic} (${drill.difficulty})`;
-                selectEl.appendChild(option);
-            });
+            allDrills = await response.json();
+            renderPassageList();
         } catch (error) {
             console.log("Could not load index.json. Did you run the Python script?", error);
+            document.getElementById('passageList').innerHTML = `<div class="empty-list-msg">Could not load reading_drills/index.json.</div>`;
+            return;
         }
-    };
+
+        // Sync completed passages from Google Sheets in the background
+        const syncBadge = document.getElementById('syncBadge');
+        syncBadge.className = 'sync-badge';
+        syncBadge.innerText = 'Syncing with Sheet...';
+
+        try {
+            const fetchUrl = `${WEB_APP_URL}?studentName=${encodeURIComponent(getStudentName())}`;
+            const res = await fetch(fetchUrl);
+            if (!res.ok) throw new Error("Sheet fetch failed");
+            const rows = await res.json();
+
+            let foundCloudTopics = false;
+            const cloudCounts = {};
+
+            rows.forEach(row => {
+                if (row.drill === "Reading" && row.contentType) {
+                    foundCloudTopics = true;
+                    const topic = String(row.contentType).trim();
+                    const pct = Number(row.percentage) || 0;
+                    if (!cloudCounts[topic]) {
+                        cloudCounts[topic] = { bestScore: pct, attempts: 1 };
+                    } else {
+                        cloudCounts[topic].bestScore = Math.max(cloudCounts[topic].bestScore, pct);
+                        cloudCounts[topic].attempts += 1;
+                    }
+                }
+            });
+
+            // Merge cloud data with local data (keeping the higher score/count)
+            Object.keys(cloudCounts).forEach(topic => {
+                const local = completedMap[topic];
+                const cloud = cloudCounts[topic];
+                completedMap[topic] = {
+                    bestScore: local ? Math.max(local.bestScore, cloud.bestScore) : cloud.bestScore,
+                    attempts: local ? Math.max(local.attempts, cloud.attempts) : cloud.attempts
+                };
+            });
+
+            localStorage.setItem(getLocalStorageKey(), JSON.stringify(completedMap));
+            syncBadge.className = 'sync-badge synced';
+            syncBadge.innerText = foundCloudTopics ? '✓ Synced with Sheet' : '✓ Saved Locally';
+            renderPassageList();
+        } catch (err) {
+            console.log("Cloud sync unavailable, using local browser progress:", err);
+            syncBadge.innerText = 'Local Progress Only';
+        }
+    }
+
+    function setFilter(filterType, btnEl) {
+        currentFilter = filterType;
+        document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+        btnEl.classList.add('active');
+        renderPassageList();
+    }
+
+    function renderPassageList() {
+        const listEl = document.getElementById('passageList');
+        const statsEl = document.getElementById('completionStats');
+        const launchBtn = document.getElementById('launchBtn');
+
+        const completedCount = allDrills.filter(d => Boolean(completedMap[d.topic])).length;
+        statsEl.innerText = `Progress: ${completedCount} / ${allDrills.length} Completed`;
+
+        const filtered = allDrills.filter(d => {
+            const isDone = Boolean(completedMap[d.topic]);
+            if (currentFilter === 'todo') return !isDone;
+            if (currentFilter === 'done') return isDone;
+            return true;
+        });
+
+        listEl.innerHTML = '';
+
+        if (filtered.length === 0) {
+            const msg = currentFilter === 'todo'
+                ? "All available passages have been completed!"
+                : "No passages match this filter yet.";
+            listEl.innerHTML = `<div class="empty-list-msg">${msg}</div>`;
+            selectedDrillPath = "";
+            launchBtn.disabled = true;
+            return;
+        }
+
+        // Keep selection if still visible; otherwise auto-select the first visible passage
+        if (!filtered.some(d => d.file === selectedDrillPath)) {
+            selectedDrillPath = filtered[0].file;
+        }
+
+        filtered.forEach(drill => {
+            const record = completedMap[drill.topic];
+            const isDone = Boolean(record);
+
+            const item = document.createElement('div');
+            item.className = `passage-item${isDone ? ' completed' : ''}${drill.file === selectedDrillPath ? ' selected' : ''}`;
+            item.onclick = () => selectPassage(drill.file);
+            item.ondblclick = () => { selectPassage(drill.file); loadDrill(); };
+
+            const infoDiv = document.createElement('div');
+            infoDiv.className = 'passage-info';
+
+            const titleEl = document.createElement('div');
+            titleEl.className = 'passage-title';
+            titleEl.textContent = drill.topic;
+
+            const metaEl = document.createElement('div');
+            metaEl.className = 'passage-meta';
+            metaEl.textContent = isDone
+                ? `${drill.difficulty} • Completed ${record.attempts}x`
+                : `${drill.difficulty}`;
+
+            infoDiv.appendChild(titleEl);
+            infoDiv.appendChild(metaEl);
+
+            const pill = document.createElement('span');
+            pill.className = `status-pill ${isDone ? 'done' : 'todo'}`;
+            pill.textContent = isDone ? `✓ ${record.bestScore}%` : 'To Do';
+
+            item.appendChild(infoDiv);
+            item.appendChild(pill);
+            listEl.appendChild(item);
+        });
+
+        launchBtn.disabled = !selectedDrillPath;
+    }
+
+    function selectPassage(filePath) {
+        selectedDrillPath = filePath;
+        renderPassageList();
+    }
+
+    window.onload = initSetupScreen;
 
     async function loadDrill() {
-        const path = document.getElementById('drillSelect').value;
-        if (!path) return alert("Please select a drill first.");
+        if (!selectedDrillPath) return alert("Please select a drill first.");
         
         try {
-            const response = await fetch(path);
+            const response = await fetch(selectedDrillPath);
             if (!response.ok) throw new Error("Network response error.");
             currentDrill = await response.json();
             startDrillSession();
@@ -326,7 +528,7 @@
         feedback.style.display = 'block';
 
         if (allCorrect) {
-            stage1Correct = currentDrill.text.length; // Full points awarded
+            stage1Correct = currentDrill.text.length;
             feedback.className = 'feedback-box correct';
             feedback.innerText = `Structure successfully mapped in ${stage1Attempts} validation check(s). Stage 2 Scanning unlocked.`;
             drillHistory.stage1 = { passed: true, attempts: stage1Attempts, usedHelp: false };
@@ -351,19 +553,17 @@
             const select = document.getElementById(`select_${p.paragraph_id}`);
             const matchedOption = currentDrill.stage_1_headings.options.find(o => o.matches === p.paragraph_id);
             
-            // Check if they currently had it right before giving up to salvage partial points
             if (matchedOption && select.value === matchedOption.id) {
                 currentCorrectCount++;
             }
 
-            // Force the UI to show the correct answer
             if (matchedOption) {
                 select.value = matchedOption.id;
                 select.className = 'heading-dropdown correct';
             }
         });
 
-        stage1Correct = currentCorrectCount; // Assign partial points
+        stage1Correct = currentCorrectCount;
         const feedback = document.getElementById('feedbackBox');
         feedback.style.display = 'block';
         feedback.className = 'feedback-box wrong';
@@ -406,10 +606,8 @@
         const q = questions[stage2Index];
         const card = document.getElementById('questionCard');
         
-        // Shuffle the multiple-choice options for Stage 2
         const shuffledOptions = [...q.options].sort(() => Math.random() - 0.5);
         
-        // Pass the string value directly instead of the array index
         let optionsHtml = shuffledOptions.map(opt => `
             <button class="option-btn" onclick="handleStage2Answer(this, '${opt.replace(/'/g, "\\'")}')">${opt}</button>
         `).join('');
@@ -500,7 +698,7 @@
             prompt: q.prompt,
             chosen: chosen,
             correct: q.type,
-            explanation: q.explanation, // No longer injected directly as a string parameter
+            explanation: q.explanation,
             isCorrect: isCorrect
         });
 
@@ -572,11 +770,13 @@
         document.getElementById('drillScreen').classList.remove('active');
         document.getElementById('endScreen').classList.add('active');
 
-        // Total questions equal the number of paragraphs (Stage 1) plus scanning/logic questions
         const stage1Total = currentDrill.text.length;
         const totalQuestions = stage1Total + currentDrill.stage_2_scanning.questions.length + currentDrill.stage_3_logic.questions.length;
         const totalEarned = stage1Correct + stage2Correct + stage3Correct;
         const totalPercentage = Math.round((totalEarned / totalQuestions) * 100);
+
+        // Save completion immediately so the menu highlights it right away
+        saveLocalCompletion(currentDrill.topic, totalPercentage);
 
         const stage1Text = drillHistory.stage1.usedHelp 
             ? `Used Answer Key (${stage1Correct}/${stage1Total} pre-help)` 
@@ -623,8 +823,7 @@
         });
 
         // --- GOOGLE SHEETS CLOUD SAVING ---
-        const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwAUYzRONdG5foqJ395nLu_0jAhNz1DgREUyTttFw5fBmGvzcpgHyJxtruXyIJiM7w76w/exec";
-        const studentName = localStorage.getItem("ielts_student_name") || "Student";
+        const studentName = getStudentName();
 
         let mistakes = [];
         if (drillHistory.stage1.usedHelp) mistakes.push(`Stage 1: Used Help`);
@@ -657,8 +856,7 @@
         document.getElementById('drillScreen').classList.remove('active');
         document.getElementById('setupScreen').classList.add('active');
         
-        // Refresh the dropdown dynamically upon reset
-        window.onload(); 
+        initSetupScreen(); 
     }
 </script>
 

@@ -1,0 +1,85 @@
+{
+  "id": "marine_63",
+  "topic": "Deep-Sea Hydrothermal Vents and Life Without Sunlight",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "For centuries, biologists operated under a fundamental rule: all complex life on Earth ultimately depends on sunlight. Plants and algae capture solar energy through photosynthesis, forming the base of every food chain on land and in the ocean. That assumption was shattered in 1977 when oceanographers exploring the Galápagos Rift in a deep-sea submersible named Alvin descended two and a half kilometers into total darkness. Instead of a barren, lifeless seabed, their floodlights revealed dense colonies of giant clams, ghostly white crabs, and towering red-plumed tube worms clustered around vents of scalding mineral water."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "These underwater oases, known as hydrothermal vents, form along the boundaries where Earth's tectonic plates slowly pull apart. Frigid seawater seeps downward through cracks in the ocean floor until it nears chambers of molten rock deep beneath the crust. Heated to temperatures exceeding four hundred degrees Celsius—yet prevented from boiling by the crushing weight of the ocean above—the superheated fluid dissolves minerals from the surrounding rock before shooting back up into the freezing sea. As the hot minerals hit cold water, they instantly solidify into dark, chimney-like towers often called 'black smokers.'"
+    },
+    {
+      "paragraph_id": "C",
+      "content": "The discovery raised an immediate biological mystery: how were these massive tube worms surviving without mouths, stomachs, or any access to sunlit surface food? Examining the worms' internal tissues in 1981, Harvard graduate student Colleen Cavanaugh uncovered billions of symbiotic bacteria packed inside a specialized organ. Rather than using sunlight, these microbes perform 'chemosynthesis'—a chemical process that converts toxic hydrogen sulfide gas escaping from the vents into usable energy and nutrients, feeding the worms from the inside out."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Because vent organisms thrive under extreme pressure, intense heat, and toxic metal concentrations that would instantly kill surface species, they have become a major focus for biotechnology. Researchers are particularly interested in the heat-resistant enzymes produced by vent microbes, which remain stable at temperatures where ordinary biological molecules break down. Similar enzymes from thermal environments are already used in medical DNA testing, industrial cleaning agents, and biofuel processing, prompting pharmaceutical firms to screen deep-sea samples for novel compounds."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Beyond Earth's oceans, hydrothermal vents have reshaped how astronomers search for extraterrestrial life. Because chemosynthesis requires only liquid water, rock, and internal planetary heat, scientists now consider the ice-covered subsurface oceans of moons like Jupiter's Europa and Saturn's Enceladus prime candidates for microbial life. Back on Earth, however, these fragile deep-sea ecosystems face a new threat: commercial mining companies are eyeing the mineral-rich chimneys for copper, zinc, and gold, sparking urgent international debates over how to protect habitats we have only barely begun to understand."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "An unexpected deep-ocean discovery that overturned a core biological rule", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "The geological mechanism that creates mineral chimneys on the seabed", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How internal bacteria convert toxic vent gases into food for their hosts", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Commercial and medical interest in heat-tolerant deep-sea molecules", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Implications for space exploration alongside emerging industrial threats", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why deep-sea submersibles are unable to collect samples near molten rock", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Evidence that giant tube worms migrate to sunlit waters during winter", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, vessel, or process to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who discovered that billions of internal bacteria were feeding giant tube worms through a chemical process?",
+        "options": ["Colleen Cavanaugh", "Alvin", "Oceanographers", "Astronomers"],
+        "correct": "Colleen Cavanaugh",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "What is the name of the deep-sea vessel that first revealed thriving animal colonies along the Galápagos Rift?",
+        "options": ["Black smokers", "Alvin", "Europa", "Enceladus"],
+        "correct": "Alvin",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "What biological process allows deep-sea microbes to generate nutrients from hydrogen sulfide without sunlight?",
+        "options": ["Photosynthesis", "Chemosynthesis", "Biofuel processing", "Tectonic shifting"],
+        "correct": "Chemosynthesis",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Water heated to over four hundred degrees Celsius near hydrothermal vents boils violently because of the volcanic heat.",
+        "type": "False",
+        "explanation": "Paragraph B states that the superheated fluid is 'prevented from boiling by the crushing weight of the ocean above.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The existence of chemosynthesis has encouraged astronomers to look for life on icy moons that receive very little sunlight.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that because chemosynthesis needs only water, rock, and internal heat, scientists view the ice-covered oceans of Europa and Enceladus as prime candidates for microbial life.",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "International maritime law currently bans all commercial mining within fifty kilometers of active black smokers.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that mining interest is 'sparking urgent international debates,' but it never states that a fifty-kilometer legal ban is currently in place.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

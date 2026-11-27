@@ -1,0 +1,85 @@
+{
+  "id": "neuroscience_62",
+  "topic": "The Circadian Clock and the Biology of Modern Sleep",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Long before the invention of mechanical clocks, living organisms evolved internal timing systems to synchronize their biology with the twenty-four-hour rotation of the Earth. In humans, this master pacemaker—known as the circadian rhythm—governs far more than simple sleepiness and wakefulness. Core body temperature, hormone secretion, digestive efficiency, and even cardiovascular blood pressure all rise and fall along predictable daily curves, preparing the body for physical activity during daylight and cellular repair after dark."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "For decades, biologists debated whether these daily cycles were genuinely internal or merely passive reactions to sunrise and sunset. In 1962, a dramatic self-experiment settled the question when a researcher spent two months living alone inside a freezing, pitch-black underground cave in the French Alps without any clocks or sunlight. Recording his own sleeping and waking hours by telephone with a surface team, French geologist Michel Siffre discovered that his body still maintained a regular sleep-wake cycle—though it drifted slightly longer than twenty-four hours—proving the existence of an autonomous internal clock."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Because the human internal clock naturally runs slightly slow, it must be reset every morning by environmental cues, the most powerful of which is light. Specialized light-sensitive cells in the eye—completely separate from the rods and cones used for vision—detect morning brightness and send direct signals to a tiny cluster of neurons in the brain. Upon receiving this signal, the brain halts the production of melatonin, a hormone that promotes drowsiness, and triggers a surge of cortisol to boost alertness."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Modern urban life, however, routinely scrambles these ancient biological signals. Spending most of the day inside dimly lit offices deprives the brain of strong morning daylight, while bright overhead LEDs and glowing smartphone screens flood the eyes with short-wavelength blue light late at night. Because the eye's circadian receptors are especially sensitive to blue wavelengths, evening screen exposure tricks the brain into believing it is still midday, delaying melatonin release and shrinking deep restorative sleep."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "The consequences of chronic circadian misalignment extend well beyond feeling groggy the next morning. Epidemiological studies of long-term night-shift workers—whose schedules force them to eat and stay awake when their internal organs expect rest—consistently show elevated rates of metabolic disorders, heart disease, and mood disturbances. In response, chronobiologists are now collaborating with hospital designers and school boards to introduce dynamic indoor lighting and later morning start times for adolescents, whose biological clocks naturally shift later during puberty."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The wide range of daily bodily functions regulated by an internal timer", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "An underground isolation experiment proving the clock operates without sunlight", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "The eye-to-brain pathway that resets hormone levels each morning", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "How indoor routines and artificial evening light confuse biological timing", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Long-term health risks of schedule mismatch and institutional efforts to adapt", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why melatonin supplements are banned for commercial airline pilots", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How the invention of mechanical clocks reduced industrial accidents", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, hormone, or group to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who demonstrated that human sleep cycles continue independently of daylight by living in a dark Alpine cave for two months?",
+        "options": ["Michel Siffre", "Chronobiologists", "Night-shift workers", "Adolescents"],
+        "correct": "Michel Siffre",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Which hormone is suppressed by morning light signals to help the body transition out of drowsiness?",
+        "options": ["Cortisol", "Melatonin", "Blue light", "Circadian receptors"],
+        "correct": "Melatonin",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which group experiences a natural biological delay in their sleep-wake timing during a specific stage of growth?",
+        "options": ["Night-shift workers", "Surface team members", "Adolescents", "Hospital designers"],
+        "correct": "Adolescents",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "The cells in the human eye that detect light for the circadian clock are the same rods and cones responsible for normal eyesight.",
+        "type": "False",
+        "explanation": "Paragraph C explicitly states that these specialized light-sensitive cells are 'completely separate from the rods and cones used for vision.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Wearing yellow-tinted glasses in the evening completely eliminates the negative effects of smartphone screens on sleep.",
+        "type": "Not Given",
+        "explanation": "Paragraph D discusses how blue light from screens delays melatonin release, but the passage never mentions yellow-tinted glasses or any protective eyewear.",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Michel Siffre's cave experiment revealed that without sunlight, the human body's natural cycle runs slightly longer than an exact twenty-four-hour day.",
+        "type": "True",
+        "explanation": "Paragraph B states that his body maintained a regular cycle, 'though it drifted slightly longer than twenty-four hours.'",
+        "found_in_paragraph": "B"
+      }
+    ]
+  }
+}

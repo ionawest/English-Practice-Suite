@@ -1,0 +1,85 @@
+{
+  "id": "archaeology_58",
+  "topic": "The Antikythera Mechanism: An Ancient Greek Astronomical Computer",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "In 1900, a group of Greek sponge divers sheltering from a Mediterranean storm stumbled upon the remains of an ancient Roman-era shipwreck off the small island of Antikythera. Among the marble statues, pottery, and bronze coins hauled to the surface was a heavily corroded, shoebox-sized lump of metal and wood. Initially overlooked as a minor curiosity, the encrusted object split open months later in a museum in Athens, revealing a bewildering interior of precision-cut bronze gearwheels that seemed entirely out of place in the second century BCE."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "For over fifty years, archaeologists struggled to determine what the mysterious device was actually used for, with early theories ranging from a navigational astrolabe to an ornate mechanical toy. The first systematic attempt to decode its internal layout took place in the 1950s, when X-ray photographs finally peered through the centuries of marine corrosion. Concluding that the interlocking gears functioned as a sophisticated analog computer capable of calculating astronomical positions, a groundbreaking reconstruction of the device was published by British physicist and historian Derek de Solla Price."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "While Price's work revolutionized scholars' understanding of ancient engineering, the limitations of mid-twentieth-century X-rays left many details obscured. In 2005, an international team led by Cardiff University astrophysicist Mike Edmunds employed a custom-built, eight-ton X-ray scanner to create high-resolution three-dimensional images of all eighty-two surviving fragments. This advanced imaging uncovered thousands of microscopic Greek inscriptions hidden beneath the calcified crust—essentially an ancient user manual engraved directly onto the bronze casing."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "By combining these newly legible inscriptions with precise gear-tooth counts, researchers confirmed that the mechanism was far more ambitious than previously imagined. By turning a single hand crank on the side of the wooden box, an operator could set any date and immediately read the positions of the sun, moon, and five known planets. Remarkably, one ingenious pin-and-slot gear even mimicked the moon's irregular orbital speed, while dials on the rear predicted both lunar and solar eclipses as well as the four-year cycle of the ancient Olympic Games."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Perhaps the greatest puzzle surrounding the Antikythera Mechanism is why no comparable devices have ever been found from the same era. Historians point out that bronze was a valuable metal in antiquity, meaning broken or outdated machines were almost certainly melted down and recycled into weapons or coins. Had this particular cargo ship not sunk to the seabed, modern historians might never have realized that ancient Greek craftsmen possessed mechanical skills that would not reappear in Europe until the invention of medieval cathedral clocks over a millennium later."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The accidental seabed discovery of an unexpected mechanical object", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Early imaging that first identified the device's astronomical purpose", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Modern 3D scanning reveals hidden instructional text", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "The wide range of celestial and cultural cycles tracked by the gears", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "A likely explanation for the absence of similar surviving artifacts", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How ancient sailors used bronze gears to steer cargo ships", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Disagreements among Greek museums over ownership of the shipwreck", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual or group to their corresponding action or discovery.",
+    "questions": [
+      {
+        "prompt": "Who published the first major reconstruction identifying the corroded gears as an astronomical calculating machine?",
+        "options": ["Mike Edmunds", "Derek de Solla Price", "Greek sponge divers", "Medieval clockmakers"],
+        "correct": "Derek de Solla Price",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who directed the 2005 scanning project that uncovered thousands of hidden Greek inscriptions?",
+        "options": ["Derek de Solla Price", "Greek sponge divers", "Mike Edmunds", "Athens museum staff"],
+        "correct": "Mike Edmunds",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Who originally located the sunken vessel while taking cover from bad weather?",
+        "options": ["Greek sponge divers", "Cardiff University researchers", "Derek de Solla Price", "Ancient Greek craftsmen"],
+        "correct": "Greek sponge divers",
+        "found_in_paragraph": "A"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "When the corroded object was first recovered from the shipwreck, museum staff immediately recognized its extraordinary historical value.",
+        "type": "False",
+        "explanation": "Paragraph A states that it was 'initially overlooked as a minor curiosity' until it split open months later in Athens.",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "The mechanism could predict the dates of major sporting festivals in addition to astronomical events.",
+        "type": "True",
+        "explanation": "Paragraph D notes that dials on the rear predicted eclipses 'as well as the four-year cycle of the ancient Olympic Games.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Researchers have conclusively identified the exact Greek workshop in Rhodes where the Antikythera Mechanism was manufactured.",
+        "type": "Not Given",
+        "explanation": "The text discusses the shipwreck, the inscriptions, and ancient Greek craftsmen, but never mentions Rhodes or identifies a specific workshop where it was built.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

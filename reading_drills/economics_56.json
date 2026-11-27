@@ -1,0 +1,85 @@
+{
+  "id": "economics_56",
+  "topic": "The Paradox of Choice in Modern Consumer Markets",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Classical economic theory rests on a straightforward assumption: the more options consumers are given, the better off they will be. In theory, a wider range of products allows every individual to find an item that precisely matches their personal preferences and budget. Consequently, modern supermarkets, streaming platforms, and financial institutions have spent decades expanding their catalogs to offer hundreds of variations of virtually every product."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "However, real-world consumer behavior frequently contradicts this traditional assumption. In a landmark field experiment conducted at an upscale California grocery store, shoppers were presented with a tasting booth displaying either six varieties of gourmet jam or twenty-four varieties. Although the larger display attracted noticeably more passersby to stop and sample the fruit spreads, only three percent of those visitors actually purchased a jar. In contrast, thirty percent of shoppers who encountered the smaller, six-flavor display went on to buy jam—a striking result documented by Columbia University psychologist Sheena Iyengar."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Psychologists attribute this counterintuitive drop in sales to a phenomenon known as 'choice overload.' When faced with a manageable number of alternatives, the human brain can easily compare features and reach a confident decision. Yet when the number of options multiplies, the mental effort required to evaluate every trade-off increases sharply. Rather than risk making a poor selection, many consumers experience decision paralysis and walk away empty-handed."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Even when consumers do manage to make a purchase from an extensive catalog, abundance can quietly undermine their long-term satisfaction. Arguing that excessive freedom of choice actually fuels anxiety and post-purchase regret, the term 'the paradox of choice' was popularized by American psychologist Barry Schwartz. When only two options exist and a product disappoints, buyers tend to blame the manufacturer. When dozens of alternatives were available, however, buyers often blame themselves for failing to select the ideal option, imagining that one of the rejected alternatives would have been superior."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Recognizing these psychological limits, many successful retailers have begun deliberately curating their inventories rather than maximizing them. Discount supermarket chains, for example, often stock only one or two carefully selected brands of each staple item, which lowers both operational costs and customer stress. Nevertheless, follow-up studies suggest that choice overload is not universal; consumers who already possess deep expertise in a category—such as wine collectors or professional photographers—still generally prefer extensive selections."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The traditional economic belief that more options always benefit buyers", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "A supermarket experiment showing that larger displays can reduce sales", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How excessive mental effort leads shoppers to avoid deciding altogether", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Why having too many alternatives can cause self-blame after a purchase", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Retail strategies for limiting stock and an exception to the theory", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How online streaming platforms use algorithms to price their subscriptions", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "The history of gourmet food marketing in California", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual or group to their corresponding action or finding.",
+    "questions": [
+      {
+        "prompt": "Who conducted a grocery store study showing that shoppers were far more likely to buy from a smaller selection?",
+        "options": ["Barry Schwartz", "Sheena Iyengar", "Classical economists", "Wine collectors"],
+        "correct": "Sheena Iyengar",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who argued that an excess of alternatives increases consumer anxiety and feelings of regret?",
+        "options": ["Sheena Iyengar", "Discount supermarket chains", "Barry Schwartz", "Professional photographers"],
+        "correct": "Barry Schwartz",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which group of buyers tends to remain comfortable with large product selections despite the risk of overload?",
+        "options": ["Passersby in California", "Consumers with deep category expertise", "Discount supermarket shoppers", "First-time buyers"],
+        "correct": "Consumers with deep category expertise",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "In the California grocery store experiment, the 24-variety booth drew fewer people to stop and taste the jam than the 6-variety booth.",
+        "type": "False",
+        "explanation": "Paragraph B states the opposite: 'the larger display attracted noticeably more passersby to stop and sample the fruit spreads,' even though fewer of them bought a jar.",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Shoppers who are disappointed with a purchase are more likely to hold themselves responsible if they had many alternatives to choose from.",
+        "type": "True",
+        "explanation": "Paragraph D explains that when dozens of alternatives were available, 'buyers often blame themselves for failing to select the ideal option.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Discount supermarket chains that limit their product variety consistently earn higher annual profits than traditional supermarkets.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that stocking fewer brands 'lowers both operational costs and customer stress,' but it never compares their annual profits to traditional supermarkets.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

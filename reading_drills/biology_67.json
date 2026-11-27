@@ -1,0 +1,85 @@
+{
+  "id": "biology_67",
+  "topic": "The Arctic Tern: Earth's Longest Annual Migration",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Weighing roughly as much as a medium-sized apple, the Arctic tern hardly looks built for extreme endurance. Yet every year, this slender seabird completes the longest known migration in the animal kingdom, traveling from its summer breeding grounds in the Arctic Circle all the way to the pack ice of Antarctica and back again. Because it chases the polar summer across both hemispheres, the bird experiences more hours of daylight each year than any other creature on Earth."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "For decades, ornithologists estimated that the round-trip flight covered roughly forty thousand kilometers, assuming the birds flew in a fairly direct line down the Atlantic Ocean. That assumption changed dramatically in 2010 when an international team led by Greenland-based biologist Carsten Egevang attached tiny, lightweight light-level loggers to the legs of seventy birds. When the devices were recovered the following year, the data revealed that the terns actually follow a sweeping S-shaped route to take advantage of prevailing global winds—bringing their true annual distance to an astonishing seventy to ninety thousand kilometers."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Completing such an exhausting journey requires remarkable energy management. Rather than flying continuously at full speed, the birds pause for weeks at productive ocean 'staging areas,' particularly in the mid-North Atlantic, where deep-water currents push nutrient-rich plankton and small fish to the surface. Furthermore, because Arctic terns possess long, narrow wings and light bodies, they can glide effortlessly on ocean updrafts for hours at a time, conserving vital fat reserves over barren stretches of open sea."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "How a small bird navigates across tens of thousands of kilometers of featureless ocean without getting lost remains an active area of biological research. Evidence suggests that Arctic terns do not rely on a single compass, but rather integrate multiple environmental cues. During clear days, they track the position of the sun across the sky, while at night they orient themselves using star patterns. Additionally, like several other long-distance migrants, they appear able to sense subtle variations in Earth's magnetic field, allowing them to stay on course even through dense polar fog."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Because Arctic terns can live for more than thirty years, a single bird may fly over two and a half million kilometers in its lifetime—roughly equivalent to three round trips to the Moon. However, this extraordinary lifestyle makes the species highly sensitive to rapid climate shifts. Warming ocean temperatures are altering the distribution of the tiny fish and krill that terns rely on at both poles, while melting Antarctic sea ice reduces the floating platforms where the birds rest and molt their feathers during the southern summer."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "An overview of a small seabird's record-breaking pole-to-pole journey", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Tracking devices reveal a much longer, wind-assisted flight path", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Feeding stops and physical traits that help conserve energy", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "The combination of natural signals used to stay on course", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Lifetime flight totals and emerging threats from polar warming", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How commercial fishing fleets protect seabirds during winter storms", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why Arctic terns have stopped breeding in the Northern Hemisphere", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, feature, or location to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who led the 2010 tracking study that proved the birds fly an S-shaped route to use global winds?",
+        "options": ["Carsten Egevang", "Ornithologists", "Arctic terns", "Polar researchers"],
+        "correct": "Carsten Egevang",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Where do migrating terns pause for weeks to feed on fish pushed to the surface by deep currents?",
+        "options": ["Antarctic sea ice", "Mid-North Atlantic staging areas", "The Arctic Circle", "Barren open sea"],
+        "correct": "Mid-North Atlantic staging areas",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which navigational cue allows the seabirds to maintain their direction when fog blocks the sky?",
+        "options": ["Star patterns", "The position of the sun", "Earth's magnetic field", "Ocean updrafts"],
+        "correct": "Earth's magnetic field",
+        "found_in_paragraph": "D"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Before 2010, scientists underestimated the total distance Arctic terns travel each year because they assumed the birds flew a straighter path.",
+        "type": "True",
+        "explanation": "Paragraph B notes that ornithologists previously estimated 40,000 kilometers 'assuming the birds flew in a fairly direct line,' whereas the 2010 loggers revealed a 70,000–90,000 kilometer S-shaped route.",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Arctic terns are able to sleep while gliding on ocean updrafts during the longest stretches of their flight.",
+        "type": "Not Given",
+        "explanation": "Paragraph C mentions that they can glide effortlessly on ocean updrafts for hours to conserve fat reserves, but it never states whether they sleep while gliding.",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "The disappearance of Antarctic sea ice removes resting surfaces that the birds use while shedding and regrowing their feathers.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that 'melting Antarctic sea ice reduces the floating platforms where the birds rest and molt their feathers during the southern summer.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

@@ -1,5 +1,10 @@
 [
     {
+        "file": "reading_drills/acoustics_65.json",
+        "topic": "The Acoustic Secrets of the Ancient Theater of Epidaurus",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/agriculture_26.json",
         "topic": "The Global Spread of the Potato",
         "difficulty": "Band 6.5"
@@ -10,14 +15,34 @@
         "difficulty": "Band 7.5-8.0"
     },
     {
+        "file": "reading_drills/agriculture_66.json",
+        "topic": "The Columbian Exchange: How the Potato Reshaped Modern Europe",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/anthropology_53.json",
+        "topic": "Lucy and the Origins of Human Walking",
+        "difficulty": "Band 6.5"
+    },
+    {
         "file": "reading_drills/archaeology_47.json",
         "topic": "The Ancient Computer: The Antikythera Mechanism",
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/archaeology_58.json",
+        "topic": "The Antikythera Mechanism: An Ancient Greek Astronomical Computer",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/architecture_38.json",
         "topic": "The Construction of the Great Wall",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/architecture_60.json",
+        "topic": "Biomimetic Architecture: Cooling Skyscrapers Like Termite Mounds",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/biography_24.json",
@@ -35,14 +60,34 @@
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/biology_67.json",
+        "topic": "The Arctic Tern: Earth's Longest Annual Migration",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/botany_48.json",
         "topic": "The Secret Underground Network of Trees",
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/conservation_69.json",
+        "topic": "The Svalbard Global Seed Vault: Safeguarding Crop Diversity",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/culture_33.json",
         "topic": "The Discovery of the Rosetta Stone",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/earthscience_55.json",
+        "topic": "Exploring the Deepest Place on Earth",
+        "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/ecology_59.json",
+        "topic": "Mycorrhizal Networks: The Underground Economy of Forests",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/economics_31.json",
@@ -55,13 +100,18 @@
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/economics_56.json",
+        "topic": "The Paradox of Choice in Modern Consumer Markets",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/economist_business_10.json",
-        "topic": "The Technological Disruption of the Culture Business",
+        "topic": "The impact of technological disruption on the entertainment industry",
         "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/economist_genetics_08.json",
-        "topic": "Designer Children and the Future of Predictive Genetics",
+        "topic": "Developments in predictive genetics and embryonic selection",
         "difficulty": "Band 7.5"
     },
     {
@@ -77,6 +127,16 @@
     {
         "file": "reading_drills/economist_sociology_16.json",
         "topic": "The Growing Ideological Divide Between Young Men and Women",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/engineering_52.json",
+        "topic": "The Invention That Created the Skyscraper",
+        "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/engineering_68.json",
+        "topic": "The Construction of the London Underground",
         "difficulty": "Band 7.5"
     },
     {
@@ -120,6 +180,21 @@
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/linguistics_54.json",
+        "topic": "Esperanto: A Language Designed for Global Peace",
+        "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/linguistics_64.json",
+        "topic": "Cracking Linear B: The Decipherment of Europe's Oldest Script",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/linguistics_70.json",
+        "topic": "Linguistic Relativity: Does Language Shape How We Think?",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/literature_44.json",
         "topic": "The Ghost Story Competition That Created Frankenstein",
         "difficulty": "Band 6.5"
@@ -128,6 +203,16 @@
         "file": "reading_drills/marine_50.json",
         "topic": "The Musical Communication of Whales",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/marine_63.json",
+        "topic": "Deep-Sea Hydrothermal Vents and Life Without Sunlight",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/materials_55.json",
+        "topic": "The Self-Healing Chemistry of Ancient Roman Concrete",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/mathematics_30.json",
@@ -140,6 +225,11 @@
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/medicine_61.json",
+        "topic": "Bacteriophages: Recruiting Viruses to Fight Drug-Resistant Infections",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/meteorology_40.json",
         "topic": "The Formation and Danger of Hurricanes",
         "difficulty": "Band 6.5"
@@ -147,26 +237,26 @@
     {
         "file": "reading_drills/natgeo_agriculture_15.json",
         "topic": "The Next Green Revolution: Genetics vs. Organic Agriculture",
-        "difficulty": "Band 7.5"
+        "difficulty": "Band 7.0"
     },
     {
         "file": "reading_drills/natgeo_climate_02.json",
         "topic": "The Greenhouse Effect: Human Acceleration",
-        "difficulty": "Band 7.5"
+        "difficulty": "Band 7.0"
     },
     {
         "file": "reading_drills/natgeo_conservation_05.json",
         "topic": "Building Community Through Environmental Conservation",
-        "difficulty": "Band 7.5"
+        "difficulty": "Band 7.0"
     },
     {
         "file": "reading_drills/natgeo_energy_20.json",
-        "topic": "The Complexities and Trade-offs of Biomass Energy",
+        "topic": "The Advantages and Drawbacks of Biomass Energy",
         "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/natgeo_environment_18.json",
-        "topic": "Restoring the Ecological Foundation of the Hudson-Raritan Estuary",
+        "topic": "Restoring Oyster Habitats in the Hudson-Raritan Estuary",
         "difficulty": "Band 7.5"
     },
     {
@@ -182,12 +272,12 @@
     {
         "file": "reading_drills/natgeo_history_22.json",
         "topic": "The Evolution of Kingdoms: From Absolute Rule to Constitutional Monarchy",
-        "difficulty": "Band 7.5"
+        "difficulty": "Band 7.0"
     },
     {
         "file": "reading_drills/natgeo_infrastructure_04.json",
         "topic": "Case Study: The California Energy Crisis",
-        "difficulty": "Band 7.5"
+        "difficulty": "Band 7.0"
     },
     {
         "file": "reading_drills/natgeo_resources_19.json",
@@ -207,6 +297,11 @@
     {
         "file": "reading_drills/natgeo_wildlife_23.json",
         "topic": "How to Save the Red Wolf From Extinction",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/neuroscience_62.json",
+        "topic": "The Circadian Clock and the Biology of Modern Sleep",
         "difficulty": "Band 7.5"
     },
     {
@@ -235,6 +330,11 @@
         "difficulty": "Band 7.5"
     },
     {
+        "file": "reading_drills/psychology_51.json",
+        "topic": "The Power of the Placebo Effect",
+        "difficulty": "Band 6.5"
+    },
+    {
         "file": "reading_drills/space_36.json",
         "topic": "Apollo 11 and the Journey to the Moon",
         "difficulty": "Band 6.5"
@@ -253,5 +353,10 @@
         "file": "reading_drills/travel_42.json",
         "topic": "The Golden Age of Train Travel: The Orient Express",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/urban_57.json",
+        "topic": "Sponge Cities: Redesigning Urban Landscapes for Extreme Rainfall",
+        "difficulty": "Band 7.5"
     }
 ]

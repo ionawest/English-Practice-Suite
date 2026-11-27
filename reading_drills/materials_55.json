@@ -1,0 +1,85 @@
+{
+  "id": "materials_55",
+  "topic": "The Self-Healing Chemistry of Ancient Roman Concrete",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Modern Portland cement, the binding agent used in almost all contemporary concrete structures, typically begins to deteriorate within a few decades, particularly when exposed to saltwater. In stark contrast, ancient Roman piers, aqueducts, and harbor breakwaters have withstood relentless Mediterranean waves for over two thousand years. For generations, civil engineers struggled to explain why Roman structures grew stronger over time while modern steel-reinforced concrete steadily crumbled."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Initially, historians assumed the secret lay purely in the Romans' use of volcanic ash, known as pozzolana, sourced from the region around Mount Vesuvius. While this volcanic ingredient certainly produced a durable mixture, it did not fully account for the remarkable longevity of marine structures. A breakthrough occurred when geologists examined microscopic samples from ancient harbors and noticed tiny, millimeter-sized white chunks of mineral embedded throughout the material. Previously dismissed as evidence of sloppy mixing, these white flecks—called lime clasts—were revealed to be the key to the concrete's survival by a research team led by Admir Masic at the Massachusetts Institute of Technology."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "To understand how these lime clasts formed, researchers re-examined ancient architectural texts written by the Roman engineer Vitruvius. They discovered that instead of mixing lime with water first, Roman builders likely combined quicklime—a highly reactive form of calcium oxide—directly with volcanic ash and water at extreme temperatures. This process, termed 'hot mixing,' generated intense chemical heat that created pockets of reactive calcium inside the hardened concrete. Crucially, it also drastically reduced the time required for the material to set, enabling faster construction across the empire."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "The true value of these embedded calcium pockets becomes apparent only when the concrete begins to age. Whenever tiny structural cracks form due to shifting ground or crashing waves, rainwater or seawater inevitably seeps into the gaps. As moisture reaches the trapped lime clasts, it dissolves the calcium, creating a rich chemical solution that flows into the fracture. Once exposed to air, this solution rapidly crystallizes into solid calcium carbonate, effectively sealing the crack before it can widen and compromise the building."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Today, this ancient self-healing mechanism is attracting intense interest from climate scientists as well as engineers. Conventional cement manufacturing is responsible for roughly eight percent of global carbon dioxide emissions, largely because it requires heating limestone in massive kilns and frequent replacement of aging infrastructure. Although hot-mixed Roman concrete cannot easily replace modern steel-reinforced concrete in towering skyscrapers, adapting its self-repairing chemistry could extend the lifespan of bridges and seawalls, substantially lowering the construction industry's long-term environmental footprint."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "A striking contrast in durability between ancient and modern building materials", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Re-evaluating a previously dismissed feature inside Roman samples", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How a high-temperature mixing technique altered setting times and chemistry", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "The chemical process that allows damaged concrete to repair itself", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Potential environmental benefits and structural limits of adopting ancient methods", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why volcanic eruptions forced Roman builders to abandon coastal harbors", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "The financial cost of extracting limestone for modern skyscrapers", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, text, or material to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who led the university team that proved tiny white mineral chunks were responsible for the concrete's durability?",
+        "options": ["Admir Masic", "Vitruvius", "Portland cement", "Pozzolana"],
+        "correct": "Admir Masic",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Whose historical writings helped modern scientists deduce that Roman builders used a high-temperature mixing method?",
+        "options": ["Admir Masic", "Vitruvius", "Civil engineers", "Climate scientists"],
+        "correct": "Vitruvius",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "What volcanic ingredient was originally thought to be the sole explanation for the strength of Roman structures?",
+        "options": ["Lime clasts", "Quicklime", "Pozzolana", "Calcium carbonate"],
+        "correct": "Pozzolana",
+        "found_in_paragraph": "B"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Geologists had always recognized that the small white flecks inside Roman concrete were an intentional design feature.",
+        "type": "False",
+        "explanation": "Paragraph B states that these white flecks were 'previously dismissed as evidence of sloppy mixing' before Admir Masic's team revealed their true function.",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The hot-mixing technique allowed Roman construction projects to be completed more quickly.",
+        "type": "True",
+        "explanation": "Paragraph C notes that hot mixing 'drastically reduced the time required for the material to set, enabling faster construction across the empire.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Modern engineers have already begun constructing high-rise apartment towers using hot-mixed Roman concrete.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly states that 'hot-mixed Roman concrete cannot easily replace modern steel-reinforced concrete in towering skyscrapers.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

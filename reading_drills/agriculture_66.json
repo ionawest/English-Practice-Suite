@@ -1,0 +1,85 @@
+{
+  "id": "agriculture_66",
+  "topic": "The Columbian Exchange: How the Potato Reshaped Modern Europe",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Before 1492, the agricultural ecosystems of the Americas and Eurasia had evolved in almost total isolation for millennia. Tomatoes were absent from Italian cooking, chili peppers did not exist in Asia, and horses had vanished from the American plains thousands of years earlier. Following Christopher Columbus's transatlantic voyages, however, an unprecedented global transfer of plants, animals, and microbes began—a historical transformation famously termed the 'Columbian Exchange' by American historian Alfred Crosby. Among all the crops that crossed the Atlantic, few altered human demographics as profoundly as the humble Andean potato."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Originally domesticated high in the Andes Mountains of modern-day Peru and Bolivia, the potato had sustained Inca civilization for centuries, where farmers even preserved tubers by freeze-drying them in the cold mountain air into a lightweight staple called chuño. When Spanish ships first carried the plant to Europe in the late sixteenth century, however, it was met with deep suspicion. Because the potato belonged to the nightshade family—which includes toxic plants—and was never mentioned in the Bible, many European peasants feared it caused disease and refused to eat it, feeding it instead to livestock."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Overcoming this cultural resistance required clever public-relations campaigns by European monarchs and scientists who recognized the crop's potential to prevent starvation. In eighteenth-century France, a military pharmacist who had survived on potatoes while held as a prisoner of war in Prussia launched a tireless campaign to make the tuber fashionable. Hosting all-potato banquets for wealthy elites and stationing royal guards around a potato field outside Paris during the day—only to withdraw them at night so curious locals would 'steal' the valuable crop—Antoine-Augustin Parmentier successfully turned a despised animal feed into a national staple."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Once widely adopted, the potato's agricultural advantages quickly transformed European society. An acre of land planted with potatoes yielded roughly three to four times as many calories as an acre of wheat or rye, and the crop thrived in the cool, damp soils of northern Europe where grain harvests routinely failed. Furthermore, because the edible tubers grew safely underground, marching armies could not easily burn them during wartime. By ending the recurring famines that had kept European populations in check for centuries, the potato fueled rapid population growth and freed millions of rural laborers to move into growing industrial cities."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Yet this sudden abundance came with a hidden biological vulnerability. Whereas Andean farmers cultivated thousands of genetically distinct potato varieties to guard against pests, European growers relied heavily on just a handful of high-yielding clones. Nowhere was this risk greater than in Ireland, where millions of poor tenant farmers depended almost entirely on a single variety known as the Lumper. When a water-borne fungal blight arrived from the Americas in 1845, it wiped out harvests across the island, triggering the Great Famine—a tragic event that still serves as modern agronomy's starkest warning against agricultural monoculture."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The global biological exchange triggered after 1492 and the potato's significance", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Andean origins of the crop and early European distrust of it", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Creative promotional tactics that convinced French citizens to eat potatoes", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "High calorie yields and resilience that drove population and urban growth", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "How relying on a single genetic variety led to a catastrophic famine", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why Spanish sailors preferred growing wheat aboard transatlantic ships", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How modern supermarkets freeze-dry potatoes for long-distance export", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, crop variety, or term to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who used staged royal guards and elite banquets in France to make potatoes desirable to the public?",
+        "options": ["Alfred Crosby", "Antoine-Augustin Parmentier", "Christopher Columbus", "Inca farmers"],
+        "correct": "Antoine-Augustin Parmentier",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Who coined the historical term describing the massive post-1492 transfer of crops, animals, and microbes across the Atlantic?",
+        "options": ["Antoine-Augustin Parmentier", "Alfred Crosby", "Spanish sailors", "European monarchs"],
+        "correct": "Alfred Crosby",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Which specific potato variety did millions of Irish tenant farmers depend on before the 1845 blight struck?",
+        "options": ["Chuño", "Nightshade", "The Lumper", "Rye"],
+        "correct": "The Lumper",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Growing potatoes underground made them harder for invading soldiers to destroy than traditional grain crops.",
+        "type": "True",
+        "explanation": "Paragraph D notes that 'because the edible tubers grew safely underground, marching armies could not easily burn them during wartime.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Antoine-Augustin Parmentier was later appointed France's official Minister of Agriculture for his work promoting potatoes.",
+        "type": "Not Given",
+        "explanation": "Paragraph C describes Parmentier as a military pharmacist who successfully promoted potatoes in France, but it never mentions him being appointed Minister of Agriculture.",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "European farmers planted a wider range of genetically distinct potato varieties than farmers in the Andes.",
+        "type": "False",
+        "explanation": "Paragraph E states the exact opposite: Andean farmers 'cultivated thousands of genetically distinct potato varieties,' whereas European growers 'relied heavily on just a handful of high-yielding clones.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

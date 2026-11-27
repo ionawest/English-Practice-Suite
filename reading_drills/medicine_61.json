@@ -1,0 +1,85 @@
+{
+  "id": "medicine_61",
+  "topic": "Bacteriophages: Recruiting Viruses to Fight Drug-Resistant Infections",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Since the widespread introduction of penicillin in the 1940s, chemical antibiotics have served as the cornerstone of modern medicine, turning once-fatal infections into minor, treatable inconveniences. Over decades of heavy use in both hospitals and industrial livestock farming, however, many bacterial species have evolved defenses that render standard drugs ineffective. With health organizations warning that antibiotic-resistant 'superbugs' could cause millions of deaths annually by mid-century, physicians are revisiting a century-old biological weapon that predates penicillin altogether."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "This overlooked therapy relies on bacteriophages—microscopic viruses that exist in vast numbers across soil, oceans, and even the human digestive tract, and which exclusively hunt bacteria. Unlike broad-spectrum antibiotics that wipe out both harmful and beneficial microbes indiscriminately, each type of phage is highly specialized, attacking only a single bacterial strain while leaving human cells untouched. Coining the term 'bacteriophage'—literally meaning 'bacteria eater'—after observing the viruses dissolve dysentery microbes in 1917, the French-Canadian microbiologist Felix d'Herelle became the first scientist to champion their clinical use."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "During the 1920s and 1930s, phage therapy generated brief enthusiasm in Western Europe and North America, yet it was quickly abandoned once chemical antibiotics arrived. Antibiotics were cheap to mass-produce, remained stable on pharmacy shelves, and could be prescribed immediately without identifying the exact bacterial strain making a patient sick. In parts of the former Soviet Union, however, particularly at the Eliava Institute in Georgia, clinicians lacked reliable access to Western pharmaceuticals and continued refining phage treatments for wounds and gut infections for decades."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Today, Western medical centers are actively reviving phage research for desperate cases where every available antibiotic has failed. Because phages are living biological agents, they offer a unique advantage: as they infect and burst target bacteria, they multiply automatically at the site of infection, disappearing naturally once the harmful bacteria are eliminated. Moreover, when bacteria mutate to escape a phage attack, that genetic change often weakens the bacteria's resistance to conventional drugs, allowing doctors to combine phages with traditional antibiotics."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Despite dramatic individual recoveries, bringing phage therapy into routine hospital care faces major regulatory and commercial hurdles. Because a specific phage must be painstakingly matched to a patient's exact bacterial strain—often sourced from sewage or river water—customized treatments are slow to prepare and difficult to standardize for large clinical trials. In addition, pharmaceutical companies are hesitant to invest heavily in naturally occurring viruses, which are far harder to patent and profit from than newly synthesized chemical drugs."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The rise of drug-resistant bacteria and the search for older alternatives", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "How bacteria-hunting viruses operate and their early twentieth-century naming", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Why phage therapy declined in the West while surviving in Eastern Europe", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Biological advantages of phages and how they can restore antibiotic effectiveness", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Practical, regulatory, and financial barriers to widespread clinical adoption", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How industrial livestock farms are using phages to replace animal feed", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Evidence that bacteriophages can accidentally mutate to infect human cells", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, institution, or agent to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who first promoted the medical use of bacteria-eating viruses after watching them destroy dysentery microbes in 1917?",
+        "options": ["Felix d'Herelle", "The Eliava Institute", "Bacteriophages", "Western clinicians"],
+        "correct": "Felix d'Herelle",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Which research center continued developing viral treatments for infections while Western medicine focused on chemical antibiotics?",
+        "options": ["Western medical centers", "The Eliava Institute", "Pharmaceutical companies", "Felix d'Herelle"],
+        "correct": "The Eliava Institute",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which treatment option can be prescribed right away without first identifying the exact strain of bacteria?",
+        "options": ["Bacteriophages", "Customized viral cocktails", "Chemical antibiotics", "Dysentery microbes"],
+        "correct": "Chemical antibiotics",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Bacteriophages are capable of destroying beneficial bacteria throughout the human body in the same way broad-spectrum antibiotics do.",
+        "type": "False",
+        "explanation": "Paragraph B contrasts phages with broad-spectrum antibiotics, noting that 'each type of phage is highly specialized, attacking only a single bacterial strain while leaving human cells untouched.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "When bacteria evolve to defend themselves against phages, they can sometimes become vulnerable to standard antibiotics again.",
+        "type": "True",
+        "explanation": "Paragraph D confirms that when bacteria mutate to escape a phage attack, 'that genetic change often weakens the bacteria's resistance to conventional drugs.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Naturally occurring viruses are less attractive to drug manufacturers partly because they are difficult to protect with patents.",
+        "type": "True",
+        "explanation": "Paragraph E states that pharmaceutical companies are hesitant to invest because naturally occurring viruses 'are far harder to patent and profit from than newly synthesized chemical drugs.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}
