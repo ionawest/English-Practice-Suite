@@ -37,7 +37,7 @@
         /* Passage Picker Header & Filters */
         .picker-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
         .picker-stats { font-size: 13px; font-weight: bold; color: var(--text-light); }
-        .sync-badge { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 12px; background: #ecf0f1; color: var(--text-light); }
+        .sync-badge { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 12px; background: #ecf0f1; color: var(--text-light); margin-left: 6px; }
         .sync-badge.synced { background: var(--success-bg); color: var(--success); }
 
         .filter-tabs { display: flex; gap: 8px; }
@@ -117,9 +117,9 @@
         .stage-progress { font-size: 13px; font-weight: bold; color: var(--text-light); text-align: right; }
 
         /* End Screen & Review */
-        .end-screen { max-width: 800px; margin: auto; text-align: center; gap: 20px; }
+        .end-screen { max-width: 800px; margin: auto; text-align: center; gap: 16px; }
         .score-banner { font-size: 24px; font-weight: bold; color: var(--primary); }
-        .review-container { max-height: 450px; overflow-y: auto; text-align: left; display: flex; flex-direction: column; gap: 15px; margin-top: 15px; padding-right: 5px; }
+        .review-container { max-height: 450px; overflow-y: auto; text-align: left; display: flex; flex-direction: column; gap: 15px; margin-top: 10px; padding-right: 5px; }
         .review-card { background: #fdfbf7; border: 1px solid var(--border); border-radius: 8px; padding: 16px; font-size: 14px; }
         .review-card h4 { font-size: 15px; margin-bottom: 6px; }
 
@@ -159,7 +159,10 @@
                 <div class="empty-list-msg">Loading academic reading texts...</div>
             </div>
             
-            <button id="launchBtn" class="btn btn-accent" style="margin-top: 6px;" onclick="loadDrill()" disabled>Launch Progression Drill</button>
+            <div style="display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap;">
+                <button id="launchBtn" class="btn btn-accent" style="flex: 1;" onclick="loadDrill()" disabled>Launch Selected Drill</button>
+                <button id="randomUndoneBtn" class="btn" style="flex: 1;" onclick="loadRandomUndoneDrill()" disabled>🎲 Random Undone Drill</button>
+            </div>
             <button class="btn btn-secondary" onclick="window.location.href='index.html'">Back to Menu</button>
         </div>
     </div>
@@ -208,6 +211,7 @@
         <h1>Drill Complete</h1>
         <div class="score-banner" id="finalScoreDisplay"></div>
         <p id="feedbackSummary" style="color: var(--text-light);"></p>
+        <p id="sheetSaveStatus" style="font-size: 13px; font-weight: bold;"></p>
 
         <div class="review-container" id="reviewList"></div>
 
@@ -349,9 +353,16 @@
         const listEl = document.getElementById('passageList');
         const statsEl = document.getElementById('completionStats');
         const launchBtn = document.getElementById('launchBtn');
+        const randomBtn = document.getElementById('randomUndoneBtn');
 
-        const completedCount = allDrills.filter(d => Boolean(completedMap[d.topic])).length;
+        const undoneDrills = allDrills.filter(d => !completedMap[d.topic]);
+        const completedCount = allDrills.length - undoneDrills.length;
         statsEl.innerText = `Progress: ${completedCount} / ${allDrills.length} Completed`;
+
+        randomBtn.disabled = undoneDrills.length === 0;
+        randomBtn.textContent = undoneDrills.length === 0
+            ? '✓ All Drills Completed'
+            : `🎲 Random Undone (${undoneDrills.length} left)`;
 
         const filtered = allDrills.filter(d => {
             const isDone = Boolean(completedMap[d.topic]);
@@ -417,6 +428,16 @@
     function selectPassage(filePath) {
         selectedDrillPath = filePath;
         renderPassageList();
+    }
+
+    function loadRandomUndoneDrill() {
+        const undoneDrills = allDrills.filter(d => !completedMap[d.topic]);
+        if (undoneDrills.length === 0) {
+            return alert("You have completed every available reading passage!");
+        }
+        const randomPick = undoneDrills[Math.floor(Math.random() * undoneDrills.length)];
+        selectedDrillPath = randomPick.file;
+        loadDrill();
     }
 
     window.onload = initSetupScreen;
@@ -824,6 +845,22 @@
 
         // --- GOOGLE SHEETS CLOUD SAVING ---
         const studentName = getStudentName();
+        const dateNow = new Date().toISOString();
+
+        // Also save to local dashboard history
+        try {
+            let localHistory = JSON.parse(localStorage.getItem("ielts_local_history")) || [];
+            localHistory.push({
+                date: dateNow,
+                drill: "Reading",
+                score: totalEarned,
+                maxScore: totalQuestions,
+                percentage: totalPercentage
+            });
+            localStorage.setItem("ielts_local_history", JSON.stringify(localHistory));
+        } catch (e) {
+            console.warn("Local dashboard history save failed:", e);
+        }
 
         let mistakes = [];
         if (drillHistory.stage1.usedHelp) mistakes.push(`Stage 1: Used Help`);
@@ -843,12 +880,28 @@
             mistakes: mistakes.length > 0 ? mistakes.join(" | ") : "Flawless Execution"
         };
 
+        const statusEl = document.getElementById('sheetSaveStatus');
+        statusEl.style.color = 'var(--text-light)';
+        statusEl.innerText = `Saving to Google Sheet as "${studentName}"...`;
+
+        console.log("Sending Reading payload to Sheet:", payload);
+
         fetch(WEB_APP_URL, {
             method: 'POST',
             mode: 'no-cors',
-            headers: { 'Content-Type': 'application/json' },
+            keepalive: true,
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
-        }).catch(err => console.log("Remote tracking failed:", err));
+        })
+        .then(() => {
+            statusEl.style.color = 'var(--success)';
+            statusEl.innerText = `✓ Score sent to Google Sheet (${studentName})`;
+        })
+        .catch(err => {
+            console.error("Remote tracking failed:", err);
+            statusEl.style.color = 'var(--error)';
+            statusEl.innerText = `❌ Failed to send to Google Sheet (check Console)`;
+        });
     }
 
     function resetToSetup() {
