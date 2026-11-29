@@ -1963,5 +1963,1314 @@ const ideasData = [
             { text: "TRAP: Studying at a prestigious university in America costs hundreds of thousands of dollars.", type: "Trap" },
             { text: "TRAP: Working from a laptop in a coffee shop allows people to wear casual, comfortable clothes.", type: "Trap" }
         ]
+    },
+    // ==========================================
+    // BATCH 8: FRESH IELTS TASK 2 TOPICS (35 Prompts)
+    // ==========================================
+    {
+        prompt: "Young adults should be required to complete one year of compulsory national or community service after high school. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Make it Compulsory)",
+        bucketB_label: "Disagree (Keep it Voluntary)",
+        arguments: [
+            { text: "Working alongside peers from diverse backgrounds builds national unity and breaks down social divisions.", type: "A" },
+            { text: "It teaches school leavers practical teamwork and civic responsibility before they enter adulthood.", type: "A" },
+            { text: "Forcing young people to delay university or employment puts them at an unfair economic disadvantage.", type: "B" },
+            { text: "Unmotivated conscripts often perform poorly and require costly supervision from full-time staff.", type: "B" },
+            { text: "TRAP: Many high school students struggle to decide which university degree to apply for.", type: "Trap" },
+            { text: "TRAP: Military spending takes up a large share of the national budget in several developed countries.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should provide a Universal Basic Income—a regular, unconditional cash payment—to every adult citizen. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Support UBI)",
+        bucketB_label: "Disadvantages (Oppose UBI)",
+        arguments: [
+            { text: "A guaranteed income acts as a reliable safety net for workers displaced by automation and economic recessions.", type: "A" },
+            { text: "It eliminates the massive administrative costs of verifying who qualifies for separate welfare benefits.", type: "A" },
+            { text: "Paying every citizen regardless of wealth would require drastic tax hikes that could stall economic growth.", type: "B" },
+            { text: "Receiving unconditional cash could reduce the incentive for people to take essential but demanding jobs.", type: "B" },
+            { text: "TRAP: Inflation has caused the price of everyday groceries to rise sharply over the last few years.", type: "Trap" },
+            { text: "TRAP: Many commercial banks are closing their local branches as customers move to mobile apps.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some educators believe boys and girls perform better in single-sex schools, while others argue mixed schools are better. Discuss both views.",
+        bucketA_label: "Single-Sex Schools",
+        bucketB_label: "Mixed Schools",
+        arguments: [
+            { text: "Removing opposite-sex social distractions allows teenagers to concentrate more deeply on their academic studies.", type: "A" },
+            { text: "Girls in all-female classrooms often feel more confident participating in traditionally male-dominated STEM subjects.", type: "A" },
+            { text: "Co-educational schools mirror real-world workplaces, teaching students to collaborate respectfully across genders.", type: "B" },
+            { text: "Separating students by gender can reinforce outdated stereotypes and create social awkwardness later in life.", type: "B" },
+            { text: "TRAP: Smaller class sizes allow teachers to give individual feedback to struggling students.", type: "Trap" },
+            { text: "TRAP: Boarding schools are often very expensive and require children to live far from their families.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Smartphones should be completely banned inside schools for the entire school day. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Ban Phones)",
+        bucketB_label: "Disagree (Allow Phones)",
+        arguments: [
+            { text: "Eliminating constant notifications significantly improves classroom attention spans and academic test scores.", type: "A" },
+            { text: "A total ban reduces cyberbullying during lunch breaks and encourages face-to-face conversation among peers.", type: "A" },
+            { text: "Phones are essential for parents to coordinate safe after-school pickups or contact children during emergencies.", type: "B" },
+            { text: "Schools should teach students responsible digital habits rather than relying on strict bans that fail outside class.", type: "B" },
+            { text: "TRAP: Smartphone manufacturers release expensive new models with upgraded cameras every single year.", type: "Trap" },
+            { text: "TRAP: Blue light from digital screens can interfere with melatonin production late at night.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Wealthy nations should provide poor countries with practical training and technology rather than direct financial aid. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Give Training/Tech)",
+        bucketB_label: "Disagree (Cash Aid Still Needed)",
+        arguments: [
+            { text: "Sharing agricultural and medical expertise builds long-term self-sufficiency instead of permanent dependency.", type: "A" },
+            { text: "Equipment and educational programs are much harder for corrupt officials to divert than raw cash transfers.", type: "A" },
+            { text: "During sudden famines or earthquakes, direct funding is needed immediately to buy emergency food and shelter.", type: "B" },
+            { text: "Local governments understand their own urgent priorities better than foreign advisors and need flexible budgets.", type: "B" },
+            { text: "TRAP: International charities rely heavily on volunteer doctors to staff clinics in remote regions.", type: "Trap" },
+            { text: "TRAP: Global shipping delays have increased the cost of transporting raw materials across oceans.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Children should be encouraged to play competitive sports rather than cooperative activities. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Competitive Sports)",
+        bucketB_label: "Disagree (Cooperative Activities)",
+        arguments: [
+            { text: "Competing to win builds resilience, teaching young people how to handle defeat gracefully and push their limits.", type: "A" },
+            { text: "It prepares children for the competitive reality of university admissions and modern career markets.", type: "A" },
+            { text: "Cooperative games teach inclusive teamwork and communication without making less athletic children feel humiliated.", type: "B" },
+            { text: "Excessive focus on winning often creates unhealthy anxiety and encourages aggressive behavior on the field.", type: "B" },
+            { text: "TRAP: Professional sports stadiums require massive amounts of electricity to power their floodlights.", type: "Trap" },
+            { text: "TRAP: Drinking enough water during exercise is essential to prevent dehydration in hot weather.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Self-driving (autonomous) vehicles will soon replace human drivers on public roads. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Removing human fatigue, speeding, and drunk driving could prevent the vast majority of fatal road accidents.", type: "A" },
+            { text: "Autonomous cars grant independent mobility to elderly and visually impaired citizens who cannot legally drive.", type: "A" },
+            { text: "Millions of taxi, bus, and delivery truck drivers risk losing their livelihoods once fleets become fully automated.", type: "B" },
+            { text: "Software glitches or cyberattacks on connected vehicle networks could trigger catastrophic, multi-car pileups.", type: "B" },
+            { text: "TRAP: Electric vehicle batteries require rare metals that are difficult and costly to mine.", type: "Trap" },
+            { text: "TRAP: Passing a practical driving test requires months of supervised lessons in many countries.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should spend public money to save minority languages that are spoken by very few people. Do you agree or disagree?",
+        bucketA_label: "Agree (Fund Preservation)",
+        bucketB_label: "Disagree (Do Not Fund)",
+        arguments: [
+            { text: "Every endangered language preserves irreplaceable oral history, local ecological knowledge, and cultural identity.", type: "A" },
+            { text: "State-funded bilingual schools help indigenous communities maintain pride and pass their heritage to younger generations.", type: "A" },
+            { text: "Taxpayer funds are limited and should prioritize urgent public needs like hospitals and clean water infrastructure.", type: "B" },
+            { text: "Languages naturally evolve or fade over time, and artificial subsidies rarely succeed if young people prefer global tongues.", type: "B" },
+            { text: "TRAP: English borrows thousands of vocabulary words from ancient Latin, French, and Greek.", type: "Trap" },
+            { text: "TRAP: Learning a musical instrument at a young age has been linked to stronger memory skills.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "In many countries, people are choosing to have children much later in life. What are the causes of this trend, and what effects does it have on society?",
+        bucketA_label: "Causes of Delaying",
+        bucketB_label: "Effects on Society",
+        arguments: [
+            { text: "Skyrocketing housing prices and unstable early-career wages force couples to wait until they achieve financial security.", type: "A" },
+            { text: "Expanded access to higher education encourages both men and women to establish their careers before starting families.", type: "A" },
+            { text: "Older parents often bring greater emotional maturity and financial stability to raising their children.", type: "B" },
+            { text: "Lower overall birth rates accelerate population aging, shrinking the future workforce needed to fund pensions.", type: "B" },
+            { text: "TRAP: Maternity wards in rural hospitals often face a shortage of specialized medical equipment.", type: "Trap" },
+            { text: "TRAP: Childcare centers must follow strict safety regulations regarding staff-to-child ratios.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Many modern electronic products are deliberately designed to break or become outdated quickly so consumers must buy replacements. What problems does this cause, and how can it be solved?",
+        bucketA_label: "Problems Caused",
+        bucketB_label: "Solutions to the Problem",
+        arguments: [
+            { text: "Short product lifespans generate mountains of toxic electronic waste that contaminate soil and groundwater.", type: "A" },
+            { text: "Constant forced upgrades drain household budgets, disproportionately hurting low-income families.", type: "A" },
+            { text: "Governments should pass 'right-to-repair' laws requiring manufacturers to sell affordable spare parts and batteries.", type: "B" },
+            { text: "Mandatory durability labels and longer minimum warranties would reward companies that build lasting devices.", type: "B" },
+            { text: "TRAP: Cloud storage services allow users to back up thousands of personal photographs online.", type: "Trap" },
+            { text: "TRAP: Shopping malls are increasingly adding restaurants and cinemas to attract weekend visitors.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Voting in national elections should be compulsory for all adult citizens. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Compulsory Voting)",
+        bucketB_label: "Disagree (Voluntary Voting)",
+        arguments: [
+            { text: "Near-universal turnout ensures that elected governments truly represent the entire population, not just vocal minorities.", type: "A" },
+            { text: "When every citizen votes, political parties must appeal to the moderate center rather than extreme fringes.", type: "A" },
+            { text: "In a free democracy, citizens should hold the right to abstain if they distrust every candidate on the ballot.", type: "B" },
+            { text: "Forcing disengaged people to the polls leads to random, uninformed votes that distort election outcomes.", type: "B" },
+            { text: "TRAP: Political campaigns spend millions of dollars on television commercials before an election.", type: "Trap" },
+            { text: "TRAP: Parliament buildings in many capital cities are popular tourist attractions for history lovers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Lab-grown (cultured) meat produced in facilities could soon replace traditional livestock farming. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Growing meat from animal cells drastically slashes methane emissions, land clearing, and freshwater consumption.", type: "A" },
+            { text: "It eliminates the ethical suffering of factory farming while allowing consumers to keep enjoying real meat.", type: "A" },
+            { text: "Widespread adoption could devastate rural economies and eliminate millions of traditional ranching livelihoods.", type: "B" },
+            { text: "High energy demands for industrial bioreactors and consumer skepticism over artificial food remain major hurdles.", type: "B" },
+            { text: "TRAP: Cooking meat at extremely high temperatures can alter its flavor and texture.", type: "Trap" },
+            { text: "TRAP: Organic farmers avoid using synthetic chemical fertilizers on their vegetable crops.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Vocational training and apprenticeships are more valuable to modern economies than traditional academic university degrees. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Vocational is Better)",
+        bucketB_label: "Disagree (Academic is Essential)",
+        arguments: [
+            { text: "Skilled trades such as electricians, plumbers, and technicians face severe labor shortages and offer immediate employment.", type: "A" },
+            { text: "Apprenticeships allow young people to earn wages while learning practical skills without accumulating massive student debt.", type: "A" },
+            { text: "Traditional degrees are irreplaceable for training doctors, scientists, and researchers who drive long-term innovation.", type: "B" },
+            { text: "Academic education develops broad critical thinking and adaptability that help workers pivot as industries evolve.", type: "B" },
+            { text: "TRAP: University campuses often feature large sports facilities and student union clubs.", type: "Trap" },
+            { text: "TRAP: Many employers prefer job candidates who can speak more than one foreign language.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Noise pollution in modern cities has reached harmful levels. What are the main causes of this problem, and what measures can be taken to reduce it?",
+        bucketA_label: "Causes of Urban Noise",
+        bucketB_label: "Solutions to Reduce It",
+        arguments: [
+            { text: "Constant highway traffic, sirens, and low-flying commercial aircraft create relentless background roar day and night.", type: "A" },
+            { text: "High-density urban redevelopment brings heavy construction machinery directly next to residential apartments.", type: "A" },
+            { text: "Transitioning to electric buses and installing sound-absorbing asphalt can dramatically quiet major roads.", type: "B" },
+            { text: "Councils should enforce strict nighttime construction curfews and plant dense tree barriers along urban highways.", type: "B" },
+            { text: "TRAP: Listening to loud music through headphones can gradually damage a person's hearing.", type: "Trap" },
+            { text: "TRAP: Streetlights in major cities are increasingly being upgraded to energy-saving LED bulbs.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Internet users should be required to use their real identities rather than anonymous usernames on social media platforms. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Require Real Names)",
+        bucketB_label: "Disagree (Protect Anonymity)",
+        arguments: [
+            { text: "Linking accounts to real identities holds users accountable, sharply reducing online harassment, scams, and hate speech.", type: "A" },
+            { text: "Verification eliminates automated bot accounts designed to spread political misinformation during elections.", type: "A" },
+            { text: "Anonymity protects whistleblowers, activists, and vulnerable individuals living under repressive regimes from retaliation.", type: "B" },
+            { text: "Storing government IDs on private tech servers creates massive cybersecurity risks if databases are hacked.", type: "B" },
+            { text: "TRAP: Short-form video platforms have dramatically shortened the average length of online entertainment.", type: "Trap" },
+            { text: "TRAP: High-speed fiber internet is still unavailable in many remote mountainous villages.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Private fee-paying schools create unfair social inequality and should be abolished. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Abolish Private Schools)",
+        bucketB_label: "Disagree (Keep Private Schools)",
+        arguments: [
+            { text: "Eliminating private schools would force wealthy families to invest their political support in improving public education for everyone.", type: "A" },
+            { text: "It removes an unfair advantage where elite alumni networks lock working-class students out of top universities and careers.", type: "A" },
+            { text: "Private schools save taxpayers billions by educating millions of students without relying on public budgets.", type: "B" },
+            { text: "Parents should have the personal freedom to spend their after-tax income on specialized schooling for their children.", type: "B" },
+            { text: "TRAP: School buses are statistically one of the safest forms of road transport for children.", type: "Trap" },
+            { text: "TRAP: Standardized reading tests are used globally to compare literacy rates between countries.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Scientists are developing genetic technology to bring back extinct animals such as the woolly mammoth. Should this research be pursued, or should efforts focus solely on living endangered species?",
+        bucketA_label: "Support De-Extinction",
+        bucketB_label: "Focus on Living Species",
+        arguments: [
+            { text: "Reintroducing lost megafauna could help restore degraded Arctic grasslands and slow permafrost thawing.", type: "A" },
+            { text: "The genetic tools developed for de-extinction can also boost genetic diversity in critically endangered living animals.", type: "A" },
+            { text: "Funding resurrection projects diverts scarce conservation budgets away from protecting habitats that still exist today.", type: "B" },
+            { text: "Revived species may struggle to survive in modern climates or unpredictably disrupt current ecosystems.", type: "B" },
+            { text: "TRAP: Dinosaur fossils are frequently displayed in natural history museums around the world.", type: "Trap" },
+            { text: "TRAP: Illegal ivory poaching remains a serious threat to African elephant populations.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "People today are sleeping far less than previous generations. What are the causes of chronic sleep deprivation, and what effects does it have?",
+        bucketA_label: "Causes of Sleep Loss",
+        bucketB_label: "Effects of Sleep Loss",
+        arguments: [
+            { text: "Late-night smartphone scrolling and bright artificial lighting delay the brain's natural release of sleep hormones.", type: "A" },
+            { text: "Long urban commutes and cultures of constant overtime leave working adults with too few hours for rest.", type: "A" },
+            { text: "Chronic exhaustion impairs concentration and reaction times, increasing the risk of workplace and highway accidents.", type: "B" },
+            { text: "Long-term sleep deficits weaken immune function and significantly raise rates of heart disease and depression.", type: "B" },
+            { text: "TRAP: Memory foam mattresses have become a multi-billion-dollar industry over the past decade.", type: "Trap" },
+            { text: "TRAP: Coffee beans are primarily grown in tropical highland regions near the equator.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "More consumers are buying second-hand clothing and furniture instead of brand-new goods. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Reusing durable goods dramatically reduces landfill waste and cuts the carbon emissions of manufacturing new products.", type: "A" },
+            { text: "Thrift markets allow budget-conscious households to afford higher-quality items at a fraction of retail prices.", type: "A" },
+            { text: "A sharp drop in demand for new goods could slow retail sales and reduce jobs in design and manufacturing.", type: "B" },
+            { text: "Rising popularity among affluent shoppers has driven up second-hand prices, pricing out low-income buyers.", type: "B" },
+            { text: "TRAP: Vintage collectible items often sell for high prices at international auction houses.", type: "Trap" },
+            { text: "TRAP: Cotton farming requires large amounts of freshwater in arid agricultural regions.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Companies are increasingly using artificial intelligence algorithms to screen resumes and select job candidates. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Use AI Hiring)",
+        bucketB_label: "Disadvantages (Keep Human Review)",
+        arguments: [
+            { text: "Automated screening can process thousands of applications in minutes, drastically lowering recruitment costs and delays.", type: "A" },
+            { text: "Well-designed algorithms can evaluate objective qualifications consistently without suffering from human fatigue.", type: "A" },
+            { text: "AI trained on historical company data can unintentionally reproduce past gender or racial hiring biases.", type: "B" },
+            { text: "Rigid keyword filters often reject talented candidates with unconventional career paths or creative resumes.", type: "B" },
+            { text: "TRAP: Video conferencing software allows companies to interview overseas applicants remotely.", type: "Trap" },
+            { text: "TRAP: Writing a clear cover letter helps applicants explain their motivation for applying.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Social media influencers are now more effective at advertising products than traditional television and print media. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Influencers are Better)",
+        bucketB_label: "Disagree (Traditional Media Better)",
+        arguments: [
+            { text: "Followers view influencers as relatable peers, making their personal recommendations feel far more trustworthy than commercials.", type: "A" },
+            { text: "Brands can target hyper-specific niche audiences—such as runners or bakers—without wasting money on uninterested viewers.", type: "A" },
+            { text: "Traditional television still reaches massive, multi-generational audiences simultaneously during major live broadcasts.", type: "B" },
+            { text: "Public scandals involving individual influencers can instantly damage a sponsoring brand's reputation.", type: "B" },
+            { text: "TRAP: Many teenagers spend several hours a day editing short videos on their smartphones.", type: "Trap" },
+            { text: "TRAP: Local newspapers have struggled to maintain print subscribers since the early 2000s.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Cities should charge drivers a daily congestion fee to enter busy downtown areas. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Charge Fee)",
+        bucketB_label: "Disadvantages (Oppose Fee)",
+        arguments: [
+            { text: "Charging peak-hour tolls immediately cuts gridlock, speeding up buses and emergency ambulances across the center.", type: "A" },
+            { text: "Fee revenue provides a dedicated funding stream to expand subways, bike lanes, and electric bus fleets.", type: "A" },
+            { text: "Flat daily charges act as a regressive tax that unfairly burdens suburban workers who have no transit options.", type: "B" },
+            { text: "Drivers may simply divert onto quiet residential side streets outside the toll zone, shifting traffic elsewhere.", type: "B" },
+            { text: "TRAP: Underground parking garages are very expensive to construct in historic city districts.", type: "Trap" },
+            { text: "TRAP: Car insurance premiums are typically much higher for newly licensed teenage drivers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Genetic editing of human embryos should be permitted to prevent serious inherited diseases. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Permit Medical Editing)",
+        bucketB_label: "Disagree (Ban Embryo Editing)",
+        arguments: [
+            { text: "Correcting faulty genes before birth could permanently eradicate devastating hereditary conditions like cystic fibrosis.", type: "A" },
+            { text: "Preventing lifelong chronic illnesses would spare families immense suffering and reduce long-term hospital costs.", type: "A" },
+            { text: "Altering human DNA risks creating unintended genetic mutations that would be passed down to future generations.", type: "B" },
+            { text: "Legalizing medical editing could open a slippery slope toward wealthy parents paying for 'designer' intelligence or appearance.", type: "B" },
+            { text: "TRAP: DNA testing kits have become popular gifts for people curious about their family ancestry.", type: "Trap" },
+            { text: "TRAP: Modern vaccines have successfully eliminated smallpox across the entire globe.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some countries offer 'digital nomad' visas to attract foreign remote workers. What are the advantages and disadvantages of this policy for host cities?",
+        bucketA_label: "Advantages for Host Cities",
+        bucketB_label: "Disadvantages for Host Cities",
+        arguments: [
+            { text: "High-earning remote workers spend foreign income in local cafes, coworking spaces, and apartments year-round.", type: "A" },
+            { text: "An influx of international tech professionals can stimulate local startups and cross-cultural knowledge exchange.", type: "A" },
+            { text: "Foreigners earning overseas salaries drive up neighborhood rents, pricing long-term local residents out of their homes.", type: "B" },
+            { text: "Many remote workers use public roads and parks without paying the same local income taxes as permanent citizens.", type: "B" },
+            { text: "TRAP: Working across different international time zones requires careful calendar scheduling.", type: "Trap" },
+            { text: "TRAP: Budget airlines often charge extra fees for passengers carrying large checked suitcases.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Printed paper textbooks in schools should be completely replaced by digital tablets and e-books. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Go Digital)",
+        bucketB_label: "Disadvantages (Keep Paper)",
+        arguments: [
+            { text: "Digital books can be updated instantly with new scientific discoveries without reprinting millions of paper pages.", type: "A" },
+            { text: "Interactive diagrams, audio clips, and lighter backpacks make learning more engaging and physically comfortable.", type: "A" },
+            { text: "Tablets are expensive to replace when dropped and create digital inequality if poor students lack home Wi-Fi.", type: "B" },
+            { text: "Studies consistently show students retain deeper reading comprehension on paper without pop-up notifications.", type: "B" },
+            { text: "TRAP: Paper mills use large amounts of water during the wood-pulping process.", type: "Trap" },
+            { text: "TRAP: School lockers help students store their sports uniforms safely during the day.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should introduce a heavy environmental tax on meat and dairy products to combat climate change. Do you agree or disagree?",
+        bucketA_label: "Agree (Tax Meat/Dairy)",
+        bucketB_label: "Disagree (Do Not Tax)",
+        arguments: [
+            { text: "Higher retail prices would nudge consumers toward lower-emission plant proteins, cutting agricultural greenhouse gases.", type: "A" },
+            { text: "Tax revenue could directly fund reforestation projects or subsidize affordable plant-based staples.", type: "A" },
+            { text: "Taxing everyday dietary staples would raise grocery bills sharply for low-income families already facing inflation.", type: "B" },
+            { text: "A domestic tax could bankrupt local livestock farmers while consumers simply switch to cheaper imported meat.", type: "B" },
+            { text: "TRAP: Dairy products like yogurt and cheese are major sources of dietary calcium.", type: "Trap" },
+            { text: "TRAP: Industrial fishing fleets have depleted tuna stocks in several major ocean basins.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some people believe that long summer school holidays harm student learning and should be shortened into smaller breaks throughout the year. Do you agree or disagree?",
+        bucketA_label: "Agree (Shorter, Frequent Breaks)",
+        bucketB_label: "Disagree (Keep Long Summer)",
+        arguments: [
+            { text: "Shorter breaks prevent 'summer learning loss,' reducing the weeks teachers waste re-teaching forgotten material each autumn.", type: "A" },
+            { text: "Spreading holidays evenly across the year prevents student and teacher burnout during long winter terms.", type: "A" },
+            { text: "An extended summer break gives families time for travel and lets older teenagers earn money at seasonal jobs.", type: "B" },
+            { text: "Keeping school buildings open during peak summer heatwaves would drastically increase air-conditioning costs.", type: "B" },
+            { text: "TRAP: Summer camps often teach children outdoor skills like canoeing and archery.", type: "Trap" },
+            { text: "TRAP: School terms in the Southern Hemisphere begin in late January rather than September.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Large portions of rural farmland should be returned to wild nature ('rewilded') to restore biodiversity, even if it reduces domestic food production. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Rewild Land)",
+        bucketB_label: "Disagree (Keep Farmland)",
+        arguments: [
+            { text: "Restoring native forests and wetlands captures carbon naturally and provides vital corridors for threatened wildlife.", type: "A" },
+            { text: "Rewilded river basins act as natural sponges that dramatically reduce severe downstream flooding in nearby towns.", type: "A" },
+            { text: "Shrinking domestic food output forces nations to import more groceries, undermining national food security.", type: "B" },
+            { text: "Converting working farms into wilderness threatens rural livelihoods and centuries-old agricultural communities.", type: "B" },
+            { text: "TRAP: Modern tractors increasingly use GPS satellites to plant seeds in perfectly straight rows.", type: "Trap" },
+            { text: "TRAP: National parks charge small entry fees to help maintain hiking trails and campsites.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Vertical indoor farms in cities can solve future global food shortages better than traditional outdoor agriculture. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Vertical Farming)",
+        bucketB_label: "Disagree (Traditional Farming)",
+        arguments: [
+            { text: "Stacked indoor farms use up to ninety percent less water and grow crops year-round regardless of droughts or storms.", type: "A" },
+            { text: "Producing greens right inside cities slashes transport emissions and keeps produce fresher on store shelves.", type: "A" },
+            { text: "Artificial LED lighting and climate control consume enormous electricity, making indoor produce far too costly.", type: "B" },
+            { text: "Vertical farms work well for lettuce and herbs, but cannot economically grow calorie-dense staples like wheat or rice.", type: "B" },
+            { text: "TRAP: Rooftop gardens help insulate city apartment buildings during hot summer afternoons.", type: "Trap" },
+            { text: "TRAP: Honeybees are essential pollinators for many orchard fruits such as apples and almonds.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Severe crimes should be punished with the death penalty (capital punishment) rather than life imprisonment. Discuss both views.",
+        bucketA_label: "Support Death Penalty",
+        bucketB_label: "Support Life Imprisonment",
+        arguments: [
+            { text: "Supporters argue that the most heinous crimes deserve an equally ultimate punishment to deliver closure to victims' families.", type: "A" },
+            { text: "Executing repeat violent offenders permanently guarantees they can never escape or harm another person.", type: "A" },
+            { text: "Justice systems inevitably make mistakes, and an execution can never be reversed if new DNA evidence proves innocence.", type: "B" },
+            { text: "Long-term studies show no reliable evidence that capital punishment deters violent crime more than life sentences.", type: "B" },
+            { text: "TRAP: Forensic scientists use fingerprint analysis to link suspects to physical crime scenes.", type: "Trap" },
+            { text: "TRAP: Jury members are randomly selected from local voter registries to hear criminal trials.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Mental health education and counseling should be given the same funding and priority in schools as physical health and academic subjects. Do you agree or disagree?",
+        bucketA_label: "Agree (Equal Priority)",
+        bucketB_label: "Disagree (Keep Separate)",
+        arguments: [
+            { text: "Teaching coping strategies early reduces rising rates of adolescent anxiety and helps students focus better in class.", type: "A" },
+            { text: "On-site counselors identify struggling teenagers before minor emotional stress escalates into lifelong disorders.", type: "A" },
+            { text: "Teachers are trained educators rather than clinical psychologists and should not be burdened with medical duties.", type: "B" },
+            { text: "Redirecting tight school budgets toward counseling could reduce funding for essential science labs and textbooks.", type: "B" },
+            { text: "TRAP: Regular aerobic exercise releases endorphins that improve a person's mood.", type: "Trap" },
+            { text: "TRAP: University psychology degrees are among the most popular undergraduate programs worldwide.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Crowdfunding websites allow ordinary people to fund new businesses, art projects, and medical bills directly. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "It democratizes innovation by letting creative entrepreneurs bypass conservative banks that reject risky new ideas.", type: "A" },
+            { text: "Online campaigns allow communities worldwide to rally quickly and fund urgent charitable or disaster-relief causes.", type: "A" },
+            { text: "Weak oversight leaves everyday backers vulnerable to fraudulent campaigns or projects that fail to deliver promised goods.", type: "B" },
+            { text: "Relying on viral popularity to pay medical bills unfairly favors photogenic stories over equally needy patients.", type: "B" },
+            { text: "TRAP: Credit unions often offer lower personal loan interest rates than large commercial banks.", type: "Trap" },
+            { text: "TRAP: Small business owners must file detailed annual tax returns with the government.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Police forces are increasingly using aerial drones to monitor public events and assist in investigations. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Use Drones)",
+        bucketB_label: "Disadvantages (Restrict Drones)",
+        arguments: [
+            { text: "Thermal-imaging drones can locate missing hikers or fleeing suspects far faster and more cheaply than helicopters.", type: "A" },
+            { text: "Aerial cameras let officers assess hazardous emergencies—such as fires or armed standoffs—without risking lives.", type: "A" },
+            { text: "Widespread overhead surveillance chills peaceful public protest and invades the privacy of residential backyards.", type: "B" },
+            { text: "Malfunctioning drones flying over dense crowds pose physical safety hazards and risks of mid-air collisions.", type: "B" },
+            { text: "TRAP: Commercial delivery companies are testing small drones to drop packages at suburban homes.", type: "Trap" },
+            { text: "TRAP: Amateur photographers use camera drones to film dramatic coastal landscapes.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Young people today are more interested in global social causes than in their own local communities. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Borderless activism builds international solidarity needed to tackle global threats like climate change and human trafficking.", type: "A" },
+            { text: "Connecting with peers worldwide broadens young citizens' empathy beyond narrow national self-interest.", type: "A" },
+            { text: "Focusing exclusively on distant online campaigns can leave local food banks, parks, and town councils short of volunteers.", type: "B" },
+            { text: "Online global activism often stops at sharing hashtags rather than producing tangible, hands-on improvements.", type: "B" },
+            { text: "TRAP: International non-profit organizations employ thousands of full-time logistics coordinators.", type: "Trap" },
+            { text: "TRAP: Local town halls often host weekend farmers' markets for nearby residents.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should prioritize building high-speed intercity rail networks rather than expanding regional airports. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Build High-Speed Rail)",
+        bucketB_label: "Disagree (Expand Airports)",
+        arguments: [
+            { text: "Electric bullet trains produce a fraction of the carbon emissions per passenger compared to short-haul jet flights.", type: "A" },
+            { text: "City-center train stations eliminate long airport commutes and security queues, making mid-distance trips faster overall.", type: "A" },
+            { text: "Laying high-speed track across mountains and dense suburbs costs far more per kilometer than upgrading a runway.", type: "B" },
+            { text: "Regional airports are irreplaceable for connecting remote islands or spanning vast continents where rail is impractical.", type: "B" },
+            { text: "TRAP: Duty-free shops inside international terminals generate substantial revenue for airport operators.", type: "Trap" },
+            { text: "TRAP: Freight trains carry heavy bulk goods like coal, grain, and steel across long distances.", type: "Trap" }
+        ]
+    },
+    // ==========================================
+    // BATCH 9: MODERN & GLOBAL IELTS TOPICS (35 Prompts)
+    // ==========================================
+    {
+        prompt: "Social media platforms should be legally banned for anyone under the age of 16. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Ban Under 16)",
+        bucketB_label: "Disagree (Allow With Limits)",
+        arguments: [
+            { text: "Shielding developing brains from addictive algorithms significantly lowers rates of teenage anxiety and sleep loss.", type: "A" },
+            { text: "A strict age limit protects vulnerable minors from online predators, cyberbullying, and harmful beauty standards.", type: "A" },
+            { text: "Tech-savvy teenagers will easily bypass age checks using fake birthdates or virtual private networks.", type: "B" },
+            { text: "A blanket ban cuts off marginalized youths from supportive online communities and educational peer groups.", type: "B" },
+            { text: "TRAP: Many major technology companies earn billions of dollars by selling targeted digital advertisements.", type: "Trap" },
+            { text: "TRAP: High school students often use online encyclopedias to research their history essays.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Short-term holiday rentals (such as Airbnb) have become popular in major cities. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Support Rentals)",
+        bucketB_label: "Disadvantages (Restrict Rentals)",
+        arguments: [
+            { text: "Homeowners can earn vital supplementary income by renting out spare rooms to visiting travelers.", type: "A" },
+            { text: "Tourists staying in residential neighborhoods spend money in local bakeries and cafes outside central hotel zones.", type: "A" },
+            { text: "Investors converting long-term apartments into holiday flats shrink housing supply and drive up local rents.", type: "B" },
+            { text: "Constant turnover of noisy vacationers disrupts quiet apartment buildings and erodes neighborhood trust.", type: "B" },
+            { text: "TRAP: Five-star luxury hotels often include indoor swimming pools and twenty-four-hour room service.", type: "Trap" },
+            { text: "TRAP: Many international travelers book their airline tickets months in advance to secure lower fares.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Commercial space tourism for wealthy passengers is expanding rapidly. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Private ticket revenue funds reusable rocket engineering, eventually lowering launch costs for scientific satellites.", type: "A" },
+            { text: "Commercial competition accelerates aerospace innovation far faster than slow, bureaucratic government agencies.", type: "A" },
+            { text: "Frequent recreational rocket launches inject black carbon directly into the upper atmosphere, worsening climate change.", type: "B" },
+            { text: "Spending fortunes on brief zero-gravity joyrides highlights extreme global wealth inequality.", type: "B" },
+            { text: "TRAP: The Moon's gravitational pull is the primary cause of daily ocean tides on Earth.", type: "Trap" },
+            { text: "TRAP: Commercial cruise ships carry thousands of holidaymakers across the Mediterranean every summer.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "More workers are earning a living through the 'gig economy' (such as delivery apps and freelance platforms) instead of permanent jobs. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Gig Work)",
+        bucketB_label: "Disadvantages (Permanent Jobs)",
+        arguments: [
+            { text: "Independent contractors enjoy complete flexibility to choose their own hours around studies or family care.", type: "A" },
+            { text: "Digital platforms lower barriers to entry, allowing unemployed workers to start earning cash immediately.", type: "A" },
+            { text: "Gig workers typically lack paid sick leave, employer pensions, and legal protection against sudden deactivation.", type: "B" },
+            { text: "Unpredictable daily earnings make it nearly impossible for freelancers to qualify for home mortgages.", type: "B" },
+            { text: "TRAP: Smartphone GPS navigation apps help drivers avoid congested streets during rush hour.", type: "Trap" },
+            { text: "TRAP: Many traditional factories use robotic arms to weld heavy car frames together.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Artificial intelligence is increasingly being used by hospitals to diagnose diseases from medical scans. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Machine learning algorithms can detect microscopic tumors in X-rays faster and more accurately than tired radiologists.", type: "A" },
+            { text: "Automated screening helps understaffed rural clinics deliver rapid diagnostics without waiting weeks for specialists.", type: "A" },
+            { text: "Over-reliance on software could erode junior doctors' diagnostic skills and create confusion when errors occur.", type: "B" },
+            { text: "Training medical AI requires massive patient datasets, raising serious concerns over health data privacy.", type: "B" },
+            { text: "TRAP: Medical school tuition has risen steadily in many Western universities over the past decade.", type: "Trap" },
+            { text: "TRAP: Washing hands thoroughly with soap prevents the spread of common seasonal colds.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should adopt an 'opt-out' organ donation system, where every adult is automatically registered as a donor unless they formally refuse. Do you agree or disagree?",
+        bucketA_label: "Agree (Opt-Out System)",
+        bucketB_label: "Disagree (Keep Opt-In)",
+        arguments: [
+            { text: "Presumed consent dramatically expands the supply of life-saving organs, slashing hospital transplant waiting lists.", type: "A" },
+            { text: "Most citizens support donation in principle but simply forget to fill out voluntary registration forms.", type: "A" },
+            { text: "The state should never assume ownership over a citizen's body without their explicit, informed permission.", type: "B" },
+            { text: "An automatic system may violate the deeply held religious or cultural beliefs of families who missed the opt-out process.", type: "B" },
+            { text: "TRAP: Modern surgical theaters require sterile air filtration systems to prevent post-operative infections.", type: "Trap" },
+            { text: "TRAP: Donating blood takes less than an hour and is regularly organized by local community centers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Schools should offer financial rewards or cash prizes to students who achieve high exam grades. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Reward Grades)",
+        bucketB_label: "Disagree (Do Not Pay)",
+        arguments: [
+            { text: "Tangible incentives can motivate disengaged teenagers from low-income backgrounds to take their studies seriously.", type: "A" },
+            { text: "Linking effort to financial reward mirrors the real-world workplace, teaching students how performance pays off.", type: "A" },
+            { text: "Paying for grades destroys genuine curiosity, teaching children to learn only when money is offered.", type: "B" },
+            { text: "Cash prizes unfairly favor students with private tutors while encouraging widespread cheating on exams.", type: "B" },
+            { text: "TRAP: Many university libraries stay open twenty-four hours a day during final exam week.", type: "Trap" },
+            { text: "TRAP: Saving a small percentage of monthly pocket money teaches children basic budgeting.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Deep-sea mining on the ocean floor should be permitted to extract rare minerals needed for electric car batteries. Do you agree or disagree?",
+        bucketA_label: "Agree (Allow Mining)",
+        bucketB_label: "Disagree (Ban Mining)",
+        arguments: [
+            { text: "Harvesting seabed nodules provides the cobalt and nickel required to transition away from fossil fuels.", type: "A" },
+            { text: "Ocean-floor extraction could reduce destructive deforestation and human-rights abuses linked to land-based mines.", type: "A" },
+            { text: "Heavy dredging machinery would permanently obliterate fragile deep-sea ecosystems before scientists even catalog them.", type: "B" },
+            { text: "Underwater sediment plumes could drift for hundreds of kilometers, suffocating commercial fisheries and marine life.", type: "B" },
+            { text: "TRAP: Electric cars have fewer moving engine parts than traditional petrol-powered vehicles.", type: "Trap" },
+            { text: "TRAP: Coral reefs in shallow tropical waters are threatened by rising ocean temperatures.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Competitive video gaming (e-sports) should be officially included in the Olympic Games. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Include E-Sports)",
+        bucketB_label: "Disagree (Exclude E-Sports)",
+        arguments: [
+            { text: "Top e-sports players demonstrate elite hand-eye coordination, strategic teamwork, and years of disciplined training.", type: "A" },
+            { text: "Adding digital competitions would attract millions of younger viewers, keeping the Olympics financially relevant.", type: "A" },
+            { text: "The Olympics celebrate peak physical athleticism, whereas gaming is a sedentary activity performed in a chair.", type: "B" },
+            { text: "Unlike basketball or swimming, video games are privately owned commercial products that change rules frequently.", type: "B" },
+            { text: "TRAP: Hosting the Olympic Games requires building massive housing villages for visiting athletes.", type: "Trap" },
+            { text: "TRAP: High-resolution gaming monitors are often expensive and consume significant household electricity.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Urban planners are promoting '15-minute cities,' where all daily needs—work, groceries, schools, and parks—are within a 15-minute walk or bike ride. What are the advantages and disadvantages of this model?",
+        bucketA_label: "Advantages (15-Minute Cities)",
+        bucketB_label: "Disadvantages (Challenges)",
+        arguments: [
+            { text: "Replacing daily car commutes with walking and cycling dramatically cuts urban emissions and improves public fitness.", type: "A" },
+            { text: "Keeping shopping and leisure local revitalizes neighborhood high streets and strengthens community bonds.", type: "A" },
+            { text: "Retrofitting sprawling, car-dependent suburbs into dense mixed-use neighborhoods is prohibitively expensive.", type: "B" },
+            { text: "Specialized jobs, hospitals, and universities cannot realistically be duplicated inside every small district.", type: "B" },
+            { text: "TRAP: Historic European cathedrals were often built in the exact geographic center of medieval towns.", type: "Trap" },
+            { text: "TRAP: Wearing reflective clothing makes cyclists much easier for drivers to spot at night.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Companies should be legally banned from advertising fossil fuel products such as petrol, oil, and airline flights. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Ban Fossil Fuel Ads)",
+        bucketB_label: "Disagree (Allow Ads)",
+        arguments: [
+            { text: "Just as tobacco ad bans reduced smoking, restricting oil commercials curbs demand for high-carbon lifestyles.", type: "A" },
+            { text: "A ban stops energy giants from using misleading 'greenwashing' campaigns to delay climate regulation.", type: "A" },
+            { text: "Banning advertisements for legal, everyday necessities like fuel infringes on commercial free speech.", type: "B" },
+            { text: "Advertising bans do little to cut emissions unless affordable electric alternatives and public transit exist first.", type: "B" },
+            { text: "TRAP: Crude oil prices fluctuate rapidly whenever geopolitical tensions rise in producing regions.", type: "Trap" },
+            { text: "TRAP: Billboards along busy highways can sometimes distract drivers from watching traffic signals.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Online doctor consultations (telemedicine) are increasingly replacing in-person clinic visits. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Telemedicine)",
+        bucketB_label: "Disadvantages (In-Person Needed)",
+        arguments: [
+            { text: "Video appointments allow rural patients and immobile seniors to consult specialists without hours of travel.", type: "A" },
+            { text: "Keeping contagious patients at home prevents the spread of flu and viruses inside crowded waiting rooms.", type: "A" },
+            { text: "Doctors cannot perform hands-on physical examinations or listen to a patient's lungs through a webcam.", type: "B" },
+            { text: "Poor internet connections and lack of digital literacy can exclude elderly patients from remote care.", type: "B" },
+            { text: "TRAP: Pharmacies are required to store certain liquid vaccines inside temperature-controlled refrigerators.", type: "Trap" },
+            { text: "TRAP: Many medical students accumulate large loans before completing their hospital residency.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Popular tourist destinations should impose strict daily caps on visitor numbers to prevent over-tourism. Do you agree or disagree?",
+        bucketA_label: "Agree (Cap Visitor Numbers)",
+        bucketB_label: "Disagree (Do Not Cap)",
+        arguments: [
+            { text: "Limiting daily arrivals protects fragile historic monuments and coastal ecosystems from physical erosion.", type: "A" },
+            { text: "Controlling crowds preserves a livable quality of life and affordable services for permanent local residents.", type: "A" },
+            { text: "Restricting visitors slashes revenue for family-run guesthouses, tour guides, and seasonal restaurant staff.", type: "B" },
+            { text: "Strict reservation caps can turn cultural landmarks into exclusive attractions accessible only to wealthy travelers.", type: "B" },
+            { text: "TRAP: Learning basic polite phrases in the local language is appreciated by residents abroad.", type: "Trap" },
+            { text: "TRAP: Passports usually need at least six months of remaining validity for international flights.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should provide free, universal childcare for all families with young children. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Free Childcare)",
+        bucketB_label: "Disagree (Parents Should Pay)",
+        arguments: [
+            { text: "Affordable daycare enables parents—especially mothers—to remain in the workforce, boosting national tax revenue.", type: "A" },
+            { text: "High-quality early education narrows the developmental gap between children from rich and poor households.", type: "A" },
+            { text: "Funding universal nurseries requires enormous public spending that unfairly taxes childless citizens.", type: "B" },
+            { text: "Government-run facilities often suffer from long waiting lists and lower staff-to-child ratios than private centers.", type: "B" },
+            { text: "TRAP: Toddlers learn to walk and speak their first words at slightly different ages.", type: "Trap" },
+            { text: "TRAP: Primary schools typically require children to bring a packed lunch or buy a meal in the canteen.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Artificial intelligence chatbots are increasingly used as emotional companions by lonely people. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Always-available conversational bots can ease acute feelings of isolation for housebound seniors and shy individuals.", type: "A" },
+            { text: "Non-judgmental AI listeners offer a safe space for people to practice social skills or vent daily stress.", type: "A" },
+            { text: "Relying on flattering software that never disagrees discourages users from building messy, real human friendships.", type: "B" },
+            { text: "For-profit tech firms could emotionally manipulate vulnerable users into paying subscription fees or sharing secrets.", type: "B" },
+            { text: "TRAP: Voice recognition software is widely used in smart speakers to set kitchen timers and play music.", type: "Trap" },
+            { text: "TRAP: Adopting a rescue dog requires walking the animal outside regardless of the weather.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "News organizations should be funded by the government rather than private corporations or advertisers. Discuss both views.",
+        bucketA_label: "Government-Funded News",
+        bucketB_label: "Privately Funded News",
+        arguments: [
+            { text: "Public funding frees journalists from chasing sensational clickbait headlines just to please commercial advertisers.", type: "A" },
+            { text: "State-supported broadcasters can invest in expensive investigative reporting and regional coverage that is unprofitable.", type: "A" },
+            { text: "Media outlets dependent on government budgets may hesitate to criticize ruling politicians for fear of funding cuts.", type: "B" },
+            { text: "Private competition encourages diverse viewpoints and prevents taxpayers from subsidizing news they never watch.", type: "B" },
+            { text: "TRAP: Television news anchors read their scripts from glass teleprompters mounted over cameras.", type: "Trap" },
+            { text: "TRAP: Many people listen to audio podcasts while commuting on morning trains.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Large wind turbines and solar farms should be built in scenic rural areas even if local residents object. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Build Renewables)",
+        bucketB_label: "Disagree (Respect Local Objections)",
+        arguments: [
+            { text: "Preventing catastrophic global climate change must take priority over preserving unobstructed countryside views.", type: "A" },
+            { text: "Windy hills and open plains generate clean electricity far more efficiently than crowded urban rooftops.", type: "A" },
+            { text: "Industrializing scenic landscapes can devastate rural tourism and lower property values for local homeowners.", type: "B" },
+            { text: "Forcing projects onto communities without consent breeds lasting political resentment against green policies.", type: "B" },
+            { text: "TRAP: Underground copper cables are used to transmit electricity from power stations to substations.", type: "Trap" },
+            { text: "TRAP: Hiking in national parks is a popular weekend pastime for urban office workers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Facial recognition cameras are increasingly used by retail stores to prevent shoplifting. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Use Facial Recognition)",
+        bucketB_label: "Disadvantages (Ban Its Use)",
+        arguments: [
+            { text: "Instantly alerting security staff to known repeat offenders protects retail workers from theft and violent confrontations.", type: "A" },
+            { text: "Reducing organized shoplifting lowers store losses, helping keep everyday grocery prices from rising.", type: "A" },
+            { text: "Scanning every innocent shopper's biometric face data without consent is a severe invasion of personal privacy.", type: "B" },
+            { text: "Faulty algorithms have repeatedly misidentified innocent customers, leading to humiliating false accusations.", type: "B" },
+            { text: "TRAP: Self-checkout machines allow supermarket customers to scan their own items without a cashier.", type: "Trap" },
+            { text: "TRAP: Biometric fingerprint sensors are commonly used to unlock modern smartphones securely.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should subsidize free mid-career retraining programs for adults whose jobs are threatened by automation. Do you agree or disagree?",
+        bucketA_label: "Agree (Fund Retraining)",
+        bucketB_label: "Disagree (Do Not Subsidize)",
+        arguments: [
+            { text: "Helping displaced workers transition into healthcare or green energy prevents long-term unemployment and social unrest.", type: "A" },
+            { text: "A continuously upskilled workforce keeps the national economy competitive as industries evolve rapidly.", type: "A" },
+            { text: "Corporations that profit from automating jobs—not ordinary taxpayers—should bear the cost of retraining staff.", type: "B" },
+            { text: "Government training schemes often lag behind fast-changing market needs and fail to guarantee new employment.", type: "B" },
+            { text: "TRAP: Many universities offer evening master's degrees for full-time professionals.", type: "Trap" },
+            { text: "TRAP: Writing a concise resume helps job seekers highlight their most relevant past roles.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Ultra-processed foods should carry graphic health warning labels on the front of their packaging, similar to cigarette packets. Do you agree or disagree?",
+        bucketA_label: "Agree (Add Warning Labels)",
+        bucketB_label: "Disagree (Oppose Labels)",
+        arguments: [
+            { text: "Clear front-of-pack warnings cut through misleading marketing and help busy shoppers spot hidden sugar and salt.", type: "A" },
+            { text: "Fear of receiving negative labels pressures food manufacturers to reformulate products with healthier ingredients.", type: "A" },
+            { text: "Treating everyday snacks like lethal tobacco products can trigger unhealthy food guilt and eating disorders.", type: "B" },
+            { text: "Labels alone cannot improve diets if fresh, whole foods remain unaffordable in low-income neighborhoods.", type: "B" },
+            { text: "TRAP: Aluminum food cans can be melted down and recycled infinitely without losing quality.", type: "Trap" },
+            { text: "TRAP: Expiration dates on milk cartons help consumers avoid drinking spoiled dairy products.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some people believe that carbon offset schemes—where polluters pay to plant trees elsewhere—are an effective way to fight climate change. Others think they do more harm than good. Discuss both views.",
+        bucketA_label: "Offsets Are Effective",
+        bucketB_label: "Offsets Do More Harm",
+        arguments: [
+            { text: "Carbon credits channel billions of private dollars into protecting endangered tropical rainforests in developing nations.", type: "A" },
+            { text: "They give hard-to-decarbonize sectors like aviation an immediate way to compensate for unavoidable emissions.", type: "A" },
+            { text: "Offsets give wealthy corporations a convenient excuse to keep burning fossil fuels instead of cutting emissions.", type: "B" },
+            { text: "Many offset forests later burn down in wildfires or would have remained standing anyway, making savings illusory.", type: "B" },
+            { text: "TRAP: Trees absorb sunlight through their leaves to produce oxygen via photosynthesis.", type: "Trap" },
+            { text: "TRAP: Commercial airlines use jet fuel refined from crude petroleum to power long-haul flights.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Famous celebrities and athletes should stay out of politics and avoid endorsing political candidates. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Stay Out of Politics)",
+        bucketB_label: "Disagree (Free to Speak Out)",
+        arguments: [
+            { text: "Most entertainers lack formal expertise in economics or foreign policy, yet their fame sways uninformed voters.", type: "A" },
+            { text: "Turning elections into celebrity popularity contests distracts citizens from scrutinizing actual policy proposals.", type: "A" },
+            { text: "Celebrities are tax-paying citizens with the same democratic right to express political opinions as anyone else.", type: "B" },
+            { text: "High-profile endorsements dramatically boost voter registration among young people who otherwise ignore politics.", type: "B" },
+            { text: "TRAP: Film festivals in Europe award prestigious prizes to independent directors every spring.", type: "Trap" },
+            { text: "TRAP: Politicians often travel across the country by bus to hold town hall meetings.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Cryptocurrencies (such as Bitcoin) should be adopted as official national currencies alongside or instead of traditional money. Do you agree or disagree?",
+        bucketA_label: "Agree (Adopt Crypto)",
+        bucketB_label: "Disagree (Keep Traditional Currency)",
+        arguments: [
+            { text: "Decentralized digital currencies allow low-cost international transfers without relying on slow commercial banks.", type: "A" },
+            { text: "In nations suffering from hyperinflation, a fixed-supply currency can protect citizens' savings from losing value.", type: "A" },
+            { text: "Extreme daily price volatility makes cryptocurrencies completely impractical for paying regular salaries or groceries.", type: "B" },
+            { text: "Abandoning a national currency strips central banks of their power to stabilize the economy during recessions.", type: "B" },
+            { text: "TRAP: Paper banknotes are printed with special watermarks to stop criminals from making fake copies.", type: "Trap" },
+            { text: "TRAP: Stock market traders monitor live company earnings reports on multiple computer screens.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Commercial companies are testing autonomous drones to deliver parcels directly to suburban homes. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Drone Delivery)",
+        bucketB_label: "Disadvantages (Keep Ground Delivery)",
+        arguments: [
+            { text: "Electric drones can deliver urgent medicines and light parcels in minutes while bypassing congested roads.", type: "A" },
+            { text: "Replacing heavy diesel delivery vans for small packages significantly lowers last-mile urban carbon emissions.", type: "A" },
+            { text: "Swarms of buzzing drones overhead create constant noise pollution and pose collision hazards to birds and power lines.", type: "B" },
+            { text: "Onboard navigation cameras flying over private yards raise widespread concerns about residential surveillance.", type: "B" },
+            { text: "TRAP: Cardboard shipping boxes should be flattened before being placed in household recycling bins.", type: "Trap" },
+            { text: "TRAP: Postal workers walk several kilometers every day delivering letters in residential neighborhoods.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Artificial intelligence should never be allowed to operate autonomous military weapons without a human making the final decision. Do you agree or disagree?",
+        bucketA_label: "Agree (Keep Human Control)",
+        bucketB_label: "Disagree (Allow Autonomy)",
+        arguments: [
+            { text: "Machines lack moral judgment and cannot reliably distinguish wounded civilians from armed combatants in chaotic zones.", type: "A" },
+            { text: "Removing human oversight lowers the political barrier to war and obscures legal accountability for war crimes.", type: "A" },
+            { text: "Autonomous defense systems can intercept incoming hypersonic missiles far faster than human reflexes allow.", type: "B" },
+            { text: "Unmanned systems protect a nation's own soldiers from being killed in high-risk reconnaissance and mine-clearing missions.", type: "B" },
+            { text: "TRAP: International peace treaties are typically signed by diplomats after months of negotiation.", type: "Trap" },
+            { text: "TRAP: Radar technology was originally developed during the twentieth century to detect distant aircraft.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Countries should require all new commercial buildings to include green roofs or living plant walls to combat urban heat. Do you agree or disagree?",
+        bucketA_label: "Agree (Mandate Green Roofs)",
+        bucketB_label: "Disagree (Keep Optional)",
+        arguments: [
+            { text: "Living vegetation cools overheated concrete cities, slashing summer air-conditioning demand and absorbing stormwater.", type: "A" },
+            { text: "Elevated plant habitats provide vital stepping stones for urban bees, butterflies, and migrating songbirds.", type: "A" },
+            { text: "Reinforcing roofs to hold heavy wet soil and irrigation systems sharply raises construction and maintenance costs.", type: "B" },
+            { text: "In arid climates, watering rooftop gardens wastes scarce freshwater that would be better spent on solar panels.", type: "B" },
+            { text: "TRAP: Glass skyscrapers require specialized window cleaners suspended from rooftop cables.", type: "Trap" },
+            { text: "TRAP: Botanical gardens collect rare plant species from around the world for scientific study.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Many consumers today are obsessed with owning luxury designer brands. What are the causes of this trend, and is it a positive or negative development?",
+        bucketA_label: "Causes of Luxury Obsession",
+        bucketB_label: "Positive or Negative Impacts",
+        arguments: [
+            { text: "Social media constantly showcases wealthy influencers, pressuring ordinary viewers to buy status symbols to fit in.", type: "A" },
+            { text: "Luxury houses artificially restrict supply to create an illusion of exclusivity and prestige around their logos.", type: "A" },
+            { text: "It is negative because chasing overpriced labels drives young adults into severe credit card debt for fleeting validation.", type: "B" },
+            { text: "It is positive because high-end fashion houses preserve centuries-old artisan craftsmanship and employ skilled tailors.", type: "B" },
+            { text: "TRAP: Department stores often hold major seasonal clearance sales right after the New Year.", type: "Trap" },
+            { text: "TRAP: Genuine leather shoes need to be polished regularly to prevent the material from cracking.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Wealthy nations should cancel the historical debts owed to them by developing countries. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Cancel Debts)",
+        bucketB_label: "Disagree (Require Repayment)",
+        arguments: [
+            { text: "Debt relief frees struggling governments to invest in schools, clinics, and clean water instead of endless interest payments.", type: "A" },
+            { text: "Many burdensome loans were taken out decades ago by corrupt past regimes, making it unfair to punish today's citizens.", type: "A" },
+            { text: "Forgiving loans unconditionally can encourage reckless future borrowing and reduce lenders' willingness to invest.", type: "B" },
+            { text: "Without strict oversight, money saved from canceled debts may still be wasted by inefficient local bureaucracies.", type: "B" },
+            { text: "TRAP: Central banks adjust national interest rates several times a year to control inflation.", type: "Trap" },
+            { text: "TRAP: Foreign exchange rates determine how much local currency tourists receive at airport kiosks.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some people believe that all children should be taught to speak two languages fluently from early childhood. Others think focusing on one language is better. Discuss both views.",
+        bucketA_label: "Bilingual From Childhood",
+        bucketB_label: "Focus on One Language",
+        arguments: [
+            { text: "Growing up bilingual strengthens executive brain functions such as multitasking, memory, and creative problem-solving.", type: "A" },
+            { text: "Fluent command of two languages opens vastly broader international career and cultural opportunities in adulthood.", type: "A" },
+            { text: "Dividing instruction time between two tongues can slow early vocabulary growth in the primary school language.", type: "B" },
+            { text: "Many rural schools lack qualified bilingual teachers, making universal dual-language programs impossible to deliver fairly.", type: "B" },
+            { text: "TRAP: Children's picture books use bright illustrations to help young readers follow the story.", type: "Trap" },
+            { text: "TRAP: Dictionaries list words in alphabetical order along with their phonetic pronunciation.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Microplastics from synthetic clothing are polluting oceans and food chains. Should governments ban synthetic fabrics like polyester in favor of natural fibers?",
+        bucketA_label: "Agree (Ban Synthetics)",
+        bucketB_label: "Disagree (Keep Synthetics)",
+        arguments: [
+            { text: "Every wash of polyester clothing sheds thousands of invisible plastic fibers that accumulate inside marine life and humans.", type: "A" },
+            { text: "Shifting back to biodegradable wool, linen, and cotton eliminates petroleum-based textile waste in landfills.", type: "A" },
+            { text: "Natural cotton requires massive amounts of irrigation water and pesticides that cause severe environmental damage of their own.", type: "B" },
+            { text: "Synthetic fabrics are far cheaper, more durable, and essential for waterproof raincoats and technical sportswear.", type: "B" },
+            { text: "TRAP: Washing clothes in cold water uses significantly less household electricity than hot cycles.", type: "Trap" },
+            { text: "TRAP: Sewing machines allow hobbyists to repair torn hems and customize their own garments.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Private companies should be allowed to fund and lead space exploration missions rather than leaving it solely to national governments. Discuss both views.",
+        bucketA_label: "Private Space Exploration",
+        bucketB_label: "Government-Led Only",
+        arguments: [
+            { text: "Commercial firms innovate rapidly and cut launch costs dramatically, freeing taxpayers from footing massive rocket bills.", type: "A" },
+            { text: "Private investment accelerates satellite broadband and orbital manufacturing that benefit everyday consumers.", type: "A" },
+            { text: "For-profit corporations prioritize lucrative near-term contracts over pure, unprofitable scientific research like deep-space telescopes.", type: "B" },
+            { text: "Allowing billionaires to dominate space infrastructure risks creating unregulated private monopolies beyond Earth.", type: "B" },
+            { text: "TRAP: Astronauts on the International Space Station exercise for two hours daily to prevent muscle loss.", type: "Trap" },
+            { text: "TRAP: Solar eclipses occur when the Moon passes directly between the Earth and the Sun.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some people argue that historic city centers should be strictly protected from all modern changes, even if they face rising flood or heat risks. Do you agree or disagree?",
+        bucketA_label: "Agree (Strict Preservation)",
+        bucketB_label: "Disagree (Allow Climate Adaptation)",
+        arguments: [
+            { text: "Irreplaceable architectural heritage, once altered with modern concrete or solar panels, loses its authenticity forever.", type: "A" },
+            { text: "Strict preservation rules maintain the timeless visual harmony that draws millions of cultural tourists each year.", type: "A" },
+            { text: "Refusing to install flood barriers, double-glazed windows, or shade canopies leaves historic districts uninhabitable in extreme weather.", type: "B" },
+            { text: "Living cities must adapt to serve modern residents safely rather than turning into fragile open-air museums.", type: "B" },
+            { text: "TRAP: Archaeologists carefully brush away soil to uncover ancient pottery beneath construction sites.", type: "Trap" },
+            { text: "TRAP: Cobblestone streets were originally laid by hand to support heavy horse-drawn carts.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Surgical robots controlled by doctors are increasingly performing complex hospital operations. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Robotic Surgery)",
+        bucketB_label: "Disadvantages (Traditional Surgery)",
+        arguments: [
+            { text: "Microscopic robotic arms eliminate natural human hand tremors, allowing smaller incisions and faster patient recovery.", type: "A" },
+            { text: "High-definition 3D cameras give surgeons a magnified view inside the body, reducing accidental blood loss.", type: "A" },
+            { text: "Multi-million-dollar surgical machines inflate hospital costs and widen the healthcare gap between rich and poor regions.", type: "B" },
+            { text: "Mechanical malfunctions mid-operation or inadequate surgeon training on complex consoles can endanger patients.", type: "B" },
+            { text: "TRAP: Anesthesiologists carefully monitor a patient's heart rate and oxygen levels during operations.", type: "Trap" },
+            { text: "TRAP: Emergency room ambulances use sirens and flashing lights to navigate through heavy traffic.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Controlled, high-fee trophy hunting of wild animals is sometimes defended as a way to fund wildlife conservation. Should it be completely banned?",
+        bucketA_label: "Agree (Ban Trophy Hunting)",
+        bucketB_label: "Disagree (Regulated Hunting Helps)",
+        arguments: [
+            { text: "Killing majestic, endangered animals for sport is morally indefensible and removes the healthiest breeding males from herds.", type: "A" },
+            { text: "Non-lethal photographic safaris generate far more sustainable long-term revenue without destroying wildlife.", type: "A" },
+            { text: "High permit fees paid by regulated hunters fund anti-poaching rangers and protect vast reserves from being turned into farmland.", type: "B" },
+            { text: "When local villages receive meat and income from managed hunting, they have a strong incentive to tolerate nearby predators.", type: "B" },
+            { text: "TRAP: Wildlife photographers often wait silently for hours to capture a single clear shot.", type: "Trap" },
+            { text: "TRAP: National parks employ park rangers to maintain hiking trails and educate campers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Countries rich in natural resources like oil or minerals should save their profits in a national fund for future generations rather than spending them immediately. Do you agree or disagree?",
+        bucketA_label: "Agree (Save for Future)",
+        bucketB_label: "Disagree (Spend Now)",
+        arguments: [
+            { text: "Fossil fuels and minerals are finite; investing revenues in a sovereign fund ensures prosperity long after reserves run dry.", type: "A" },
+            { text: "Saving windfall profits shields the national budget from sudden crashes in global commodity prices.", type: "A" },
+            { text: "Developing nations with urgent shortages of schools, clean water, and hospitals cannot afford to lock money away.", type: "B" },
+            { text: "Investing resource wealth immediately into domestic railways and education can generate higher long-term growth than foreign stocks.", type: "B" },
+            { text: "TRAP: Offshore oil rigs are built on massive steel platforms anchored deep in the seabed.", type: "Trap" },
+            { text: "TRAP: Personal retirement accounts allow workers to set aside a portion of their monthly wages.", type: "Trap" }
+        ]
+    },
+    // ==========================================
+    // BATCH 10: FINAL EXPANSION — POLICY, TECH & SOCIETY (30 Prompts)
+    // ==========================================
+    {
+        prompt: "Countries should pass 'right-to-disconnect' laws that legally ban employers from contacting workers outside office hours. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Ban After-Hours Contact)",
+        bucketB_label: "Disagree (Keep Flexible)",
+        arguments: [
+            { text: "Protecting evenings and weekends from work emails prevents chronic burnout and restores healthy family life.", type: "A" },
+            { text: "Clear legal boundaries stop employees from feeling pressured to perform unpaid overtime just to appear loyal.", type: "A" },
+            { text: "Strict communication blackouts disrupt global teams collaborating across international time zones.", type: "B" },
+            { text: "Many parents prefer answering an email late at night in exchange for flexible daytime hours.", type: "B" },
+            { text: "TRAP: Smartphones allow users to mute notifications from specific applications during meetings.", type: "Trap" },
+            { text: "TRAP: Commuting by train during peak morning hours is often stressful and overcrowded.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Rental electric scooters have become a common sight on city streets. Do the advantages of urban e-scooters outweigh the disadvantages?",
+        bucketA_label: "Advantages (Support E-Scooters)",
+        bucketB_label: "Disadvantages (Restrict E-Scooters)",
+        arguments: [
+            { text: "They provide a fast, zero-emission solution for short 'last-mile' trips between train stations and offices.", type: "A" },
+            { text: "Affordable per-minute rentals reduce reliance on private cars and taxis for brief downtown errands.", type: "A" },
+            { text: "Reckless riders weaving through sidewalks cause frequent collisions and serious head injuries.", type: "B" },
+            { text: "Abandoned scooters strewn across footpaths create dangerous tripping hazards for visually impaired pedestrians.", type: "B" },
+            { text: "TRAP: Lithium-ion batteries are also used to power modern laptop computers and cordless drills.", type: "Trap" },
+            { text: "TRAP: Many European cities have expanded dedicated bicycle lanes over the past decade.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Restaurants and cafes should be legally required to print exact calorie counts next to every item on their menus. Do you agree or disagree?",
+        bucketA_label: "Agree (Mandate Calorie Counts)",
+        bucketB_label: "Disagree (Oppose Mandate)",
+        arguments: [
+            { text: "Transparent nutrition data empowers diners to spot unexpectedly high-calorie sauces and oversized portions.", type: "A" },
+            { text: "Public calorie disclosure encourages major restaurant chains to lower hidden fat and sugar in their recipes.", type: "A" },
+            { text: "Displaying numbers next to every meal can trigger severe anxiety for individuals recovering from eating disorders.", type: "B" },
+            { text: "Calculating exact laboratory values for daily specials imposes heavy compliance costs on small independent cafes.", type: "B" },
+            { text: "TRAP: Professional chefs often spend years training in culinary schools before opening a restaurant.", type: "Trap" },
+            { text: "TRAP: Drinking plenty of plain water throughout the day helps maintain healthy digestion.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "High schools should start classes later in the morning to match the natural sleep cycles of teenagers. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Later Start Times)",
+        bucketB_label: "Disagree (Keep Early Starts)",
+        arguments: [
+            { text: "Biological shifts during puberty make teenagers fall asleep later, so delayed mornings improve alertness and exam scores.", type: "A" },
+            { text: "Well-rested adolescents experience lower rates of depression, absenteeism, and drowsy driving accidents.", type: "A" },
+            { text: "Shifting school schedules conflicts with parents' early work commutes and disrupts municipal bus routes.", type: "B" },
+            { text: "Later dismissal times cut into afternoon sports practices, part-time jobs, and daylight hours in winter.", type: "B" },
+            { text: "TRAP: Alarm clocks with gradually brightening lights are designed to wake sleepers gently.", type: "Trap" },
+            { text: "TRAP: Many high schools require students to wear athletic shoes during physical education classes.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "All companies should be legally required to publish the exact salaries of every employee publicly to eliminate pay discrimination. Do you agree or disagree?",
+        bucketA_label: "Agree (Publish Salaries)",
+        bucketB_label: "Disagree (Keep Pay Private)",
+        arguments: [
+            { text: "Full pay transparency immediately exposes unfair gender and racial wage gaps for identical roles.", type: "A" },
+            { text: "Open salary bands give job applicants equal bargaining power when negotiating fair starting offers.", type: "A" },
+            { text: "Exposing individual earnings breeds bitter jealousy and resentment among colleagues working in the same team.", type: "B" },
+            { text: "Public pay data allows rival firms to easily poach top-performing specialists with slightly higher bids.", type: "B" },
+            { text: "TRAP: Annual performance reviews help managers set clear professional goals for their staff.", type: "Trap" },
+            { text: "TRAP: Many workers automatically deposit a portion of their monthly paycheck into savings accounts.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should maintain a mandatory national DNA database of every citizen to help police solve crimes faster. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Universal DNA Database)",
+        bucketB_label: "Disagree (Protect Genetic Privacy)",
+        arguments: [
+            { text: "Matching crime-scene samples instantly would solve cold cases rapidly and prevent repeat offenders from striking again.", type: "A" },
+            { text: "Conclusive genetic evidence dramatically reduces the risk of wrongfully convicting innocent suspects.", type: "A" },
+            { text: "Treating every law-abiding citizen like a potential criminal undermines the legal presumption of innocence.", type: "B" },
+            { text: "If hacked or misused by insurers, leaked genetic profiles could expose citizens' private medical vulnerabilities.", type: "B" },
+            { text: "TRAP: Biologists use DNA sequencing to trace the evolutionary history of endangered mammals.", type: "Trap" },
+            { text: "TRAP: Police detectives spend years studying criminal law and investigative procedures.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Elderly drivers over a certain age should be required to pass regular driving and medical re-tests to keep their licenses. Do you agree or disagree?",
+        bucketA_label: "Agree (Mandatory Re-Testing)",
+        bucketB_label: "Disagree (Oppose Age-Based Tests)",
+        arguments: [
+            { text: "Age-related declines in vision, hearing, and reaction speed increase the risk of fatal intersections crashes.", type: "A" },
+            { text: "Objective medical screening protects both senior motorists and pedestrians without banning capable older drivers.", type: "A" },
+            { text: "Targeting only seniors is discriminatory when statistics show inexperienced young drivers cause more severe accidents.", type: "B" },
+            { text: "Revoking licenses in rural areas without public transit traps elderly residents in severe social isolation.", type: "B" },
+            { text: "TRAP: Modern vehicles include backup cameras and automatic emergency braking sensors.", type: "Trap" },
+            { text: "TRAP: Highway tolls are increasingly collected electronically without requiring cars to stop.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "School teachers' salaries should be directly tied to their students' exam results rather than years of experience. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Performance-Based Pay)",
+        bucketB_label: "Disagree (Keep Standard Pay)",
+        arguments: [
+            { text: "Rewarding measurable student progress motivates educators to adopt more effective teaching methods.", type: "A" },
+            { text: "Higher pay for top performers helps public schools retain talented math and science teachers.", type: "A" },
+            { text: "Linking pay to test scores encourages teachers to 'teach to the test' while neglecting creativity and ethics.", type: "B" },
+            { text: "It unfairly penalizes dedicated teachers working in underfunded schools with disadvantaged students.", type: "B" },
+            { text: "TRAP: Many primary school classrooms display student artwork along the hallway walls.", type: "Trap" },
+            { text: "TRAP: University professors divide their time between teaching lectures and publishing research.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Open-plan offices without walls or private cubicles have become the standard in modern workplaces. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Open-Plan)",
+        bucketB_label: "Disadvantages (Private Spaces)",
+        arguments: [
+            { text: "Removing physical walls lowers real estate costs and encourages spontaneous brainstorming across departments.", type: "A" },
+            { text: "Shared workspaces allow junior staff to observe and learn quickly from experienced colleagues nearby.", type: "A" },
+            { text: "Constant background chatter and ringing phones severely disrupt deep concentration and lower productivity.", type: "B" },
+            { text: "Lack of visual and acoustic privacy increases workplace stress and accelerates the spread of seasonal illnesses.", type: "B" },
+            { text: "TRAP: Ergonomic office chairs are designed to support the lower spine during long workdays.", type: "Trap" },
+            { text: "TRAP: Many corporate skyscrapers feature rooftop solar arrays to offset electricity costs.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "All university degree programs should include a mandatory, paid work placement in industry before students are allowed to graduate. Do you agree or disagree?",
+        bucketA_label: "Agree (Mandatory Placements)",
+        bucketB_label: "Disagree (Keep Optional)",
+        arguments: [
+            { text: "Hands-on industry experience bridges the gap between classroom theory and real employer expectations.", type: "A" },
+            { text: "Mandatory placements help graduates build professional networks and secure full-time offers faster.", type: "A" },
+            { text: "There are rarely enough quality host companies to absorb every student, especially in humanities fields.", type: "B" },
+            { text: "Extending degrees to fit placements delays graduation and adds extra living expenses for students.", type: "B" },
+            { text: "TRAP: University graduation ceremonies traditionally involve wearing academic gowns and caps.", type: "Trap" },
+            { text: "TRAP: Student cafeterias often offer discounted vegetarian meals for undergraduates.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Ordinary citizens filming and reporting breaking news on their smartphones ('citizen journalism') is replacing traditional newsrooms. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Eyewitnesses on the ground can broadcast urgent disasters and human-rights abuses immediately before reporters arrive.", type: "A" },
+            { text: "It democratizes media by giving underrepresented communities a voice ignored by mainstream broadcasters.", type: "A" },
+            { text: "Amateur uploaders lack formal fact-checking training, frequently spreading unverified rumors and panic.", type: "B" },
+            { text: "Edited short clips often strip away crucial context, distorting complex events into misleading viral outrage.", type: "B" },
+            { text: "TRAP: Smartphone camera lenses have improved dramatically in low-light photography.", type: "Trap" },
+            { text: "TRAP: Television studios use bright overhead lighting rigs to illuminate news anchors.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Many consumers now pay monthly subscriptions for software, music, cars, and even clothing instead of owning them outright. Is this a positive or negative development?",
+        bucketA_label: "Positive (Subscription Model)",
+        bucketB_label: "Negative (Ownership Better)",
+        arguments: [
+            { text: "Low monthly fees remove steep upfront purchase costs, giving people access to expensive tools and media.", type: "A" },
+            { text: "Subscribers receive automatic upgrades and maintenance without worrying about resale value or repairs.", type: "A" },
+            { text: "Over several years, recurring charges cost consumers far more than buying a product once.", type: "B" },
+            { text: "If a user stops paying or a company shuts down, they instantly lose access to everything they paid for.", type: "B" },
+            { text: "TRAP: Online banking apps allow customers to review their monthly statements on their phones.", type: "Trap" },
+            { text: "TRAP: Many music fans still collect vinyl records for their warm analog sound quality.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some people view street art and graffiti as a valuable form of public expression, while others consider it illegal vandalism. Discuss both views.",
+        bucketA_label: "Valuable Public Art",
+        bucketB_label: "Illegal Vandalism",
+        arguments: [
+            { text: "Vibrant murals revitalize neglected concrete alleys and turn ordinary neighborhoods into cultural attractions.", type: "A" },
+            { text: "Street art gives marginalized youth an accessible public canvas to voice political and social commentary.", type: "A" },
+            { text: "Unsolicited spray-painting defaces private property and historic stonework without the owner's consent.", type: "B" },
+            { text: "Removing unauthorized graffiti from trains and bridges costs municipal taxpayers millions every year.", type: "B" },
+            { text: "TRAP: Aerosol paint cans must be disposed of carefully because they contain pressurized gas.", type: "Trap" },
+            { text: "TRAP: Art museums often host temporary retrospective exhibitions of famous twentieth-century painters.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Criminal court trials should be broadcast live on television and the internet to ensure public transparency. Do you agree or disagree?",
+        bucketA_label: "Agree (Broadcast Trials)",
+        bucketB_label: "Disagree (Keep Cameras Out)",
+        arguments: [
+            { text: "Public broadcasts allow citizens to witness the justice system firsthand, deterring judicial bias and misconduct.", type: "A" },
+            { text: "Televised proceedings educate the public about legal rights, evidence standards, and courtroom procedures.", type: "A" },
+            { text: "Cameras encourage lawyers and witnesses to perform for public opinion rather than focusing on sober legal facts.", type: "B" },
+            { text: "Viral courtroom clips can permanently destroy the reputation of an innocent defendant even after acquittal.", type: "B" },
+            { text: "TRAP: Law students often participate in mock courtroom debates to practice public speaking.", type: "Trap" },
+            { text: "TRAP: Courtroom stenographers type verbatim transcripts of every word spoken during a hearing.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Some scientists propose 'geoengineering'—such as spraying reflective particles into the upper atmosphere—to cool the planet artificially. Should this technology be pursued?",
+        bucketA_label: "Support Geoengineering",
+        bucketB_label: "Oppose Geoengineering",
+        arguments: [
+            { text: "Rapid artificial cooling could buy humanity critical decades to transition away from fossil fuels and prevent ice-sheet collapse.", type: "A" },
+            { text: "Deploying reflective aerosols is far cheaper than the trillions of dollars in damage caused by unchecked warming.", type: "A" },
+            { text: "Tampering with global weather systems could unpredictably disrupt Asian monsoons and trigger regional droughts.", type: "B" },
+            { text: "Promising a quick technical fix reduces political urgency to cut carbon emissions and does nothing to stop ocean acidification.", type: "B" },
+            { text: "TRAP: Weather balloons carry small sensors into the stratosphere to measure wind speed.", type: "Trap" },
+            { text: "TRAP: Volcanic eruptions naturally release large clouds of ash and sulfur dioxide.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Large desalination plants that turn ocean saltwater into drinking water are being built to solve droughts. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Build Desalination)",
+        bucketB_label: "Disadvantages (Use Alternatives)",
+        arguments: [
+            { text: "Oceans offer an inexhaustible, rainfall-independent water supply for arid coastal cities facing severe climate droughts.", type: "A" },
+            { text: "Modern filtration membranes produce exceptionally pure drinking water that safeguards public health.", type: "A" },
+            { text: "Pumping seawater through high-pressure filters consumes enormous electricity, often increasing fossil fuel emissions.", type: "B" },
+            { text: "Discharging concentrated salty brine back into coastal waters can kill seagrass and local marine life.", type: "B" },
+            { text: "TRAP: Underground aquifers take centuries to refill naturally after prolonged dry seasons.", type: "Trap" },
+            { text: "TRAP: Installing low-flow showerheads helps households reduce their monthly water bills.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "All retail products should be required by law to display a standardized carbon-footprint score on their labels. Do you agree or disagree?",
+        bucketA_label: "Agree (Mandate Carbon Labels)",
+        bucketB_label: "Disagree (Oppose Mandate)",
+        arguments: [
+            { text: "Clear climate ratings allow eco-conscious shoppers to compare competing brands and choose lower-emission goods.", type: "A" },
+            { text: "Public carbon scores incentivize manufacturers to clean up their supply chains to avoid embarrassing ratings.", type: "A" },
+            { text: "Accurately measuring emissions across complex global supply chains is extraordinarily costly for small producers.", type: "B" },
+            { text: "Most budget-strapped consumers still prioritize price over environmental labels when buying daily necessities.", type: "B" },
+            { text: "TRAP: Barcodes printed on product packaging allow supermarket scanners to calculate totals instantly.", type: "Trap" },
+            { text: "TRAP: Cargo ships transport the majority of international manufactured goods across oceans.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Many countries still adjust their clocks forward and backward twice a year for Daylight Saving Time. Should this practice be abolished?",
+        bucketA_label: "Agree (Abolish Clock Changes)",
+        bucketB_label: "Disagree (Keep Seasonal Shift)",
+        arguments: [
+            { text: "Abruptly shifting sleep schedules twice a year triggers measurable spikes in heart attacks and morning traffic accidents.", type: "A" },
+            { text: "Modern studies show that extra evening air-conditioning cancels out any historical savings in indoor lighting electricity.", type: "A" },
+            { text: "Extended summer evening daylight encourages outdoor exercise, boosts restaurant spending, and lowers street crime.", type: "B" },
+            { text: "Keeping a single fixed time all year would force children in northern regions to walk to school in pitch darkness.", type: "B" },
+            { text: "TRAP: Atomic clocks maintain the official international time standard to a fraction of a second.", type: "Trap" },
+            { text: "TRAP: Crossing multiple time zones on a long-haul flight often causes temporary jet lag.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should offer financial payments to citizens who donate blood or plasma rather than relying solely on unpaid volunteers. Do you agree or disagree?",
+        bucketA_label: "Agree (Pay Donors)",
+        bucketB_label: "Disagree (Keep Voluntary)",
+        arguments: [
+            { text: "Modest financial compensation rapidly eliminates chronic hospital shortages of life-saving blood and plasma.", type: "A" },
+            { text: "Paying donors fairly recognizes the time and physical inconvenience involved in medical donation.", type: "A" },
+            { text: "Financial incentives may tempt desperate individuals to hide medical conditions, compromising blood supply safety.", type: "B" },
+            { text: "Turning a noble civic act into a cash transaction risks exploiting low-income citizens and discouraging unpaid volunteers.", type: "B" },
+            { text: "TRAP: Human blood is classified into four primary groups: A, B, AB, and O.", type: "Trap" },
+            { text: "TRAP: Mobile medical vans often park near university campuses during community health drives.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Mega-cruise ships bring thousands of visitors to small coastal ports. Do the advantages of cruise tourism outweigh the disadvantages?",
+        bucketA_label: "Advantages (Support Cruises)",
+        bucketB_label: "Disadvantages (Restrict Cruises)",
+        arguments: [
+            { text: "Port docking fees and shore excursions inject vital seasonal revenue into remote island economies.", type: "A" },
+            { text: "All-inclusive voyages offer elderly and mobility-limited travelers an accessible way to see multiple countries.", type: "A" },
+            { text: "Giant vessels burn heavy marine fuel that blankets coastal towns in sulfur pollution and damages coral reefs.", type: "B" },
+            { text: "Because passengers eat and sleep onboard, local hotels and restaurants earn far less than from overnight tourists.", type: "B" },
+            { text: "TRAP: Modern cruise liners often feature onboard theaters, rock-climbing walls, and buffets.", type: "Trap" },
+            { text: "TRAP: Lighthouses along rocky coastlines have guided mariners safely into harbors for centuries.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Governments should spend public money building wildlife bridges and underground tunnels across highways to protect wild animals. Do you agree or disagree?",
+        bucketA_label: "Agree (Build Wildlife Crossings)",
+        bucketB_label: "Disagree (Not Worth the Cost)",
+        arguments: [
+            { text: "Vegetated overpasses reconnect fragmented forests, allowing isolated animal populations to migrate and breed safely.", type: "A" },
+            { text: "Keeping deer and large mammals off busy freeways prevents costly vehicle damage and fatal driver collisions.", type: "A" },
+            { text: "Constructing specialized green bridges costs tens of millions of dollars that could fund rural hospitals instead.", type: "B" },
+            { text: "Cheaper alternatives such as roadside warning sensors and lower nighttime speed limits can reduce crashes effectively.", type: "B" },
+            { text: "TRAP: Suspension bridges use thick steel cables to span wide rivers and deep valleys.", type: "Trap" },
+            { text: "TRAP: Many nocturnal mammals rely on acute hearing to hunt prey after sunset.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "When natural disasters strike abroad, wealthy nations should prioritize helping their own domestic citizens before sending foreign relief. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Prioritize Domestic Needs)",
+        bucketB_label: "Disagree (Send Foreign Relief)",
+        arguments: [
+            { text: "A government's primary duty is to the taxpayers who fund it, especially when domestic homelessness and healthcare suffer.", type: "A" },
+            { text: "Emergency supplies sent overseas are sometimes delayed or mismanaged by weak local logistics networks.", type: "A" },
+            { text: "Wealthy nations possess specialized rescue teams and aircraft that can save thousands of lives immediately after a quake.", type: "B" },
+            { text: "Humanitarian aid builds lasting diplomatic goodwill and prevents regional instability from spilling across borders.", type: "B" },
+            { text: "TRAP: Seismographs measure the magnitude of underground earthquakes in real time.", type: "Trap" },
+            { text: "TRAP: Emergency preparedness kits typically include bottled water, flashlights, and first-aid supplies.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Traditional handmade crafts (such as pottery, weaving, and woodworking) are dying out. Should governments subsidize artisans to keep these skills alive?",
+        bucketA_label: "Agree (Subsidize Crafts)",
+        bucketB_label: "Disagree (Let Market Decide)",
+        arguments: [
+            { text: "State grants preserve centuries-old intangible heritage that defines a nation's unique artistic identity.", type: "A" },
+            { text: "Supporting rural craft workshops sustains local cultural tourism and creates skilled jobs outside major cities.", type: "A" },
+            { text: "Subsidizing outdated manual trades wastes public money when consumers prefer affordable factory-made goods.", type: "B" },
+            { text: "Artisans should adapt by marketing their work online to global niche collectors rather than relying on state aid.", type: "B" },
+            { text: "TRAP: Ceramic kilns must reach temperatures above a thousand degrees Celsius to harden clay.", type: "Trap" },
+            { text: "TRAP: Many department stores sell mass-produced kitchenware imported from overseas factories.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Cognitive-enhancement drugs and brain-computer implants that boost human memory and focus may soon become widely available. Is this a positive or negative development?",
+        bucketA_label: "Positive Development",
+        bucketB_label: "Negative Development",
+        arguments: [
+            { text: "Neural technologies could restore memory for Alzheimer's patients and help paralyzed individuals control prosthetic limbs.", type: "A" },
+            { text: "Enhanced human concentration could accelerate breakthroughs in medical research and complex engineering.", type: "A" },
+            { text: "Expensive brain upgrades would create a biological class divide where only the wealthy can afford top intellect.", type: "B" },
+            { text: "Students and office workers would face intense pressure to alter their brains just to stay competitive.", type: "B" },
+            { text: "TRAP: Neuroscientists use MRI scanners to map blood flow across different regions of the brain.", type: "Trap" },
+            { text: "TRAP: Solving crossword puzzles is a popular mental pastime among retired adults.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Coastal megacities are increasingly building artificial islands and reclaiming land from the sea to house growing populations. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Reclaim Land)",
+        bucketB_label: "Disadvantages (Oppose Reclamation)",
+        arguments: [
+            { text: "Creating new coastal land relieves severe housing shortages and provides space for modern airports and ports.", type: "A" },
+            { text: "Engineered sea walls surrounding reclaimed districts can double as protective barriers against storm surges.", type: "A" },
+            { text: "Dredging millions of tons of marine sand destroys coastal wetlands, coral reefs, and vital fish breeding grounds.", type: "B" },
+            { text: "Low-lying artificial islands face extreme long-term risks from soil liquefaction during earthquakes and rising sea levels.", type: "B" },
+            { text: "TRAP: Natural coral atolls form slowly over thousands of years around sunken volcanic peaks.", type: "Trap" },
+            { text: "TRAP: Ferry terminals connect offshore islands to mainland rail networks every day.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Single-use disposable coffee cups should be completely banned in favor of reusable deposit-return mugs. To what extent do you agree or disagree?",
+        bucketA_label: "Agree (Ban Disposable Cups)",
+        bucketB_label: "Disagree (Keep Disposables)",
+        arguments: [
+            { text: "Most paper coffee cups are lined with waterproof plastic, making them virtually unrecyclable and a huge source of litter.", type: "A" },
+            { text: "Refundable deposit schemes make returning reusable mugs effortless while dramatically cutting landfill waste.", type: "A" },
+            { text: "Washing and sanitizing thousands of returned cups daily requires extra hot water, energy, and staff labor for small cafes.", type: "B" },
+            { text: "Busy commuters who forget their own tumblers may simply stop buying coffee, hurting local hospitality businesses.", type: "B" },
+            { text: "TRAP: Espresso machines force hot pressurized water through finely ground coffee beans.", type: "Trap" },
+            { text: "TRAP: Tea is the most widely consumed hot beverage across many parts of Asia and Britain.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Restorative justice—where non-violent offenders meet their victims directly to make amends—is more effective than traditional courtroom punishment. Discuss both views.",
+        bucketA_label: "Support Restorative Justice",
+        bucketB_label: "Support Traditional Punishment",
+        arguments: [
+            { text: "Facing the real human harm they caused fosters genuine remorse and sharply lowers repeat offending rates.", type: "A" },
+            { text: "Direct mediation gives victims a voice and practical compensation rather than leaving them sidelined by lawyers.", type: "A" },
+            { text: "Forcing traumatized victims to sit across from someone who harmed them can cause severe emotional distress.", type: "B" },
+            { text: "Standardized court fines and sentences ensure equal, predictable justice regardless of an offender's charm.", type: "B" },
+            { text: "TRAP: Judges wear traditional black robes in many courtrooms to symbolize impartiality.", type: "Trap" },
+            { text: "TRAP: Public defenders are appointed by the state to represent defendants who cannot afford lawyers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Schools should discourage regional accents and dialects and require all students to speak a single standard national pronunciation. Do you agree or disagree?",
+        bucketA_label: "Agree (Standard Pronunciation)",
+        bucketB_label: "Disagree (Preserve Dialects)",
+        arguments: [
+            { text: "Mastering a standard national accent prevents rural graduates from facing unfair bias during corporate job interviews.", type: "A" },
+            { text: "A uniform spoken standard ensures clear communication across regions in broadcasting, aviation, and business.", type: "A" },
+            { text: "Suppressing local dialects shames children for their family roots and erases centuries of regional cultural heritage.", type: "B" },
+            { text: "Students can naturally switch between formal standard speech and home dialects without banning regional accents.", type: "B" },
+            { text: "TRAP: Speech therapists help children overcome physical pronunciation difficulties like stutters.", type: "Trap" },
+            { text: "TRAP: Subtitles on television programs make dialogue accessible for deaf and hard-of-hearing viewers.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "Large hydroelectric dams are an effective way to produce clean energy, yet they cause major environmental and social disruption. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Build Mega-Dams)",
+        bucketB_label: "Disadvantages (Avoid Mega-Dams)",
+        arguments: [
+            { text: "Hydroelectric reservoirs generate reliable, low-carbon electricity on demand and help control downstream river flooding.", type: "A" },
+            { text: "Stored water behind dams provides vital year-round irrigation for agriculture during dry summer months.", type: "A" },
+            { text: "Flooding vast river valleys forces tens of thousands of rural residents to abandon their ancestral villages.", type: "B" },
+            { text: "Concrete barriers block migrating fish species and trap fertile river silt needed by downstream delta farms.", type: "B" },
+            { text: "TRAP: Concrete mixes gravel, sand, water, and cement to form a solid structural material.", type: "Trap" },
+            { text: "TRAP: Kayaking on fast-flowing mountain rivers is a popular adventure sport.", type: "Trap" }
+        ]
+    },
+    {
+        prompt: "There should be a single standardized international university entrance exam accepted by colleges worldwide. Do the advantages outweigh the disadvantages?",
+        bucketA_label: "Advantages (Global Exam)",
+        bucketB_label: "Disadvantages (Local Systems)",
+        arguments: [
+            { text: "A universal benchmark lets admissions officers fairly compare applicants from different countries on an equal scale.", type: "A" },
+            { text: "Students applying abroad would only need to prepare for one test instead of paying for multiple national exams.", type: "A" },
+            { text: "A single global curriculum would force schools worldwide to abandon local history, literature, and cultural priorities.", type: "B" },
+            { text: "Wealthy families would dominate a high-stakes international test through expensive commercial prep courses.", type: "B" },
+            { text: "TRAP: Many universities offer campus tours for prospective high school students every spring.", type: "Trap" },
+            { text: "TRAP: Student visas typically restrict the number of hours international students may work per week.", type: "Trap" }
+        ]
     }
 ];

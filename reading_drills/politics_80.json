@@ -1,0 +1,85 @@
+{
+  "id": "politics_80",
+  "topic": "The Iwakura Mission: How Meiji Leaders Studied the West to Modernize Japan",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "When the Tokugawa shogunate collapsed in 1868, the young reformers who restored imperial rule under Emperor Meiji inherited a precarious nation. Having been forced to sign 'unequal treaties' with Western powers a decade earlier—agreements that stripped Japan of control over its own import tariffs and exempted foreign residents from Japanese courts—the new government feared suffering the same colonial fate as neighboring Asian states. Recognizing that military strength alone would not secure sovereignty, Meiji leaders concluded that Japan had to rapidly rebuild its legal, educational, and industrial foundations."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "In December 1871, the government took an extraordinary diplomatic gamble: nearly half of Japan's top cabinet ministers boarded a steamship in Yokohama and left the country for almost two years. Led by senior court noble Iwakura Tomomi and accompanied by influential statesmen such as Ito Hirobumi and Okubo Toshimichi, the delegation traveled across the United States and twelve European nations. Their initial goal was to persuade Western governments to revise the unequal treaties, while their secondary objective was to inspect foreign factories, parliaments, schools, and shipyards firsthand."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "On the diplomatic front, the mission failed almost immediately. American and European officials flatly refused to renegotiate the treaties, arguing that Japan still lacked a modern constitutional legal system capable of guaranteeing fair trials. Rather than returning home in defeat, however, the delegates pivoted entirely toward their fact-finding mission. Dividing into specialized study groups, they toured steel mills in Britain, observed public classrooms in Massachusetts, and examined postal networks in France—meticulously recording blueprints, administrative budgets, and institutional weaknesses."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Crucially, the travelers did not blindly copy any single Western country; instead, they adopted a selective, pragmatic approach. Impressed by Britain's maritime power, they modeled the Imperial Japanese Navy on British standards, while turning to France and later Prussia for army organization and constitutional law. Alongside the senior ministers, the ship also carried roughly fifty young Japanese students—including five girls, the youngest of whom was six-year-old Tsuda Umeko—who remained abroad for years to master Western languages and sciences before returning to transform Japanese education."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Upon returning to Tokyo in 1873, the delegates brought back a sobering realization: Western dominance was not the product of centuries-old superiority, but of recent nineteenth-century industrialization that Japan could realistically catch up to within a single generation. Armed with this confidence, they defeated rival factions advocating an immediate military conflict with Korea and prioritized domestic economic reform instead. Within three decades, Japan had established a national constitution, a modern banking system, and a nationwide rail network—finally convincing Western powers to abolish the unequal treaties in 1894."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The threat of unequal treaties and the urgent need for domestic reform", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "An ambitious overseas journey by Japan's senior leaders and its dual goals", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Diplomatic rejection abroad leads to intensive institutional research", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Selective borrowing of foreign models and the education of young students", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "How the mission's insights guided domestic priorities and ended unequal treaties", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why the Tokugawa shogunate financed the construction of British steel mills", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Violent protests in Yokohama against sending cabinet ministers abroad", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, country, or policy to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who was the senior court noble appointed to lead the two-year diplomatic delegation across America and Europe?",
+        "options": ["Ito Hirobumi", "Iwakura Tomomi", "Okubo Toshimichi", "Emperor Meiji"],
+        "correct": "Iwakura Tomomi",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who traveled aboard the 1871 mission as a six-year-old student before later returning to help reshape Japanese education?",
+        "options": ["Iwakura Tomomi", "Tsuda Umeko", "Okubo Toshimichi", "Ito Hirobumi"],
+        "correct": "Tsuda Umeko",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which European nation served as the primary model for the newly formed Imperial Japanese Navy?",
+        "options": ["France", "Prussia", "Britain", "The United States"],
+        "correct": "Britain",
+        "found_in_paragraph": "D"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "The Iwakura Mission succeeded in persuading American officials to cancel the unequal treaties during their 1871–1873 tour.",
+        "type": "False",
+        "explanation": "Paragraph C explicitly states that 'on the diplomatic front, the mission failed almost immediately' as Western officials flatly refused to renegotiate the treaties.",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "After returning in 1873, the mission's leaders argued that Japan should focus on internal economic development rather than an immediate war with Korea.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that upon returning, they 'defeated rival factions advocating an immediate military conflict with Korea and prioritized domestic economic reform instead.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Most of the fifty young students who traveled with the Iwakura Mission chose to remain permanently in Europe rather than return to Japan.",
+        "type": "Not Given",
+        "explanation": "Paragraph D mentions that students remained abroad for years before returning to transform Japanese education, but it never states that most chose to stay in Europe permanently.",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

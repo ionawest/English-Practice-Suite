@@ -1,0 +1,85 @@
+{
+  "id": "astronomy_75",
+  "topic": "The Kessler Syndrome: Managing Space Debris in Low Earth Orbit",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Since the launch of the first artificial satellite in 1957, human activity in space has transformed modern life, powering everything from global weather forecasting and banking timestamps to precision agriculture. Yet decades of rocket launches have left behind an invisible ring of metallic litter circling the planet. Tens of thousands of defunct satellites, discarded rocket stages, and jagged metal fragments now race through Low Earth Orbit—the region within two thousand kilometers of Earth's surface—at speeds exceeding twenty-seven thousand kilometers per hour, fast enough for a single fleck of dried paint to crack a spacecraft window."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "The long-term danger of this orbital crowding was first modeled mathematically in 1978. Warning that once the density of junk in orbit reaches a critical threshold, a single collision could trigger a self-sustaining chain reaction of further impacts, NASA astrophysicist Donald Kessler predicted a scenario in which Earth's upper atmosphere becomes encased in an impenetrable cloud of shrapnel. Under this 'Kessler Syndrome,' launching new weather or communications satellites would become virtually impossible for generations."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "For years, scientists treated this cascading scenario as a distant theoretical risk, until two real-world events demonstrated how rapidly the orbital environment can deteriorate. In 2007, an anti-satellite missile test deliberately shattered an aging weather satellite into more than three thousand trackable pieces. Just two years later, an active commercial communications satellite collided accidentally with a defunct Russian military craft over Siberia, generating thousands more high-speed fragments that forced the International Space Station to execute repeated emergency evasive maneuvers."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Today, the challenge has intensified dramatically with the arrival of private 'mega-constellations'—networks of thousands of small, mass-produced broadband satellites launched by commercial aerospace firms. While these low-flying satellites bring high-speed internet to remote regions, they also multiply the number of daily close-approach warnings that ground controllers must monitor. In response, international space agencies have begun enforcing stricter 'end-of-life' guidelines, requiring operators to steer retired satellites downward so they burn up harmlessly in Earth's atmosphere within five years rather than lingering for decades."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Because preventing new junk is no longer enough to clear heavily congested altitudes, engineers are now testing active debris-removal technologies. Experimental missions funded by European and Japanese agencies have trialed robotic arms, magnetic docking plates, and even giant capture nets designed to grab tumbling rocket boosters and drag them into the atmosphere. Nevertheless, legal and financial hurdles remain formidable: under existing international space treaties, a nation cannot legally touch or remove another country's broken satellite without explicit permission, leaving the question of who will pay to clean up orbit largely unresolved."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "An overview of human reliance on satellites and the extreme speed of orbital junk", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "A 1978 theoretical prediction of a self-sustaining collision cascade", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Two major incidents that proved orbital debris could multiply rapidly", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "The rise of commercial satellite networks and stricter disposal rules", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Experimental cleanup methods and the legal barriers slowing their use", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How solar storms naturally push defunct satellites out toward Mars", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why the International Space Station was permanently relocated to a higher orbit", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, system, or location to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who mathematically predicted in 1978 that a single orbital impact could set off an unstoppable chain reaction of debris?",
+        "options": ["Donald Kessler", "Ground controllers", "European engineers", "Russian operators"],
+        "correct": "Donald Kessler",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "What term describes large commercial networks of small broadband satellites that have sharply increased orbital traffic?",
+        "options": ["Low Earth Orbit", "Mega-constellations", "Magnetic docking plates", "End-of-life guidelines"],
+        "correct": "Mega-constellations",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Above which geographic region did an active commercial satellite accidentally crash into an inactive military craft in 2009?",
+        "options": ["Europe", "Japan", "Siberia", "The Pacific"],
+        "correct": "Siberia",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Because of the extreme speeds in Low Earth Orbit, even a tiny flake of paint is capable of damaging a spacecraft's window.",
+        "type": "True",
+        "explanation": "Paragraph A states that fragments travel at over 27,000 kilometers per hour, 'fast enough for a single fleck of dried paint to crack a spacecraft window.'",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Under current international treaties, space agencies are free to remove any country's broken satellite once it has been inactive for five years.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly contradicts this, stating that 'a nation cannot legally touch or remove another country's broken satellite without explicit permission.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Japanese cleanup missions have proven more cost-effective than European missions using capture nets.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that European and Japanese agencies have funded experimental missions using robotic arms, magnets, and nets, but it never compares their cost-effectiveness.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

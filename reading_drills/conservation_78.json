@@ -1,0 +1,85 @@
+{
+  "id": "conservation_78",
+  "topic": "Beavers as Ecosystem Engineers: Natural Defenses Against Drought and Wildfire",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "For centuries, North American and European settlers viewed beavers primarily as either a source of valuable waterproof fur or a destructive agricultural pest. By the late nineteenth century, relentless trapping had driven both the Eurasian and North American beaver to the brink of extinction across much of their historic range. As these semi-aquatic rodents vanished, thousands of shallow woodland marshes drained away, transforming winding, slow-moving streams into narrow, fast-flowing channels that carried rainwater rapidly off the land."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "In recent decades, however, ecologists have come to recognize beavers as 'keystone ecosystem engineers'—species whose physical alterations of the landscape create vital habitats for countless other organisms. Driven by an evolutionary instinct to block the sound of running water, beavers fell streamside saplings with their iron-rich orange incisors and weave branches, mud, and stones into sturdy dams. The resulting ponds slow rushing water, trap nutrient-rich silt, and create sheltered wetlands where juvenile salmon, amphibians, dragonflies, and wading birds can thrive."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Beyond boosting biodiversity, beaver dams are now attracting urgent attention in the western United States as natural defenses against worsening droughts and megafires. By spreading stream water sideways across valley floors, beaver complexes force moisture deep into the surrounding soil and underground water tables, keeping meadows lush long after seasonal snowmelt ends. Analyzing satellite imagery of five major western wildfires between 2000 and 2018, ecohydrologist Emily Fairfax demonstrated that stretches of river containing beaver dams experienced three times less severe burning than neighboring undammed creeks, creating green firebreaks where wildlife could shelter as flames swept past."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Similar benefits have been documented in Britain, where beavers were hunted to local extinction roughly four hundred years ago. During a five-year monitored trial along the River Otter in Devon, university researchers measured water flow before and after a small wild population built several dams upstream of a flood-prone village. The study confirmed that during heavy winter rainstorms, the stepped sequence of beaver ponds significantly delayed and lowered peak flood surges downstream—achieving for free what concrete flood walls typically cost millions of pounds to build."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Reintroducing an animal that rearranges landscapes at will is rarely without friction, however. Farmers and highway engineers frequently complain when ambitious beavers flood low-lying crop fields, chew through prized orchard trees, or plug road drainage culverts. Rather than resorting to lethal trapping, conservation managers now rely on simple, low-cost coexistence tools—such as wire mesh tree guards and flexible 'pond leveler' pipes that quietly drain excess water through a dam without triggering the beaver's repair instinct—allowing human communities and wildlife to share the same watersheds."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Historic fur trapping and the drying of wetlands following beaver decline", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "How beaver dam-building creates sheltered habitats for diverse species", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Satellite evidence showing how beaver wetlands resist drought and wildfire", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "A British river trial demonstrating natural flood reduction downstream", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Conflicts with landowners and practical tools for peaceful coexistence", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why juvenile salmon are unable to swim past wooden beaver dams", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Government subsidies paid to farmers who trap beavers in Devon", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, location, or device to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who used satellite images of five western wildfires to show that beaver-dammed river sections burned far less severely?",
+        "options": ["Emily Fairfax", "Devon researchers", "Conservation managers", "European settlers"],
+        "correct": "Emily Fairfax",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Where did a five-year British study confirm that beaver ponds reduced peak winter flood surges above a village?",
+        "options": ["Western United States", "The River Otter in Devon", "North American marshes", "Orchard watersheds"],
+        "correct": "The River Otter in Devon",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What simple device lets conservationists lower high water levels behind a dam without prompting beavers to patch the leak?",
+        "options": ["Wire mesh tree guards", "Concrete flood walls", "Pond leveler pipes", "Road drainage culverts"],
+        "correct": "Pond leveler pipes",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "The disappearance of beavers in the nineteenth century caused many slow-moving marshes to turn into faster, narrower streams.",
+        "type": "True",
+        "explanation": "Paragraph A states that as beavers vanished, 'thousands of shallow woodland marshes drained away, transforming winding, slow-moving streams into narrow, fast-flowing channels.'",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Beavers build dams primarily because they are instinctively motivated to stop the sound of flowing water.",
+        "type": "True",
+        "explanation": "Paragraph B confirms that beavers are 'driven by an evolutionary instinct to block the sound of running water' when they fell saplings and build dams.",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The British government has now banned all concrete flood-defense construction in Devon in favor of beaver reintroduction.",
+        "type": "Not Given",
+        "explanation": "Paragraph D compares the free flood reduction of beaver ponds to the cost of concrete walls, but it never states that concrete flood defenses have been banned in Devon.",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

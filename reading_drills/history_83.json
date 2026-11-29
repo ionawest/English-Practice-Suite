@@ -1,0 +1,85 @@
+{
+  "id": "history_83",
+  "topic": "Cultural Burning: Indigenous Fire Management Across Australia",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "When British settlers arrived in Australia in 1788, many described the interior landscape as resembling a carefully tended English estate, with open grassy plains dotted by well-spaced eucalyptus trees. Assuming this park-like appearance was a fortunate accident of nature, European colonists quickly displaced Aboriginal communities and suppressed traditional land practices. In reality, that open landscape was the product of tens of thousands of years of deliberate, skilled fire management—a practice known today as 'cultural burning.'"
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Unlike the terrifying, fast-moving megafires that now regularly threaten Australian suburbs during hot summers, cultural burning is slow, low-intensity, and closely timed to local seasons. Indigenous fire practitioners ignite small 'cool' fires in the cooler months when morning dew and light winds keep flames low to the ground. Rather than scorching the tree canopy or destroying wildlife habitats, these gentle burns clear away dry leaf litter and dense undergrowth in patchy mosaics, creating natural firebreaks while leaving animals ample escape routes."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "For decades, mainstream Australian historians underestimated the continental scale of this practice, viewing Aboriginal societies as passive hunter-gatherers who left the environment untouched. That narrative shifted dramatically in 2011 with the publication of *The Biggest Estate on Earth*, a landmark study drawing on colonial paintings, early explorer diaries, and botanical records. Arguing that Indigenous peoples systematically used fire to maintain predictable hunting grounds and fertile plant corridors across the entire continent, Australian historian Bill Gammage challenged generations of assumptions about pre-colonial land use."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "The catastrophic 'Black Summer' bushfires of 2019–2020—which burned over twenty-four million hectares and killed or displaced billions of native animals—prompted urgent calls to reintegrate Indigenous fire knowledge into modern land management. Unlike government hazard-reduction burns, which often rely on dropping incendiary capsules from helicopters across vast blocks of bushland, cultural burning requires reading specific soil types, plant species, and wind shifts on foot. Leading workshops across rural Australia to train both Indigenous rangers and non-Indigenous firefighters in these nuanced techniques, Tagalaka practitioner Victor Steffensen has played a central role in reviving the practice."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "In northern Australia's tropical savannas, where Aboriginal ranger groups have already restored early-season burning across vast territories, the results have been striking. Satellite monitoring confirms that late-season wildfire intensity has dropped sharply, protecting endangered wildlife while preventing millions of tons of greenhouse gases from entering the atmosphere—a measurable reduction that now generates carbon-credit income for remote Indigenous communities. Adapting the same methods to densely populated, heavily forested southern suburbs remains far more complex, yet ecologists increasingly agree that learning to live with cool fire is essential for Australia's climate future."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Colonial misconceptions about the origins of Australia's open landscapes", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "How low-intensity seasonal burns clear fuel without harming tree canopies", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Historical research overturning the idea that pre-colonial land was unmanaged", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Post-bushfire interest in contrasting on-foot cultural burns with aerial methods", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Proven climate and economic benefits in the north alongside southern challenges", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why eucalyptus trees can no longer survive in northern savannas", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Government laws banning all hazard-reduction burns after 2020", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, event, or practice to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who used colonial artwork and explorer diaries in a 2011 book to argue that Indigenous Australians actively managed the entire continent with fire?",
+        "options": ["Victor Steffensen", "Bill Gammage", "British settlers", "Indigenous rangers"],
+        "correct": "Bill Gammage",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Who has helped revive traditional on-foot burning techniques by leading training workshops for both Indigenous and non-Indigenous firefighters?",
+        "options": ["Bill Gammage", "Victor Steffensen", "Early explorers", "Suburban planners"],
+        "correct": "Victor Steffensen",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which devastating wildfire season burned more than twenty-four million hectares and accelerated interest in Indigenous fire knowledge?",
+        "options": ["Cultural burning", "The Biggest Estate on Earth", "Black Summer", "Early-season burning"],
+        "correct": "Black Summer",
+        "found_in_paragraph": "D"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Early British colonists immediately recognized that Aboriginal fire management was responsible for Australia's open, grassy plains.",
+        "type": "False",
+        "explanation": "Paragraph A states that colonists assumed 'this park-like appearance was a fortunate accident of nature' and suppressed traditional land practices.",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "In northern Australia, reducing intense late-season wildfires through cultural burning has created a source of carbon-credit revenue for remote communities.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that preventing millions of tons of greenhouse gas emissions 'now generates carbon-credit income for remote Indigenous communities.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "The Australian federal government has mandated that all national parks in southern states must replace helicopter burns with cultural burning by 2030.",
+        "type": "Not Given",
+        "explanation": "Paragraph E notes that adapting cultural burning to densely populated southern suburbs is complex, but it never mentions a 2030 federal mandate.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

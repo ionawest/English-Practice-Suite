@@ -1,0 +1,85 @@
+{
+  "id": "ecology_86",
+  "topic": "Cane Toads in Australia: Anatomy of an Ecological Cautionary Tale",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "In the 1930s, sugarcane growers in northern Queensland faced a devastating agricultural crisis. Native grey-backed cane beetles were chewing through sugarcane roots, wiping out harvests and threatening the regional economy. Before modern synthetic pesticides became widely available, agricultural officials looked abroad for a natural biological predator. Inspired by enthusiastic—though largely untested—reports from Hawaii and Puerto Rico, a government entomologist named Reginald Mungomery traveled to Hawaii in 1935 and returned to Queensland with 102 giant South American cane toads."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Even before the toads were released from breeding ponds into the cane fields, sharp warnings were raised by domestic scientists. Prominent Australian naturalist Walter Froggatt wrote urgently to federal authorities, predicting that the imported amphibian would fail to control the beetles and instead become a destructive pest itself, leading to a brief federal ban on releases. Pressed heavily by Queensland's sugar lobby, however, Prime Minister Joseph Lyons lifted the restriction later that year, allowing thousands of young toads to be liberated across northern plantations."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Froggatt's gloomy prediction proved tragically accurate. The cane toads were completely ineffective against the cane beetles: the adult beetles perched high on the tops of tall sugarcane stalks, far out of reach of the heavy, ground-dwelling amphibians. Worse still, the toads possessed no natural predators in Australia capable of tolerating the potent toxins secreted from large glands behind their shoulders. Native apex predators—including freshwater crocodiles, monitor lizards, and carnivorous marsupials called quolls—suffered catastrophic population declines within minutes of biting the unfamiliar, poisonous invaders."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Over the following decades, the cane toad population exploded into the hundreds of millions, advancing steadily westward across tropical northern Australia. Studying this relentless invasion front, evolutionary biologist Richard Shine and his colleagues made an astonishing discovery: the toads were evolving rapidly in real time. Toads at the leading edge of the invasion had developed significantly longer hind legs and straighter hopping patterns than their sedentary cousins back in Queensland, accelerating their annual westward expansion from roughly ten kilometers per year in the 1940s to more than fifty kilometers per year today."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Because eradicating such a vast, fast-breeding population has proven impossible, Australian conservationists have shifted from total elimination to clever ecological adaptation. Researchers have developed 'conditioned taste aversion' programs, dropping tiny, non-lethal cane-toad sausages ahead of the invasion front so native quolls and lizards eat a mildly nauseating snack and learn to avoid adult toads altogether. Today, the cane toad remains one of environmental science's starkest reminders of why introducing foreign species without rigorous ecological testing can trigger irreversible consequences."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "An agricultural beetle crisis leads to the 1935 importation of foreign toads", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Early scientific warnings that were overruled due to industry pressure", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Why the toads failed to eat the beetles while poisoning native wildlife", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Rapid physical evolution accelerating the species' westward spread", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Shifting from impossible eradication to training native predators to survive", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How synthetic pesticides eventually eliminated cane toads in Queensland", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why freshwater crocodiles developed natural immunity to toad venom", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual to their corresponding action or discovery.",
+    "questions": [
+      {
+        "prompt": "Who warned federal authorities before the toads were released that they would likely fail as pest control and become a major pest?",
+        "options": ["Reginald Mungomery", "Walter Froggatt", "Joseph Lyons", "Richard Shine"],
+        "correct": "Walter Froggatt",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who discovered that toads at the front of the westward invasion had rapidly evolved longer hind legs and straighter movement?",
+        "options": ["Walter Froggatt", "Reginald Mungomery", "Richard Shine", "Joseph Lyons"],
+        "correct": "Richard Shine",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Who overturned a temporary federal ban on releasing the toads after facing pressure from Queensland's sugar industry?",
+        "options": ["Joseph Lyons", "Walter Froggatt", "Richard Shine", "Reginald Mungomery"],
+        "correct": "Joseph Lyons",
+        "found_in_paragraph": "B"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Cane toads failed to wipe out the cane beetles primarily because the beetles lived high up on sugarcane stalks where the toads could not reach them.",
+        "type": "True",
+        "explanation": "Paragraph C states that 'the adult beetles perched high on the tops of tall sugarcane stalks, far out of reach of the heavy, ground-dwelling amphibians.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Cane toads living in Queensland today have longer legs than those at the leading edge of the westward invasion.",
+        "type": "False",
+        "explanation": "Paragraph D states the exact opposite: 'Toads at the leading edge of the invasion had developed significantly longer hind legs... than their sedentary cousins back in Queensland.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Conditioned taste aversion sausages have successfully eliminated cane toads from Western Australia's national parks.",
+        "type": "Not Given",
+        "explanation": "Paragraph E explains that taste aversion teaches native predators like quolls and lizards to avoid eating adult toads, and notes eradication has proven impossible; it never claims Western Australia's parks are toad-free.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

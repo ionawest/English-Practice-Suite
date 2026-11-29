@@ -1,0 +1,85 @@
+{
+  "id": "history_79",
+  "topic": "Edo's Circular Economy: Zero-Waste Urbanism in Pre-Modern Japan",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "By the early eighteenth century, Edo—the city now known as Tokyo—had grown into the largest metropolis on Earth, housing more than one million residents. Unlike London or Paris, which could draw resources from vast overseas empires, Edo existed under the Tokugawa shogunate's strict policy of national seclusion, which sharply limited foreign trade. Forced to sustain a massive urban population using only domestic land, timber, and minerals, the city quietly evolved into one of the most efficient zero-waste societies in human history."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "At the heart of this resource-conscious culture was a bustling commercial network of repair specialists and recyclers. Because cotton cloth and forged metal were expensive to produce, ordinary citizens rarely discarded damaged household goods. Traveling tinkers mended cracked ceramic bowls with tree sap, umbrella makers replaced torn oiled paper on bamboo frames, and specialized candle collectors scraped melted wax drippings from temple floors to remold into new candles. Even charred ash from kitchen stoves was systematically bought by merchants who sold it to paper makers, dyers, and farmers."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Perhaps the most remarkable feature of Edo's circular economy was its treatment of human waste. While contemporary European capitals dumped sewage directly into rivers—triggering devastating outbreaks of cholera and typhoid—Edo treated night soil as a prized agricultural commodity. Farmers from surrounding villages paid urban landlords cash or fresh vegetables for the right to collect waste from apartment latrines, transporting it by boat along city canals to fertilize rice paddies and radish fields. Documenting how this closed-loop nutrient cycle kept Edo's waterways remarkably clean while boosting regional harvests, environmental historian Susan Hanley argued that pre-modern Japanese urban hygiene actually surpassed that of industrializing Britain."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Resource management extended beyond city streets into the surrounding mountains. During the seventeenth century, rapid castle construction and frequent urban fires triggered severe deforestation across central Japan, leading to destructive landslides and flooded valleys. Rather than allowing logging to continue unchecked, the shogunate and regional lords—known as daimyo—enforced strict forestry regulations, restricting timber cutting and mandating systematic tree replanting. By the late eighteenth century, these state-backed conservation policies had successfully regenerated Japan's mountain forests, establishing principles of sustainable silviculture that predated modern European forestry."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Today, sustainability researchers frequently cite Edo as an inspiring historical precedent for modern 'circular economies,' where waste from one industry becomes raw material for another. At the same time, historians caution against overly romanticizing the era. Edo's thriftiness was driven less by modern environmental idealism than by strict economic scarcity and rigid social laws that regulated what commoners were allowed to buy. Nevertheless, its example demonstrates that high urban density does not inevitably lead to ecological collapse when economic incentives reward repair over disposal."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "How population growth and trade limits forced Edo to rely on local resources", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "A commercial network of craftsmen dedicated to mending and reusing everyday items", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Turning urban sewage into agricultural fertilizer and its public health benefits", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Government forestry rules that reversed early timber depletion", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Modern lessons from Edo alongside a realistic look at its underlying motives", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How foreign merchants introduced metal recycling techniques to Tokyo", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why cholera outbreaks forced farmers to stop using canal boats", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, group, or institution to their corresponding role or argument.",
+    "questions": [
+      {
+        "prompt": "Who argued that pre-modern Japanese urban sanitation was superior to that of industrializing Britain?",
+        "options": ["Susan Hanley", "The Tokugawa shogunate", "Daimyo", "Traveling tinkers"],
+        "correct": "Susan Hanley",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which regional rulers partnered with the central government to restrict logging and mandate tree replanting?",
+        "options": ["Urban landlords", "Daimyo", "Candle collectors", "Surrounding farmers"],
+        "correct": "Daimyo",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Who paid city landlords money or produce for the right to collect fertilizer from residential latrines?",
+        "options": ["Paper makers", "Farmers from surrounding villages", "Traveling tinkers", "British historians"],
+        "correct": "Farmers from surrounding villages",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Edo's residents practiced zero-waste habits primarily because of a widespread philosophical commitment to protecting nature.",
+        "type": "False",
+        "explanation": "Paragraph E states that Edo's thriftiness 'was driven less by modern environmental idealism than by strict economic scarcity and rigid social laws.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "During the seventeenth century, heavy logging for buildings and fires caused landslides in central Japan.",
+        "type": "True",
+        "explanation": "Paragraph D confirms that rapid castle construction and frequent urban fires triggered severe deforestation, 'leading to destructive landslides and flooded valleys.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "The Tokugawa shogunate imposed heavy prison sentences on citizens caught throwing away broken ceramic bowls.",
+        "type": "Not Given",
+        "explanation": "Paragraph B notes that citizens rarely discarded damaged goods because they were expensive, and Paragraph E mentions social laws regulating purchases, but prison sentences for discarding ceramics are never mentioned.",
+        "found_in_paragraph": "B"
+      }
+    ]
+  }
+}

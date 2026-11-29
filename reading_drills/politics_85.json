@@ -1,0 +1,85 @@
+{
+  "id": "politics_85",
+  "topic": "The Australian Ballot and Compulsory Voting: Shaping Modern Democracy",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Long before Australia federated as a unified nation in 1901, its nineteenth-century colonies served as an unusually bold laboratory for democratic reform. At a time when elections in Britain and the United States were often rowdy public spectacles—with voters shouting their choices aloud or dropping brightly colored, party-printed tickets into open boxes—Australian lawmakers pioneered electoral mechanisms designed to protect ordinary citizens from bribery and intimidation. Remarkably, several of these colonial inventions became global standards that still define democratic elections today."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "The most influential of these reforms was the government-printed secret ballot, introduced in Victoria and South Australia in 1856. Under this new system, the state printed standardized paper ballots listing all candidates, and voters marked their choices privately inside curtained booths before sliding folded papers into locked boxes. So closely was this innovation tied to its origins that when reformers across Britain and the United States adopted the method decades later, it was universally referred to as the 'Australian ballot.' By the turn of the century, Australia had also become one of the earliest nations to grant women both the right to vote and the right to stand for federal parliament."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Australia's most distinctive modern electoral feature, however, is compulsory voting. Following a sharp drop in federal voter turnout to below sixty percent in 1922, a Tasmanian senator named Herbert Payne introduced a remarkably brief private member's bill requiring all enrolled citizens to attend a polling station on election day. Passed in 1924 with almost no debate, the law transformed Australian elections overnight: turnout jumped to over ninety-one percent in the very next election and has hovered around ninety percent for a full century."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "To ensure that requiring citizens to vote does not become an unfair burden, Australia paired mandatory attendance with exceptionally accessible voting procedures. Managed by an independent, non-partisan body known as the Australian Electoral Commission (AEC), federal elections are always held on Saturdays rather than working weekdays, with widespread early voting and postal options available. Polling stations—frequently set up in local primary schools and community halls—have even given rise to a beloved national civic ritual: charity barbecue stalls selling 'democracy sausages' to voters waiting in line."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Political scientists continue to debate the broader effects of Australia's system. Supporters argue that near-universal turnout—combined with Australia's preferential voting method, where voters rank candidates in order of preference—encourages political parties to campaign toward the moderate center rather than focusing solely on energizing extreme partisans. Critics, on the other hand, contend that compelling reluctant or uninformed citizens to cast a ballot violates personal liberty and increases the number of accidental or intentionally spoiled 'informal' votes. Despite these critiques, public opinion surveys consistently show that roughly three-quarters of Australians remain strongly in favor of keeping voting compulsory."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Colonial Australia's early role in reforming chaotic public voting practices", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "The 1856 introduction of private, state-printed ballots and early women's suffrage", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How a brief 1924 law permanently transformed federal voter turnout", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Practical arrangements and community traditions that make voting accessible", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Ongoing academic debates and strong public support for mandatory voting", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why the Australian Electoral Commission banned Saturday polling stations", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "The financial penalties imposed on American states that rejected secret ballots", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, institution, or reform to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who introduced the short 1924 bill that made attending a polling station mandatory in Australian federal elections?",
+        "options": ["Herbert Payne", "The Australian Electoral Commission", "Victorian lawmakers", "Political scientists"],
+        "correct": "Herbert Payne",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which independent organization oversees federal elections and ensures voting remains accessible across Australia?",
+        "options": ["Herbert Payne", "The Australian Electoral Commission", "Primary schools", "Political parties"],
+        "correct": "The Australian Electoral Commission",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What voting method allows Australians to list candidates in ranked order rather than choosing only a single name?",
+        "options": ["The Australian ballot", "Informal voting", "Preferential voting", "Public shouting"],
+        "correct": "Preferential voting",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Herbert Payne's 1924 compulsory voting bill sparked months of fierce parliamentary argument before narrowly passing.",
+        "type": "False",
+        "explanation": "Paragraph C explicitly states that the bill was 'passed in 1924 with almost no debate.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Federal elections in Australia are scheduled on weekends to make it easier for working citizens to participate.",
+        "type": "True",
+        "explanation": "Paragraph D notes that 'federal elections are always held on Saturdays rather than working weekdays' as part of keeping mandatory attendance accessible.",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "A large majority of Australian citizens currently support retaining the compulsory voting system.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that 'public opinion surveys consistently show that roughly three-quarters of Australians remain strongly in favor of keeping voting compulsory.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

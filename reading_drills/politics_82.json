@@ -1,0 +1,85 @@
+{
+  "id": "politics_82",
+  "topic": "The 1955 System: Understanding Japan's Postwar Political Stability",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Among established parliamentary democracies, Japan's postwar political history stands out as a remarkable anomaly. While voters in countries like Britain, Australia, and Germany routinely alternate between conservative and progressive governments every decade or so, a single political party—the Liberal Democratic Party (LDP)—has governed Japan almost continuously since its founding in 1955. Formed through the merger of two rival conservative groups to counter a newly unified socialist opposition, the LDP's enduring dominance created what political scientists call the '1955 System.'"
+    },
+    {
+      "paragraph_id": "B",
+      "content": "For nearly four decades, this one-party-dominant arrangement operated less like a rigid dictatorship and more like a coalition of competing internal groups. Because Japan's postwar electoral system awarded multiple seats per district, LDP candidates frequently had to run against members of their own party. As a result, powerful internal 'factions'—organized around senior party bosses who raised funds and distributed cabinet posts—competed fiercely behind the scenes, effectively allowing leadership and policy priorities to shift without the LDP ever losing power to outside rivals."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Equally central to Japan's postwar governance was a tightly coordinated partnership often described by scholars as the 'Iron Triangle': elected LDP politicians, major corporate federations, and elite government bureaucrats. While politicians secured rural votes by channeling public works budgets—such as highways, bridges, and agricultural subsidies—into regional constituencies, career civil servants in ministries like Finance and Trade drafted the vast majority of national legislation. Examining how this bureaucratic guidance helped steer Japan's rapid postwar economic miracle, political scientist Chalmers Johnson famously termed the model the 'capitalist developmental state.'"
+    },
+    {
+      "paragraph_id": "D",
+      "content": "The 1955 System finally fractured in 1993 following the collapse of Japan's asset bubble and a wave of high-profile political funding scandals. Briefly ousted by a fragile coalition of opposition parties, the LDP returned to power within a year—yet the crisis triggered sweeping electoral reforms in 1994. Replacing multi-member districts with a mixed system centered on single-seat constituencies, reformers hoped to weaken internal party factions and foster a competitive two-party democracy similar to Britain's. Although the opposition Democratic Party of Japan did win a historic landslide victory in 2009, its turbulent three-year tenure ended in a decisive LDP comeback in 2012."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "In the twenty-first century, Japan's political landscape has shifted significantly even as the LDP has remained at its center. The 1994 reforms centralized power in the hands of the prime minister and party leadership, sharply reducing the influence of traditional factions. At the same time, declining voter turnout—particularly among younger citizens—and growing frustration over stagnant wages and political fundraising controversies have eroded the party's once-automatic majorities, forcing modern Japanese leaders to rely increasingly on smaller coalition partners and issue-by-issue parliamentary compromises."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The unusual postwar dominance of a single governing party in a democracy", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "How multi-seat districts fostered internal competition within the ruling party", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "The three-way alliance between politicians, corporations, and civil servants", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Scandals, 1994 electoral changes, and a brief period of opposition rule", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Stronger prime ministerial control alongside rising voter disengagement", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why Japan abolished its parliamentary system after the 1993 recession", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How rural voters stopped accepting government infrastructure subsidies", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, party, or concept to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who coined the term 'capitalist developmental state' to describe how elite bureaucrats guided Japan's postwar economic growth?",
+        "options": ["Chalmers Johnson", "The Liberal Democratic Party", "The Democratic Party of Japan", "Senior party bosses"],
+        "correct": "Chalmers Johnson",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which opposition party won a major electoral victory in 2009 before losing power three years later?",
+        "options": ["The Liberal Democratic Party", "The Democratic Party of Japan", "Corporate federations", "The Socialist opposition"],
+        "correct": "The Democratic Party of Japan",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What phrase do scholars use for the close postwar alliance of LDP lawmakers, big business groups, and ministry officials?",
+        "options": ["The 1955 System", "Single-seat constituencies", "The Iron Triangle", "Internal factions"],
+        "correct": "The Iron Triangle",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Under Japan's original postwar voting rules, LDP candidates sometimes competed directly against other members of the LDP in the same district.",
+        "type": "True",
+        "explanation": "Paragraph B states that because the postwar system awarded multiple seats per district, 'LDP candidates frequently had to run against members of their own party.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The 1994 electoral reforms significantly increased the power and independence of traditional internal party factions.",
+        "type": "False",
+        "explanation": "Paragraph E states the exact opposite: 'The 1994 reforms centralized power in the hands of the prime minister and party leadership, sharply reducing the influence of traditional factions.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "During the 1955 System, career civil servants in government ministries wrote most of Japan's national laws.",
+        "type": "True",
+        "explanation": "Paragraph C confirms that 'career civil servants in ministries like Finance and Trade drafted the vast majority of national legislation.'",
+        "found_in_paragraph": "C"
+      }
+    ]
+  }
+}

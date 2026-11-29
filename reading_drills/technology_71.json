@@ -1,0 +1,85 @@
+{
+  "id": "technology_71",
+  "topic": "The Invention of the Barcode and the Modern Supply Chain",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Before the mid-twentieth century, running a large supermarket was a slow, labor-intensive process. Clerks had to stamp individual price stickers onto every can and box by hand, while cashiers manually typed each price into mechanical registers. Because tracking which items were selling out required tedious physical stock counts, store owners frequently ran short of popular goods. In 1948, a local grocery chain president approached a university in Philadelphia asking for a way to read product data automatically at checkout, a request overheard by a graduate student named Bernard Silver."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Silver shared the challenge with his friend and fellow engineer, Norman Joseph Woodland, who became obsessed with finding a workable solution. Early experiments with ultraviolet ink proved too expensive and unstable to survive store lighting. Sitting on a Miami beach in 1949, Woodland drew four fingers through the sand and suddenly imagined extending the dots and dashes of Morse code vertically into thick and thin parallel lines. Although Woodland and Silver secured a patent for a circular, bull's-eye version of this pattern in 1952, the technology to read it reliably did not yet exist."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "For nearly two decades, the invention remained a clever concept waiting for practical hardware. Early scanners relied on hot, bright incandescent lightbulbs that often failed to distinguish printed ink from glossy packaging. The missing pieces finally arrived in the late 1960s with the invention of affordable commercial lasers and compact microprocessors. Tasked with creating an industry-wide symbol that could withstand smudged printing on curved tin cans, IBM engineer George Laurer abandoned the circular bull's-eye in favor of the rectangular, striped Universal Product Code (UPC) still printed on groceries today."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "The system faced its first real-world public test on June 26, 1974, at a Marsh Supermarket in Troy, Ohio, where a ten-pack of Wrigley's Juicy Fruit chewing gum became the first item ever scanned at a retail checkout. Even then, adoption was far from immediate. Grocery chains were reluctant to spend hundreds of thousands of dollars on laser scanners while few food manufacturers were printing the codes, and manufacturers refused to redesign their labels until stores installed scanners. Only after major discount retailers demanded barcodes from all their suppliers in the early 1980s did the technology finally sweep across global commerce."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Once widely adopted, the humble strip of black-and-white lines reshaped far more than checkout speeds. Because every scan instantly updated a central database, retailers could see in real time which products were moving off the shelves and automatically reorder them before stocks ran dry. This real-time inventory tracking enabled the rise of massive warehouse superstores and global 'just-in-time' shipping networks. Today, even as newer radio-frequency tags and two-dimensional QR codes handle more complex data, the linear barcode remains scanned billions of times every day."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The operational bottlenecks of manual supermarket pricing and stocktaking", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "An early design breakthrough that arrived ahead of supporting hardware", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "New laser technology and a redesign to handle printing flaws", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "A historic first scan followed by a standoff between stores and suppliers", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "How automated scanning transformed inventory management and global logistics", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why consumers protested the removal of individual price stickers", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "The environmental cost of manufacturing ultraviolet packaging ink", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual or organization to their corresponding role or action.",
+    "questions": [
+      {
+        "prompt": "Who overheard a grocery executive's request for an automated checkout system at a Philadelphia university?",
+        "options": ["Norman Joseph Woodland", "Bernard Silver", "George Laurer", "Marsh Supermarket"],
+        "correct": "Bernard Silver",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Who replaced the original circular bull's-eye design with a rectangular striped code suited for imperfect packaging?",
+        "options": ["Bernard Silver", "Norman Joseph Woodland", "George Laurer", "Major discount retailers"],
+        "correct": "George Laurer",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Which group eventually broke the deadlock between supermarkets and food makers during the early 1980s?",
+        "options": ["IBM engineers", "Major discount retailers", "Wrigley's", "University researchers"],
+        "correct": "Major discount retailers",
+        "found_in_paragraph": "D"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Supermarkets immediately installed barcode scanners across the United States within a year of the 1974 test in Ohio.",
+        "type": "False",
+        "explanation": "Paragraph D states that adoption was 'far from immediate' due to a deadlock between retailers and manufacturers, and only swept across commerce in the early 1980s.",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Two-dimensional QR codes have now largely replaced linear barcodes in everyday retail stores.",
+        "type": "False",
+        "explanation": "Paragraph E notes that even as QR codes and radio tags handle more complex data, 'the linear barcode remains scanned billions of times every day.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Norman Joseph Woodland and Bernard Silver's 1952 patent used a circular layout rather than the rectangular shape seen in stores today.",
+        "type": "True",
+        "explanation": "Paragraph B notes they patented 'a circular, bull's-eye version of this pattern in 1952,' which George Laurer later replaced with the rectangular UPC in Paragraph C.",
+        "found_in_paragraph": "B"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "culture_81",
+  "topic": "Kigumi: The Earthquake-Resistant Engineering of Traditional Japanese Joinery",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Sitting atop the junction of four active tectonic plates, Japan experiences thousands of earthquakes every year, including devastating tremors that routinely flatten modern brick and concrete buildings. Yet across Nara and Kyoto, towering multi-story wooden pagodas built over a millennium ago have survived countless catastrophic quakes virtually unscathed. Remarkably, historical records show that out of hundreds of traditional five-story wooden pagodas constructed across Japan, only two have ever collapsed due to seismic shaking—an engineering record that long baffled Western architects."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "The secret to this resilience lies in *kigumi*, a centuries-old carpentry tradition that joins massive cedar and cypress beams together without a single metal nail, screw, or drop of glue. Because iron was scarce and prone to rusting in Japan's humid climate, master temple carpenters—known as *miyadaiku*—carved intricate, three-dimensional interlocking puzzles directly into the ends of wooden timbers. When fitted together, these joints hold tightly under gravity yet retain a slight degree of flexibility, allowing the entire frame to bend, creak, and absorb seismic energy rather than snapping rigidly like reinforced concrete."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "In tall five-story pagodas such as the seventh-century structure at Horyu-ji in Nara—one of the oldest wooden buildings in the world—this flexible joinery is paired with an ingenious internal damper. Running vertically through the center of the tower is a massive, free-standing timber pillar called a *shinbashira*. Crucially, the *shinbashira* is not bolted rigidly to the surrounding floors; instead, it hangs like a giant pendulum or rests loosely at the base. When an earthquake shakes the ground, the outer stories sway in one direction while the central pillar lags slightly behind, counteracting the building's momentum and preventing it from toppling."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Another practical advantage of nail-free joinery is its ease of maintenance. Because timber naturally rots over centuries of rain and humidity, traditional buildings were designed to be partially disassembled like giant wooden puzzles. Carpenters can tap out wooden wedges, remove a single decayed beam, and slide a freshly carved replacement into place without demolishing the surrounding wall. This modular philosophy reaches its ultimate expression at Ise Grand Shrine, which is ritually dismantled and rebuilt from scratch on an adjacent site every twenty years, ensuring that ancient woodworking skills are passed down continuously from master to apprentice."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Far from being a relic of the past, traditional Japanese joinery is actively inspiring twenty-first-century skyscraper design. When engineers designed the 634-meter Tokyo Skytree—the tallest freestanding broadcasting tower in the world—they adapted the ancient *shinbashira* principle by placing a massive, independent concrete core inside the steel lattice to absorb up to fifty percent of earthquake shockwaves. Meanwhile, contemporary architects such as Kengo Kuma are combining computer-guided milling machines with traditional *kigumi* joints to construct sustainable, low-carbon wooden museums and stadiums."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The remarkable survival record of ancient wooden pagodas in an earthquake zone", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Nail-free interlocking timber joints that flex to absorb ground movement", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How an independent central pillar counteracts shaking in tall towers", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Modular repair advantages and the ritual rebuilding of a historic shrine", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Modern skyscrapers and digital tools adapting ancient woodworking principles", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why modern building codes prohibit using cypress wood in Tokyo", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How iron nails were imported from Europe to strengthen Nara temples", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific term, structure, or individual to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "What is the traditional name for the master temple carpenters who carved interlocking wooden joints without nails?",
+        "options": ["Kigumi", "Miyadaiku", "Shinbashira", "Kengo Kuma"],
+        "correct": "Miyadaiku",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Which ancient religious site is completely taken apart and rebuilt every two decades to preserve woodworking skills?",
+        "options": ["Horyu-ji", "Tokyo Skytree", "Ise Grand Shrine", "Kyoto pagodas"],
+        "correct": "Ise Grand Shrine",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which contemporary architect pairs computer-guided cutting tools with traditional nail-free joinery in modern buildings?",
+        "options": ["Miyadaiku", "Kengo Kuma", "Western architects", "Horyu-ji builders"],
+        "correct": "Kengo Kuma",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "The central timber pillar inside traditional five-story pagodas is bolted tightly to every floor to make the tower completely rigid.",
+        "type": "False",
+        "explanation": "Paragraph C states the opposite: 'the shinbashira is not bolted rigidly to the surrounding floors; instead, it hangs like a giant pendulum or rests loosely at the base.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "The Tokyo Skytree uses an internal core inspired by ancient pagoda engineering to reduce the force of earthquake shockwaves.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that engineers adapted the ancient shinbashira principle by placing an independent concrete core inside the tower 'to absorb up to fifty percent of earthquake shockwaves.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Traditional kigumi joints are significantly cheaper to manufacture with computer-guided machines than standard steel girders.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that Kengo Kuma combines computer-guided milling machines with kigumi joints to build sustainable structures, but it never compares their cost to steel girders.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

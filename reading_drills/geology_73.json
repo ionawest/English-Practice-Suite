@@ -1,0 +1,85 @@
+{
+  "id": "geology_73",
+  "topic": "The 1883 Eruption of Krakatoa: A Global Atmospheric Shockwave",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Located in the Sunda Strait between the Indonesian islands of Java and Sumatra, the volcanic island of Krakatoa had been quiet for nearly two centuries before showing fresh signs of unrest in May 1883. Throughout the summer, passing ships reported rising ash plumes and steady rumbling, yet local coastal towns largely continued their daily routines. That calm ended violently on the morning of August 27, when a rapid series of four colossal explosions tore apart over two-thirds of the island, collapsing the volcano's central chamber into the sea."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "The third explosion produced the loudest sound ever reliably documented in modern history. Sailors aboard a British ship sixty kilometers away suffered ruptured eardrums, while residents in Perth, Australia, and on Rodrigues Island in the Indian Ocean—nearly five thousand kilometers from the blast—mistook the distant boom for heavy cannon fire. Remarkably, the atmospheric pressure wave was so powerful that barometers around the globe recorded it circling the Earth seven separate times over the following five days."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "While the blast itself was heard across continents, the deadliest destruction came from the ocean. As cubic kilometers of volcanic rock plunged into the strait and superheated flows of ash raced across the water, they triggered towering tsunamis reaching up to forty meters high. Sweeping inland across low-lying coastal villages on Java and Sumatra, the waves claimed more than thirty-six thousand lives. Conducting an exhaustive on-site geological survey immediately afterward, Dutch mining engineer Rogier Verbeek produced a landmark scientific report that laid the foundations of modern volcanology."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Unlike earlier historic eruptions whose news took months to travel by sailing ship, Krakatoa exploded in the era of undersea telegraph cables. Within hours, reports reached newspapers in London and New York, making it the first truly global natural disaster followed in real time. Meanwhile, millions of tons of fine sulfur aerosols blasted into the upper atmosphere drifted rapidly westward on high-altitude winds. For over a year, these suspended volcanic particles scattered sunlight into vivid red and purple sunsets across Europe and North America—spectacular skies that some art historians believe inspired Edvard Munch's famous painting *The Scream*."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Beyond dramatic skies, the stratospheric veil of ash acted like a planetary sunshade, reflecting incoming solar radiation back into space and lowering average Northern Hemisphere temperatures by more than one degree Celsius the following year. Although the original island largely vanished beneath the waves, volcanic activity resumed on the submerged caldera floor in 1927. Over the ensuing decades, a new volcanic cone steadily rose above the sea—aptly named Anak Krakatau, or 'Child of Krakatoa'—which remains actively monitored by Indonesian geologists today."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Months of minor warnings followed by the violent collapse of the island", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "The extraordinary reach of the explosion's sound and pressure waves", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Lethal coastal waves and a pioneering post-eruption field investigation", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Instant global news coverage and dramatic atmospheric effects abroad", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Temporary global cooling and the emergence of a new volcanic island", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How undersea telegraph cables were destroyed by volcanic tsunamis", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Early attempts to evacuate Perth and Rodrigues Island before the blast", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, location, or landmark to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who authored a foundational volcanology report based on an immediate field survey of the disaster zone?",
+        "options": ["Edvard Munch", "Rogier Verbeek", "British sailors", "Indonesian geologists"],
+        "correct": "Rogier Verbeek",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "What is the name of the new volcanic cone that began rising from the flooded crater in the twentieth century?",
+        "options": ["Sunda Strait", "Rodrigues Island", "Anak Krakatau", "Sumatra"],
+        "correct": "Anak Krakatau",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Which artist's famous work is thought by some historians to have been influenced by Krakatoa's red skies?",
+        "options": ["Rogier Verbeek", "Edvard Munch", "Dutch engineers", "European journalists"],
+        "correct": "Edvard Munch",
+        "found_in_paragraph": "D"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Residents of Java and Sumatra evacuated coastal towns weeks in advance after noticing ash plumes in May 1883.",
+        "type": "False",
+        "explanation": "Paragraph A states that despite summer ash plumes and rumbling, 'local coastal towns largely continued their daily routines.'",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "The 1883 eruption caused severe crop failures across European farms due to the drop in summer temperatures.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions that Northern Hemisphere temperatures dropped by more than one degree Celsius, but it never mentions European crop failures.",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Undersea telegraph cables allowed newspapers in Europe and the United States to report on the eruption far faster than earlier disasters.",
+        "type": "True",
+        "explanation": "Paragraph D notes that unlike earlier eruptions whose news took months by ship, telegraph cables carried reports to London and New York within hours.",
+        "found_in_paragraph": "D"
+      }
+    ]
+  }
+}

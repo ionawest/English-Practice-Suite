@@ -25,6 +25,11 @@
         "difficulty": "Band 6.5"
     },
     {
+        "file": "reading_drills/anthropology_76.json",
+        "topic": "Polynesian Wayfinding: Navigating the Pacific Without Instruments",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/archaeology_47.json",
         "topic": "The Ancient Computer: The Antikythera Mechanism",
         "difficulty": "Band 6.5"
@@ -42,6 +47,16 @@
     {
         "file": "reading_drills/architecture_60.json",
         "topic": "Biomimetic Architecture: Cooling Skyscrapers Like Termite Mounds",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/architecture_84.json",
+        "topic": "The Sydney Opera House: Architectural Vision and Engineering Crisis",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/astronomy_75.json",
+        "topic": "The Kessler Syndrome: Managing Space Debris in Low Earth Orbit",
         "difficulty": "Band 7.5"
     },
     {
@@ -65,6 +80,11 @@
         "difficulty": "Band 7.5"
     },
     {
+        "file": "reading_drills/biology_72.json",
+        "topic": "Cephalopod Intelligence: The Distributed Mind of the Octopus",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/botany_48.json",
         "topic": "The Secret Underground Network of Trees",
         "difficulty": "Band 6.5"
@@ -75,9 +95,19 @@
         "difficulty": "Band 7.5"
     },
     {
+        "file": "reading_drills/conservation_78.json",
+        "topic": "Beavers as Ecosystem Engineers: Natural Defenses Against Drought and Wildfire",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/culture_33.json",
         "topic": "The Discovery of the Rosetta Stone",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/culture_81.json",
+        "topic": "Kigumi: The Earthquake-Resistant Engineering of Traditional Japanese Joinery",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/earthscience_55.json",
@@ -87,6 +117,11 @@
     {
         "file": "reading_drills/ecology_59.json",
         "topic": "Mycorrhizal Networks: The Underground Economy of Forests",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/ecology_86.json",
+        "topic": "Cane Toads in Australia: Anatomy of an Ecological Cautionary Tale",
         "difficulty": "Band 7.5"
     },
     {
@@ -102,6 +137,11 @@
     {
         "file": "reading_drills/economics_56.json",
         "topic": "The Paradox of Choice in Modern Consumer Markets",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/economics_74.json",
+        "topic": "The Dutch East India Company and the Birth of the Modern Corporation",
         "difficulty": "Band 7.5"
     },
     {
@@ -160,6 +200,11 @@
         "difficulty": "Band 7.0-7.5"
     },
     {
+        "file": "reading_drills/geology_73.json",
+        "topic": "The 1883 Eruption of Krakatoa: A Global Atmospheric Shockwave",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/history_29.json",
         "topic": "The Invention and Evolution of Photography",
         "difficulty": "Band 6.5"
@@ -168,6 +213,16 @@
         "file": "reading_drills/history_43.json",
         "topic": "The Hidden City of the Inca: Machu Picchu",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/history_79.json",
+        "topic": "Edo's Circular Economy: Zero-Waste Urbanism in Pre-Modern Japan",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/history_83.json",
+        "topic": "Cultural Burning: Indigenous Fire Management Across Australia",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/infrastructure_27.json",
@@ -330,9 +385,29 @@
         "difficulty": "Band 7.5"
     },
     {
+        "file": "reading_drills/politics_80.json",
+        "topic": "The Iwakura Mission: How Meiji Leaders Studied the West to Modernize Japan",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/politics_82.json",
+        "topic": "The 1955 System: Understanding Japan's Postwar Political Stability",
+        "difficulty": "Band 7.5"
+    },
+    {
+        "file": "reading_drills/politics_85.json",
+        "topic": "The Australian Ballot and Compulsory Voting: Shaping Modern Democracy",
+        "difficulty": "Band 7.5"
+    },
+    {
         "file": "reading_drills/psychology_51.json",
         "topic": "The Power of the Placebo Effect",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/psychology_77.json",
+        "topic": "The Placebo Effect: How Expectations Alter Human Physiology",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/space_36.json",
@@ -343,6 +418,11 @@
         "file": "reading_drills/technology_37.json",
         "topic": "The Invention of the Printing Press",
         "difficulty": "Band 6.5"
+    },
+    {
+        "file": "reading_drills/technology_71.json",
+        "topic": "The Invention of the Barcode and the Modern Supply Chain",
+        "difficulty": "Band 7.5"
     },
     {
         "file": "reading_drills/transport_46.json",

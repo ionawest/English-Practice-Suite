@@ -1,0 +1,85 @@
+{
+  "id": "economics_74",
+  "topic": "The Dutch East India Company and the Birth of the Modern Corporation",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "At the close of the sixteenth century, European merchants were eager to break Portugal's lucrative control over the Asian spice trade, where nutmeg, cloves, and pepper sold for astronomical profits. Yet financing a two-year ocean voyage to Southeast Asia was extraordinarily risky; storms, shipwrecks, and piracy routinely wiped out entire fleets. In the Dutch Republic, rival merchant groups initially competed fiercely against one another, driving up purchase prices in Asia while flooding European ports with cheap spices. To end this self-destructive rivalry, the Dutch government persuaded competing firms to merge in 1602 into a single chartered enterprise: the Dutch East India Company, known by its Dutch initials as the VOC."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "What made the VOC genuinely revolutionary was not just its size, but the financial model it invented to raise capital. Previously, trading partnerships dissolved after a single voyage and returned all money to investors. The VOC, by contrast, locked in permanent capital and sold fractional ownership shares directly to the general public—allowing merchants, artisans, and even household servants to invest modest savings. Because investors could not demand their cash back from the company directly, a bustling secondary marketplace quickly formed where people bought and sold VOC shares to one another, giving birth to the world's first permanent stock exchange in Amsterdam."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Along with its novel financial structure, the VOC possessed sweeping quasi-governmental powers rarely granted to a commercial business. Its royal charter authorized the company to maintain a private standing army, build coastal fortresses, mint its own coins, negotiate diplomatic treaties, and even wage war across Asia. Establishing the fortified port of Batavia—modern-day Jakarta—as the administrative hub of this commercial empire in 1619, the ambitious and ruthless governor-general Jan Pieterszoon Coen aggressively enforced Dutch spice monopolies across the Indonesian archipelago, frequently using military force against local populations and European rivals alike."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "For much of the seventeenth century, the VOC operated as the wealthiest and most expansive trading enterprise on Earth. Its shipyards built thousands of specialized merchant vessels, and its trading posts stretched from southern Africa and India to Japan, where Dutch merchants remained the only Europeans permitted to trade on the artificial island of Dejima for over two centuries. By reinvesting profits from intra-Asian trade—exchanging Indian textiles for Indonesian spices and Japanese silver—the company paid its shareholders steady annual dividends averaging roughly eighteen percent for nearly two hundred years."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Yet the very scale that made the VOC dominant eventually hastened its downfall in the late eighteenth century. As consumer tastes in Europe shifted away from spices toward Chinese tea and Indian cotton—commodities the Dutch could not monopolize—profit margins narrowed sharply. Meanwhile, the enormous expense of maintaining overseas armies and fortresses drained the treasury, compounded by rampant corruption among underpaid company officials who traded privately on the side. Deeply in debt and battered by naval conflict with Britain, the VOC was formally dissolved by the Dutch state in 1799, though its joint-stock financial blueprint still underpins global capitalism today."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "The risks of spice voyages and the 1602 merger of competing Dutch merchants", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Public share ownership and the creation of the first stock exchange", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "State-like military powers used to enforce Asian trade monopolies", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Peak commercial reach, regional trade networks, and long-term investor returns", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Changing markets, rising military costs, and internal corruption lead to collapse", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How Portuguese sailors recaptured the port of Batavia in 1799", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why the Amsterdam stock exchange banned household servants from buying shares", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, location, or entity to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who established Batavia as the company's Asian headquarters in 1619 and enforced Dutch spice monopolies?",
+        "options": ["Jan Pieterszoon Coen", "Portuguese merchants", "Dutch artisans", "British naval commanders"],
+        "correct": "Jan Pieterszoon Coen",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Where were Dutch merchants uniquely allowed to conduct European trade with Japan for more than two hundred years?",
+        "options": ["Batavia", "Amsterdam", "Dejima", "Southern Africa"],
+        "correct": "Dejima",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What financial institution emerged because VOC shareholders needed a place to trade their permanent shares with other buyers?",
+        "options": ["A royal charter", "The Amsterdam stock exchange", "Private trading partnerships", "The Dutch state treasury"],
+        "correct": "The Amsterdam stock exchange",
+        "found_in_paragraph": "B"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Investors who bought VOC shares could return them directly to the company whenever they wanted their original cash refunded.",
+        "type": "False",
+        "explanation": "Paragraph B states that the VOC locked in permanent capital and 'investors could not demand their cash back from the company directly,' forcing them to sell shares to other buyers instead.",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "The VOC was unable to maintain a monopoly over Chinese tea and Indian cotton when European demand shifted toward those goods.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that as tastes shifted toward Chinese tea and Indian cotton, these were 'commodities the Dutch could not monopolize,' narrowing profit margins.",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "Corruption among VOC officials was worsened by the fact that many of them received low official salaries.",
+        "type": "True",
+        "explanation": "Paragraph E mentions 'rampant corruption among underpaid company officials who traded privately on the side.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

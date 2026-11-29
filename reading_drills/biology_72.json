@@ -1,0 +1,85 @@
+{
+  "id": "biology_72",
+  "topic": "Cephalopod Intelligence: The Distributed Mind of the Octopus",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "When scientists study advanced animal intelligence, they usually look toward mammals and birds—species such as chimpanzees, dolphins, and crows that share a relatively recent evolutionary ancestor with humans. Octopuses, however, belong to the mollusks, an invertebrate group that includes clams and garden snails. Because the evolutionary lineages of humans and octopuses split over five hundred million years ago, researchers view their remarkable problem-solving abilities as an independent experiment in how complex minds can evolve."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Equally unusual is the physical layout of the octopus nervous system. While a human brain concentrates almost all of its neurons inside the skull, roughly two-thirds of an octopus's five hundred million neurons are distributed directly throughout its eight flexible arms. As a result, each arm can taste surfaces, explore narrow rock crevices, and coordinate intricate grasping motions largely on its own, sending only high-level updates back to the central brain. This decentralized architecture has been widely examined as a striking challenge to vertebrate-centered theories of consciousness by philosopher of science Peter Godfrey-Smith."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "In both wild reefs and laboratory tanks, octopuses consistently display flexible, playful behaviors rarely seen in other invertebrates. They can unscrew childproof jars to reach crabs inside, navigate multi-stage mazes, and recognize individual human keepers—sometimes squirting water specifically at staff members they appear to dislike. In Indonesia, marine biologists have even filmed veined octopuses gathering discarded coconut shell halves from the muddy seabed, carrying them awkwardly beneath their bodies, and assembling them into portable shelters whenever predators approach."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Perhaps their most astonishing cognitive feat is instantaneous camouflage. Despite being almost entirely colorblind in the conventional sense, octopuses can match the exact color, pattern, and bumpy three-dimensional texture of coral or kelp in less than a second. They achieve this by flexing millions of tiny pigment sacs in their skin while raising microscopic muscular bumps across their bodies. Documenting how individual octopuses vary in boldness, shyness, and curiosity during laboratory trials, Canadian psychologist Jennifer Mather helped establish that these solitary creatures even exhibit distinct personal temperaments."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "One enduring puzzle for evolutionary biologists is why octopuses evolved such sophisticated brains despite living extraordinarily brief lives. Most species survive for only one to two years, mating once and dying shortly after their eggs hatch, which leaves no opportunity for parents to teach their offspring. Many researchers now believe that losing their ancestors' protective outer shell millions of years ago left octopuses soft-bodied and vulnerable; without armor, rapid learning, clever disguise, and constant adaptability became their primary means of survival."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "Why octopuses represent a separate evolutionary path to complex intelligence", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "A decentralized nervous system that lets limbs act semi-independently", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "Examples of tool use, puzzle solving, and human recognition", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Rapid physical disguise and evidence of individual personality traits", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "The paradox of high intelligence combined with a very short lifespan", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How parent octopuses pass hunting techniques down to their young", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why commercial fishing has reduced octopus populations in Indonesia", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual or species to their corresponding role or behavior.",
+    "questions": [
+      {
+        "prompt": "Who studied how the octopus's decentralized nervous system challenges traditional views of consciousness?",
+        "options": ["Jennifer Mather", "Peter Godfrey-Smith", "Veined octopuses", "Evolutionary biologists"],
+        "correct": "Peter Godfrey-Smith",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who helped demonstrate through laboratory observations that solitary octopuses display individual temperaments?",
+        "options": ["Peter Godfrey-Smith", "Marine biologists in Indonesia", "Jennifer Mather", "Aquarium keepers"],
+        "correct": "Jennifer Mather",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Which specific type of octopus was recorded carrying discarded coconut shells to build mobile hiding places?",
+        "options": ["Garden snails", "Veined octopuses", "Solitary reef octopuses", "Chimpanzees"],
+        "correct": "Veined octopuses",
+        "found_in_paragraph": "C"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "More than half of an octopus's neurons are located in its arms rather than inside its central brain.",
+        "type": "True",
+        "explanation": "Paragraph B states that 'roughly two-thirds of an octopus's five hundred million neurons are distributed directly throughout its eight flexible arms.'",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Octopuses rely on highly sensitive color vision in their eyes to copy the exact shades of nearby coral.",
+        "type": "False",
+        "explanation": "Paragraph D explicitly contradicts this, noting that octopuses match colors and patterns 'despite being almost entirely colorblind in the conventional sense.'",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Scientists have proposed that the loss of a hard outer shell pushed octopuses to evolve greater adaptability and cleverness.",
+        "type": "True",
+        "explanation": "Paragraph E confirms that many researchers believe losing their protective shell left them vulnerable, making 'rapid learning, clever disguise, and constant adaptability' their main survival strategy.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

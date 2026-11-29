@@ -1,0 +1,85 @@
+{
+  "id": "psychology_77",
+  "topic": "The Placebo Effect: How Expectations Alter Human Physiology",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "In modern clinical trials, every promising new drug must be tested against a placebo—an inactive substance such as a sugar pill or saline injection that looks identical to the real treatment. For decades, physicians viewed any improvement experienced by patients in the placebo group as mere imagination or a statistical nuisance to be subtracted from a drug's true effect. Today, however, neuroscience has overturned that dismissive view, demonstrating that the placebo effect produces genuine, measurable biochemical changes inside the human body."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Modern medical interest in the phenomenon was sparked largely by observations made on the battlefields of World War II. Running dangerously low on morphine while treating wounded soldiers in Italy, an American military anesthesiologist watched a nurse inject a patient with plain saltwater while assuring him it was a powerful painkiller—and was stunned to see the soldier's agony subside. Publishing an influential 1955 paper arguing that roughly a third of patients across various clinical studies showed real relief from inert treatments, Harvard physician Henry Beecher helped establish the double-blind, placebo-controlled trial as the gold standard of medical research."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "Brain-imaging studies have since revealed how belief translates into physical biology. When a patient genuinely expects a pill or injection to relieve pain, the brain's prefrontal cortex triggers the release of its own internal pharmacy—specifically endorphins and dopamine, the exact neurochemicals targeted by strong prescription analgesics. Remarkably, the context of the treatment matters almost as much as the patient's belief: clinical studies consistently show that large capsules work better than small tablets, injections outperform pills, and warm, attentive doctors generate stronger placebo relief than rushed clinicians."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "For years, ethicists argued that harnessing the placebo effect in routine medicine was impossible because it required deceiving the patient. Yet a surprising line of research led by Harvard Medical School professor Ted Kaptchuk challenged that assumption using 'open-label placebos'—pills explicitly labeled as containing no active medicine. In trials involving patients with irritable bowel syndrome and chronic back pain, individuals who knowingly took sugar pills after being briefed on how the body's self-healing reflexes work still reported significantly greater symptom relief than patients who received no pills at all."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "Even so, medical researchers emphasize strict biological boundaries on what expectations can accomplish. While placebos can powerfully modulate subjective symptoms regulated by the nervous system—such as pain, nausea, fatigue, and mild depression—they cannot shrink malignant tumors, cure bacterial infections, or mend a fractured bone. Equally important is the phenomenon's darker mirror image, the 'nocebo effect,' in which expecting negative side effects can actually cause patients to experience real headaches or stomach pain, underscoring why how doctors communicate is itself a vital part of clinical care."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "A shift from dismissing placebos as imagination to recognizing real biological effects", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Wartime battlefield observations that reshaped clinical testing standards", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "The brain chemistry behind placebo relief and the influence of clinical context", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Evidence that inactive pills can still ease symptoms without deceiving patients", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Clear medical limits of the effect and the reverse risk of negative expectations", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "Why pharmaceutical companies are replacing antibiotics with sugar pills", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "How wartime nurses developed new synthetic alternatives to morphine", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual, concept, or chemical to its corresponding description.",
+    "questions": [
+      {
+        "prompt": "Who published a landmark 1955 paper after wartime experiences that helped make placebo-controlled trials standard practice?",
+        "options": ["Ted Kaptchuk", "Henry Beecher", "An Italian nurse", "Modern ethicists"],
+        "correct": "Henry Beecher",
+        "found_in_paragraph": "B"
+      },
+      {
+        "prompt": "Who led clinical trials showing that patients can experience symptom relief even when they are openly told their pills contain no active drug?",
+        "options": ["Henry Beecher", "Ted Kaptchuk", "Rushed clinicians", "Brain-imaging researchers"],
+        "correct": "Ted Kaptchuk",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "What term refers to the phenomenon in which anticipating harmful side effects causes genuine physical discomfort?",
+        "options": ["Open-label placebo", "Double-blind trial", "The nocebo effect", "Prefrontal cortex"],
+        "correct": "The nocebo effect",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Studies indicate that patients tend to experience stronger placebo relief from an injection than from an ordinary tablet.",
+        "type": "True",
+        "explanation": "Paragraph C notes that clinical studies consistently show 'injections outperform pills' in generating placebo relief.",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Open-label placebos are currently prescribed more frequently in European hospitals than in American clinics.",
+        "type": "Not Given",
+        "explanation": "Paragraph D discusses Ted Kaptchuk's trials with open-label placebos at Harvard, but the passage never compares prescription rates between Europe and the United States.",
+        "found_in_paragraph": "D"
+      },
+      {
+        "prompt": "Strong patient expectations can measurably reduce the physical size of cancerous tumors.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly states that while placebos can modulate subjective symptoms like pain or nausea, 'they cannot shrink malignant tumors, cure bacterial infections, or mend a fractured bone.'",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}

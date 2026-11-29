@@ -1,0 +1,85 @@
+{
+  "id": "architecture_84",
+  "topic": "The Sydney Opera House: Architectural Vision and Engineering Crisis",
+  "difficulty": "Band 7.5",
+  "text": [
+    {
+      "paragraph_id": "A",
+      "content": "Perched on Bennelong Point overlooking Sydney Harbour, the Sydney Opera House is one of the most instantly recognizable buildings of the twentieth century. Yet its creation was neither smooth nor inevitable. In 1956, New South Wales Premier Joseph Cahill launched an international design competition hoping to give Sydney a world-class concert hall that would transform the city's cultural standing. Out of 233 anonymous entries, the judging panel selected a series of bold, minimalist charcoal sketches depicting soaring white roof shells—an audacious concept submitted by a relatively unknown Danish architect named Jørn Utzon."
+    },
+    {
+      "paragraph_id": "B",
+      "content": "Utzon's visionary drawings captured the judges' imaginations, but they carried an enormous hidden problem: nobody knew how to actually build them. Because the sweeping roof curves were drawn freehand without mathematical formulas, structural engineers initially warned that the thin concrete shells would collapse under their own weight. Construction had already begun on the massive harbor podium in 1959 while the roof problem remained completely unsolved, causing costs to spiral and tensions with the state government to mount."
+    },
+    {
+      "paragraph_id": "C",
+      "content": "For nearly four years, Utzon worked alongside the renowned London-based engineering firm led by Ove Arup, testing and rejecting a dozen structural designs using some of the earliest commercial computers in the world. The breakthrough finally arrived in 1961 when Utzon realized that every single roof shell—regardless of its height or angle—could be sliced from the surface of a single imaginary sphere, much like peeling sections from an orange. This 'spherical solution' meant that thousands of concrete roof ribs could be cast repeatedly in standardized wooden molds on-site, making mass prefabrication possible and saving the project from abandonment."
+    },
+    {
+      "paragraph_id": "D",
+      "content": "Even after the roof crisis was solved, political and financial disputes tore the project apart. Originally estimated to cost seven million Australian dollars and finish in four years, the budget eventually soared past one hundred million dollars—funded largely through a series of public state lotteries. Following a change of state government in 1965, a new public works minister clashed bitterly with Utzon over escalating expenses and interior design control, withholding payments to his office until the architect resigned in 1966 and left Australia permanently."
+    },
+    {
+      "paragraph_id": "E",
+      "content": "A team of Australian architects led by Peter Hall was appointed to complete the complex interiors, modifying Utzon's original plans to fit the completed shells before Queen Elizabeth II officially opened the venue in 1973. Although the main concert hall was long criticized for imperfect acoustics—an issue addressed in a major renovation completed in 2022—the building quickly became an enduring symbol of modern Australia. Reconciling with the Opera House trust late in life, Utzon was awarded the prestigious Pritzker Architecture Prize in 2003, though he never returned to see his masterpiece in person."
+    }
+  ],
+  "stage_1_headings": {
+    "instructions": "Match the correct function or central theme to each paragraph. There are two extra distractor headings.",
+    "options": [
+      { "id": "h1", "text": "An international competition selects an unconventional design for Sydney Harbour", "isDistractor": false, "matches": "A" },
+      { "id": "h2", "text": "Structural risks caused by starting construction before solving roof geometry", "isDistractor": false, "matches": "B" },
+      { "id": "h3", "text": "How a geometric insight made standardized roof construction feasible", "isDistractor": false, "matches": "C" },
+      { "id": "h4", "text": "Runaway budgets and political conflict leading to the architect's departure", "isDistractor": false, "matches": "D" },
+      { "id": "h5", "text": "Completion under new designers, acoustic upgrades, and late recognition", "isDistractor": false, "matches": "E" },
+      { "id": "h6", "text": "How state lotteries were abolished after failing to fund the roof shells", "isDistractor": true, "matches": null },
+      { "id": "h7", "text": "Why Jørn Utzon returned to Sydney in 2003 to redesign the concert hall", "isDistractor": true, "matches": null }
+    ]
+  },
+  "stage_2_scanning": {
+    "instructions": "Scan the text rapidly. Match the specific individual to their corresponding role in the project.",
+    "questions": [
+      {
+        "prompt": "Who initiated the 1956 international design competition to elevate Sydney's cultural reputation?",
+        "options": ["Jørn Utzon", "Joseph Cahill", "Ove Arup", "Peter Hall"],
+        "correct": "Joseph Cahill",
+        "found_in_paragraph": "A"
+      },
+      {
+        "prompt": "Who led the London engineering firm that collaborated with Utzon for years using early computers to test roof designs?",
+        "options": ["Peter Hall", "Joseph Cahill", "Ove Arup", "Jørn Utzon"],
+        "correct": "Ove Arup",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Who headed the team of Australian architects brought in to finish the building's interiors after 1966?",
+        "options": ["Ove Arup", "Peter Hall", "Jørn Utzon", "Joseph Cahill"],
+        "correct": "Peter Hall",
+        "found_in_paragraph": "E"
+      }
+    ]
+  },
+  "stage_3_logic": {
+    "instructions": "Are the following statements True, False, or Not Given according to the text?",
+    "questions": [
+      {
+        "prompt": "Cutting all the roof shells from the geometry of a single sphere allowed builders to reuse standardized molds on the construction site.",
+        "type": "True",
+        "explanation": "Paragraph C explains that the spherical solution 'meant that thousands of concrete roof ribs could be cast repeatedly in standardized wooden molds on-site, making mass prefabrication possible.'",
+        "found_in_paragraph": "C"
+      },
+      {
+        "prompt": "Jørn Utzon traveled back to Sydney in 2003 to attend a ceremony celebrating his Pritzker Architecture Prize.",
+        "type": "False",
+        "explanation": "Paragraph E explicitly states that although Utzon won the Pritzker Prize in 2003, 'he never returned to see his masterpiece in person.'",
+        "found_in_paragraph": "E"
+      },
+      {
+        "prompt": "The 2022 acoustic renovation was funded entirely by private donations from Australian musicians.",
+        "type": "Not Given",
+        "explanation": "Paragraph E mentions a major renovation completed in 2022 to address imperfect acoustics, but it never states how that renovation was funded.",
+        "found_in_paragraph": "E"
+      }
+    ]
+  }
+}
